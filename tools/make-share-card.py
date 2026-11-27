@@ -143,7 +143,7 @@ card.alpha_composite(orn.transpose(Image.ROTATE_90), (22, H - 22 - orn.height))
 card.alpha_composite(orn.transpose(Image.ROTATE_180), (W - 22 - orn.width, H - 22 - orn.height))
 
 # --------------------------------------------------------------------- crest
-crest = Image.open("public/assets/crest-846.png").convert("RGBA")
+crest = Image.open("public/assets/crest-167.png").convert("RGBA")
 CH = 418
 CWd = int(crest.width * CH / crest.height)
 crest = crest.resize((CWd, CH), Image.LANCZOS)
@@ -173,7 +173,7 @@ TX += 40
 
 fe = fnt(SERIF_R, 20)
 x = TX
-for ch in "THE ROYAL PORTAL":
+for ch in "THE AUBERGINE COURT":
     d.text((x, 168), ch, font=fe, fill=GOLD + (225,))
     x += d.textlength(ch, font=fe) + 5.4
 
@@ -190,7 +190,7 @@ for ch in "WE TAKE WHAT'S OURS":
     d.text((x, 404), ch, font=ft, fill=PARCHMENT + (242,))
     x += d.textlength(ch, font=ft) + 1.5
 
-d.text((TX, 450), "One Crown. Four Alliances. Endless Glory.", font=fnt(SERIF_R, 22), fill=PARCH_DIM + (208,))
+d.text((TX, 450), "One Throne. Five Alliances. Maximum Shenanigans.", font=fnt(SERIF_R, 22), fill=PARCH_DIM + (208,))
 
 # The domain is right-aligned to where the corner ornament begins, not to the
 # frame: aligned to the frame it ran straight into the filigree curl.

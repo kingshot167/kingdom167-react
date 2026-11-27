@@ -128,7 +128,7 @@ test('the launch screen is precached, crest and all', async () => {
   const { api } = loadWorker({ fetchImpl: async () => freshShell })
   // The screen is on for 1.32s. Anything it needs that is fetched at that
   // moment does not arrive, and it paints as a bare dark rectangle.
-  assert.ok(api.SHELL_URLS.includes('/assets/crest-846-md.webp'),
+  assert.ok(api.SHELL_URLS.includes('/assets/crest-167-md.webp'),
     'the crest must be local before the launch screen is drawn')
 })
 

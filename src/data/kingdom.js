@@ -18,7 +18,7 @@ const sharePct = (n) => Math.round((n / tracker846.kvk.total) * 100)
 export const kingdom = {
   id: 846,
   name: 'Kingdom 846',
-  motto: "One Crown. Four Alliances. Endless Glory.",
+  motto: "One Throne. Five Alliances. Maximum Shenanigans.",
   tagline: "Where legends are forged in fire and crowned in gold.",
   season: 'Season of the Fire Tyrant',
   // Kingdom status.

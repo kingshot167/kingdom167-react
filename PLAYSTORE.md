@@ -12,11 +12,11 @@ card, which is why it is a set of instructions rather than a commit.
 
 ## What you need
 
-| | |
-|---|---|
+|                               |                                                                                                                                                                  |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Google Play Developer account | **$25, one time.** [play.google.com/console](https://play.google.com/console) — sign-up includes an identity check that can take a day or two, so start it first |
-| A computer | Only to upload files. No Android tooling to install if you use the route below |
-| Time | About an hour of clicking, then Google's review — usually a few days for a new developer |
+| A computer                    | Only to upload files. No Android tooling to install if you use the route below                                                                                   |
+| Time                          | About an hour of clicking, then Google's review — usually a few days for a new developer                                                                         |
 
 ---
 
@@ -43,7 +43,7 @@ line.
 
 > **Bubblewrap** is the alternative if you would rather work locally
 > (`npm i -g @bubblewrap/cli`, then `bubblewrap init --manifest
-> https://kingdom846.com/manifest.webmanifest`). It needs a JDK and the Android
+https://kingdom846.com/manifest.webmanifest`). It needs a JDK and the Android
 > SDK. PWABuilder is the same output with none of that.
 
 ---
@@ -53,21 +53,21 @@ line.
 In the Play Console: **Create app**, then fill in the store listing. The assets
 are all prepared and were sent to you alongside this file.
 
-| Field | Use |
-|---|---|
-| App name | `Kingdom 846` |
-| Short description | *The official portal for Kingshot Kingdom 846 — events, rankings, guides and alliance reminders.* (max 80 chars) |
-| Full description | See below |
-| App icon | `store-icon-512.png` (512×512) |
-| Feature graphic | `feature-graphic-1024x500.png` |
-| Phone screenshots | `home.png`, `events.png`, `rankings.png`, `battle-lab.png`, `guides.png` — all 1080×1920 |
-| Category | Tools, or Entertainment |
-| Privacy policy | `https://kingdom846.com/#/privacy` |
+| Field             | Use                                                                                                              |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------- |
+| App name          | `Kingdom 846`                                                                                                    |
+| Short description | _The official portal for Kingshot Kingdom 846 — events, rankings, guides and alliance reminders._ (max 80 chars) |
+| Full description  | See below                                                                                                        |
+| App icon          | `store-icon-512.png` (512×512)                                                                                   |
+| Feature graphic   | `feature-graphic-1024x500.png`                                                                                   |
+| Phone screenshots | `home.png`, `events.png`, `rankings.png`, `battle-lab.png`, `guides.png` — all 1080×1920                         |
+| Category          | Tools, or Entertainment                                                                                          |
+| Privacy policy    | `https://kingdom846.com/#/privacy`                                                                               |
 
 ### Full description
 
 ```
-Kingdom 846 — One Crown. Four Alliances. Endless Glory.
+Kingdom 846 — One Throne. Five Alliances. Maximum Shenanigans.
 
 The official companion app for Kingshot Kingdom 846. Everything the kingdom
 runs on, on your phone.
@@ -119,9 +119,9 @@ notice.**
 3. Copy the **SHA-256 certificate fingerprint** — the long colon-separated one
 4. In Render → the `kingdom846` service → **Environment**, add:
 
-   | Key | Value |
-   |---|---|
-   | `TWA_SHA256` | the fingerprint you just copied |
+   | Key           | Value                                                      |
+   | ------------- | ---------------------------------------------------------- |
+   | `TWA_SHA256`  | the fingerprint you just copied                            |
    | `TWA_PACKAGE` | `com.kingdom846.portal` (only if you changed it in Step 1) |
 
 5. Save. Render redeploys automatically

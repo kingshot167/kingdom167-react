@@ -43,7 +43,7 @@ const SHELL_URLS = ['/', '/index.html', '/manifest.webmanifest', '/app-icons/ico
   // Both crests the shell draws: the 448px plate on the launch screen and the
   // 192px mark in the header. Together they are a third of the single 600x900
   // file that used to serve both, and each is now the size it is drawn at.
-  '/assets/crest-846-md.webp', '/assets/crest-846-sm.webp']
+  '/assets/crest-167-md.webp', '/assets/crest-167-sm.webp']
 
 // Runtime-cacheable file types. index.html is excluded on purpose — it is
 // served no-store so the versioned ?v= script URLs inside it stay honest.

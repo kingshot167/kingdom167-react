@@ -38,7 +38,7 @@ export default function Sidebar({ active, onNavigate, onLogin, onSignOut, user, 
             }}
           />
           <img
-            src="./assets/crest-846-sm.webp"
+            src="./assets/crest-167-sm.webp"
             alt="Kingdom 846 crest"
             className="sidebar-crest relative h-[66px] w-[66px] object-contain float-anim"
             style={{
@@ -51,8 +51,8 @@ export default function Sidebar({ active, onNavigate, onLogin, onSignOut, user, 
           />
         </div>
         <div className="min-w-0 leading-tight">
-          <div className="gradient-gold whitespace-nowrap font-display text-[15px] font-bold tracking-[0.035em]">KINGDOM 846</div>
-          <div className="mt-1 whitespace-nowrap text-[9px] uppercase tracking-[0.22em] text-gold/55">Royal Portal</div>
+          <div className="gradient-gold whitespace-nowrap font-display text-[15px] font-bold tracking-[0.035em]">KINGDOM 167</div>
+          <div className="mt-1 whitespace-nowrap text-[9px] uppercase tracking-[0.22em] text-gold/55">Aubergine Court</div>
         </div>
       </div>
 

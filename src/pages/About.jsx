@@ -267,7 +267,7 @@ export default function About() {
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-6">
             <div className="eyebrow text-gold-bright" style={{ textShadow: '0 2px 12px rgba(0,0,0,1)' }}>The Realm</div>
             <h2 className="mt-1 font-display text-3xl font-bold gradient-gold" style={{ textShadow: '0 2px 16px rgba(0,0,0,1), 0 0 20px rgba(212,175,55,0.3)' }}>The Forge of Legends</h2>
-            <p className="mt-2 max-w-xl text-sm text-parchment" style={{ textShadow: '0 2px 10px rgba(0,0,0,1)' }}>One Crown. Four Alliances. Endless Glory.</p>
+            <p className="mt-2 max-w-xl text-sm text-parchment" style={{ textShadow: '0 2px 10px rgba(0,0,0,1)' }}>One Throne. Five Alliances. Maximum Shenanigans.</p>
           </div>
         </div>
       </Panel>

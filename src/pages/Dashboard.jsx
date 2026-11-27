@@ -164,12 +164,12 @@ export default function Dashboard({ onNavigate }) {
                 image keeps its own animations, and nothing overlaps. */}
             <div className="hero-crest-hold mb-2.5">
               <img
-                src="./assets/crest-846-md.webp"
+                src="./assets/crest-167-md.webp"
                 alt=""
                 className="hero-crest h-[4.5rem] w-auto sm:h-24 md:h-36"
               />
             </div>
-            <div className="eyebrow text-glow hero-rise" style={{ '--d': '.18s' }}>Royal Portal</div>
+            <div className="eyebrow text-glow hero-rise" style={{ '--d': '.18s' }}>Aubergine Court</div>
             {/* Split per letter so the wordmark rises the way the welcome
                 screen's does. Each span carries its own gilt gradient -- see
                 .hero-wordmark in index.css for why it cannot inherit one. */}
@@ -191,7 +191,7 @@ export default function Dashboard({ onNavigate }) {
             {/* No hero-rise here: animateMotto splits this into words and
                 raises them out of their own line, so a CSS entrance on the
                 paragraph would only fade in over the top of it. */}
-            <p className="hero-motto mt-1.5 font-display text-sm tracking-[0.15em] text-gold md:text-base text-glow">One Crown. Four Alliances. Endless Glory.</p>
+            <p className="hero-motto mt-1.5 font-display text-sm tracking-[0.15em] text-gold md:text-base text-glow">One Throne. Five Alliances. Maximum Shenanigans.</p>
             <div className="mt-5 flex flex-wrap justify-center gap-2 hero-rise" style={{ '--d': '.88s' }}>
               <button onClick={() => onNavigate('alliances')} className="btn-primary btn-royal sparkle-btn"><Icon name="shield" size={14} /> View Alliances</button>
               <button onClick={() => onNavigate('about')} className="btn-secondary gold-border-hover"><Icon name="castle" size={14} /> Kingdom</button>

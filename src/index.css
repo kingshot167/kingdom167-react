@@ -1677,7 +1677,7 @@ select.royal-select option {
   width: 190px; height: 190px; translate: -50% 0;
   /* The small crest: this is a watermark at 4.5% opacity -- there is no
      detail in it to lose, and the full file is eight times the size. */
-  background: url('./assets/crest-846-sm.webp') center/contain no-repeat;
+  background: url('./assets/crest-167-sm.webp') center/contain no-repeat;
   opacity: .045;
   animation: rail-mark-breathe 14s ease-in-out infinite;
 }
