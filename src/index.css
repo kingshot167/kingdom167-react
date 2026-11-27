@@ -749,12 +749,17 @@ body {
   box-shadow: 0 0 16px -4px rgba(212,175,55,.3), inset 0 1px 0 rgba(232,199,102,.1);
 }
 
-/* Premium sidebar */
+/* Premium sidebar - overrides default styles */
 aside {
-  background: linear-gradient(180deg, rgba(22,27,48,.95) 0%, rgba(14,18,32,.95) 100%) !important;
-  box-shadow: inset -1px 0 0 rgba(212,175,55,.08), 2px 0 20px -10px rgba(0,0,0,.5);
+  background: linear-gradient(
+    180deg,
+    rgba(42, 19, 57, .97) 0%,
+    rgba(16, 8, 23, .98) 100%
+  ) !important;
+  box-shadow:
+    inset -1px 0 0 rgba(168, 77, 219, .22),
+    2px 0 20px -10px rgba(0, 0, 0, .6);
 }
-
 /* Crest */
 .sidebar-crest {
   border-radius: 6px;
@@ -770,7 +775,7 @@ aside {
 
 /* Premium scrollbar */
 ::-webkit-scrollbar-track {
-  background: #0A0D18;
+  background: #5b065e;
   border-left: 1px solid rgba(212,175,55,.05);
 }
 ::-webkit-scrollbar-thumb {
@@ -815,14 +820,26 @@ aside {
     linear-gradient(180deg, rgba(6,11,22,.42) 0%, transparent 38%, rgba(6,11,22,.5) 100%);
 }
 
-/* Premium header */
+/* Premium header - overrides default styles */
 .royal-header {
-  background: linear-gradient(180deg, rgba(14,18,32,.98), rgba(14,18,32,.85));
-  box-shadow: 0 4px 20px -8px rgba(0,0,0,.6);
+  background: linear-gradient(
+    180deg,
+    rgba(30, 12, 40, .98),
+    rgba(16, 8, 23, .92)
+  );
+  box-shadow: 0 4px 20px -8px rgba(0, 0, 0, .6);
 }
+
 .royal-header::after {
   height: 2px;
-  background: linear-gradient(90deg, transparent 5%, rgba(212,175,55,.5) 30%, rgba(232,199,102,.6) 50%, rgba(212,175,55,.5) 70%, transparent 95%);
+  background: linear-gradient(
+    90deg,
+    transparent 5%,
+    rgba(168, 77, 219, .45) 30%,
+    rgba(216, 174, 85, .65) 50%,
+    rgba(168, 77, 219, .45) 70%,
+    transparent 95%
+  );
 }
 
 /* Premium card lift */
