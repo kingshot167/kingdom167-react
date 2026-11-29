@@ -4,7 +4,7 @@
 
 @layer base {
   :root {
-    --bg: #0E1220;
+    --bg: #1c0e20;
     --gold: #D4AF37;
     --gold-bright: #E8C766;
     --parchment: #F3E8CC;
@@ -775,7 +775,7 @@ aside {
 
 /* Premium scrollbar */
 ::-webkit-scrollbar-track {
-  background: #5b065e;
+  background: #0A0D18;
   border-left: 1px solid rgba(212,175,55,.05);
 }
 ::-webkit-scrollbar-thumb {
@@ -2816,7 +2816,7 @@ html[data-app-mode] .page-enter { animation: app-page-in .28s cubic-bezier(0.22,
   gap: 1rem;
   background:
     radial-gradient(ellipse at 50% 38%, rgba(212, 175, 55, .10), transparent 62%),
-    linear-gradient(180deg, #0A0D18 0%, #060810 100%);
+    linear-gradient(180deg, #140a18 0%, #120A1E 100%);
   touch-action: none;
   overscroll-behavior: none;
   transition: opacity .38s ease;
@@ -3491,4 +3491,70 @@ html.k846-js-nav .app-tab .app-tab-mark { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .wr-march-mark, .wr-march-name { transition: none }
   .wr-impact { display: none }
+}
+/* ---- Panels matched to purple sidebar ---- */
+.panel {
+  background-image:
+    linear-gradient(158deg,
+      rgba(43, 28, 68, .97) 0%,
+      rgba(30, 19, 50, .98) 55%,
+      rgba(24, 15, 41, .97) 100%
+    ),
+    var(--gilt);
+  background-origin: padding-box, border-box;
+  background-clip: padding-box, border-box;
+  border: 1px solid rgba(168, 77, 219, .28);
+  box-shadow:
+    inset 0 1px 0 rgba(232, 199, 102, .07),
+    inset 0 0 0 1px rgba(168, 77, 219, .08),
+    0 12px 40px -20px rgba(0, 0, 0, .9);
+}
+
+.panel-glow {
+  background-image:
+    linear-gradient(158deg,
+      rgba(52, 34, 80, .97) 0%,
+      rgba(35, 22, 58, .98) 55%,
+      rgba(28, 18, 47, .97) 100%
+    ),
+    var(--gilt-strong);
+  box-shadow:
+    inset 0 1px 0 rgba(232, 199, 102, .08),
+    0 0 46px -18px rgba(168, 77, 219, .45),
+    0 12px 40px -20px rgba(0, 0, 0, .9);
+}
+
+[data-suite] .panel {
+  /* keeps suite colours, but on the same purple base */
+  background-image:
+    linear-gradient(158deg,
+      rgba(43, 28, 68, .97) 0%,
+      rgba(30, 19, 50, .98) 55%,
+      rgba(24, 15, 41, .97) 100%
+    ),
+    linear-gradient(145deg,
+      color-mix(in srgb, var(--suite) 62%, white) 0%,
+      var(--suite-soft) 18%,
+      rgba(107, 84, 20, .22) 46%,
+      var(--suite-soft) 74%,
+      color-mix(in srgb, var(--suite) 55%, white) 100%);
+}
+/* ---- FORCE: purple page + panels - must stay last in file ---- */
+html, body, #root {
+  background-color: #120A1E !important;
+  background-image:
+    radial-gradient(900px 500px at 12% -8%, rgba(168, 77, 219, .14), transparent 60%),
+    radial-gradient(900px 600px at 100% 0%, rgba(88, 28, 135, .18), transparent 55%),
+    linear-gradient(180deg, #150E24 0%, #0A0714 100%) !important;
+}
+
+.panel, .panel-glow {
+  background-image:
+    linear-gradient(158deg,
+      rgba(43, 28, 68, .97) 0%,
+      rgba(30, 19, 50, .98) 55%,
+      rgba(24, 15, 41, .97) 100%
+    ) !important;
+  background-color: #241A3A !important;
+  border-color: rgba(168, 77, 219, .28) !important;
 }

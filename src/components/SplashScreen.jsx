@@ -156,9 +156,9 @@ export default function SplashScreen({ onEnter }) {
            both are set, and dvh is the height that tracks Safari's toolbars.
            The vh line is the fallback for anything without dvh. */
         .royal-welcome-shell{position:fixed;inset:0;height:100vh;height:100dvh;
-          z-index:9999;overflow:hidden;background:#060810;
+          z-index:9999;overflow:hidden;background:#120A1E;
           touch-action:none;overscroll-behavior:none}
-        .royal-welcome-frame{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#060810;opacity:0}
+        .royal-welcome-frame{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#120A1E;opacity:0}
         .royal-welcome-frame.is-ready{opacity:1}
         .royal-welcome-shell.is-opening{pointer-events:none}
       `}</style>

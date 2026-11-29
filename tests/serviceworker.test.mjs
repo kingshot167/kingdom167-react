@@ -216,7 +216,7 @@ test('priming asks for nothing that is already local', async () => {
  * The crest screen is the app's. The website's is the nine halls, and while
  * that entrance loads -- it is an iframe inside the React bundle, so it cannot
  * paint until the bundle has landed AND the iframe has loaded -- the cover it
- * sits behind must be the hall it is about to open in, not a flat #060810
+ * sits behind must be the hall it is about to open in, not a flat #120A1E
  * rectangle. That rectangle is what was reported from an iPhone as a black
  * screen at kingdom846.com with nothing on it.
  */

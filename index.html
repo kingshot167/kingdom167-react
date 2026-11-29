@@ -7,7 +7,8 @@
        bars down the left and right. The welcome screen already asked for cover;
        this page, which hosts it, did not. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#06152b" />
+<meta name="theme-color" content="#120A1E" />
+<meta name="color-scheme" content="dark" />
   <meta name="description" content="The official portal for Kingdom 846 (K846) in Kingshot: the crown, the four alliances, bear hunt and KvK schedules, rankings, transfer windows and guides." />
   <title>Kingdom 846 (K846) — Official Kingshot Kingdom Portal</title>
   <!-- One canonical URL. The portal is hash-routed, so every #/route a
@@ -38,7 +39,7 @@
        visibly straight after ENTER THE REALM, which navigates here from the
        welcome screen. The welcome screen was already fading to black correctly;
        the white belonged to this page, arriving. -->
-  <style>html,body{background:#060810;color:#EFE6CF;margin:0}#root{background:#060810;min-height:100vh}
+  <style>html,body{background:#120A1E;color:#EFE6CF;margin:0}#root{background:#120A1E;min-height:100vh}
   /* The welcome screen only exists once React has mounted and its iframe has
      painted. Until then nothing covers this page, so the app underneath is what
      a visitor can catch -- the dashboard appearing first and the entrance
@@ -47,16 +48,16 @@
      comes down only when the entrance is actually ready to be seen.
      The timeout below is a safety line: if the iframe never loads, the veil
      must not strand the site behind a dark rectangle forever. */
-  #boot-veil{position:fixed;inset:0;background:#060810;z-index:10000;pointer-events:none}
+  #boot-veil{position:fixed;inset:0;background:#120A1E;z-index:10000;pointer-events:none}
   #boot-veil.gone{display:none}
   /* On the website the veil wears the hall the entrance is about to open in.
-     It was a flat #060810 rectangle, and since the entrance is an iframe inside
+     It was a flat #120A1E rectangle, and since the entrance is an iframe inside
      the React bundle -- it cannot paint until the bundle has landed AND the
      iframe has loaded -- that rectangle was the whole wait. Reported from an
      iPhone as a black screen at kingdom846.com with nothing on it.
      The image is the same file the entrance itself uses, so this costs no extra
      bytes: the iframe finds it already fetched. */
-  html[data-hall] #boot-veil{background:#060810 var(--k846-hall) center/cover no-repeat}
+  html[data-hall] #boot-veil{background:#120A1E var(--k846-hall) center/cover no-repeat}
   html[data-hall] #boot-veil::after{content:'';position:absolute;inset:0;
     background:radial-gradient(120% 80% at 50% 40%,transparent 0%,rgba(6,8,16,.55) 70%,rgba(6,8,16,.85) 100%)}
 
@@ -75,7 +76,7 @@
      door loads is its own room: see #boot-veil above. */
   #k846-launch{position:fixed;inset:0;height:100vh;height:100dvh;z-index:10001;display:none;
     flex-direction:column;align-items:center;justify-content:center;gap:.85rem;
-    background:radial-gradient(120% 80% at 50% 38%,#141d33 0%,#0a0e1c 58%,#060810 100%);
+    background:radial-gradient(120% 80% at 50% 38%,#201433 0%,#140a1c 58%,#120A1E 100%);
     transition:opacity .42s ease;opacity:1}
   html[data-app-launch] #k846-launch{display:flex}
   #k846-launch.gone{opacity:0;pointer-events:none}
