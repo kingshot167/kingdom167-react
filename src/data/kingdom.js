@@ -16,8 +16,8 @@ import { tracker846 } from './tracker846'
 const sharePct = (n) => Math.round((n / tracker846.kvk.total) * 100)
 
 export const kingdom = {
-  id: 846,
-  name: 'Kingdom 846',
+  id: 167,
+  name: 'Kingdom 167',
   motto: "One Throne. Five Alliances. Maximum Shenanigans.",
   tagline: "167 shades of questionable judgment.",
   season: 'Season of the Fire Tyrant',
@@ -213,23 +213,23 @@ const SCHEDULE_ONE = [
 export const alliances = [
   {
     rank: 1, tag: '[TNW]', name: 'The Nights Watch', power: '31,734,600,086', color: 'gold',
-    leader: 'BanditHeeler', members: 99, lang: 'English & Turkish', slug: 'TNW',
-    tagline: 'First to muster, last to fall back.',
-    desc: "The kingdom's founding alliance and current Castle leadership. Deep veteran core, strongest rally coordination in 846, and the backbone of every KVK matchmaking push.",
-    art: './assets/banner-spiders.webp',
+    leader: 'BanditHeeler', members: 99, lang: 'English & Turkish', slug: 'tnw',
+    tagline: 'We hold the Wall. Someone hold our ale.',
+    desc: "We guard Kingdom 167 from whatever is beyond the Wall, rally when duty calls, and try not to miss arena reset. The realm is safer with us on watch—probably.",
+    art: './assets/banner-nights-watch.webp',
     schedule: SCHEDULE_TNW
   },
   {
     rank: 2, tag: '[RYL]', name: 'RoyalLegionairs', power: '23,589,950,586', color: 'violet',
-    leader: 'Big Daddy T', members: 99, lang: 'English & Turkish', slug: 'TNW',
-    tagline: 'Loud, fast, and impossible to ignore.',
+    leader: 'Big Daddy T', members: 99, lang: 'English & Turkish', slug: 'ryl',
+    tagline: 'Royal by name. Rowdy by nature.',
     desc: 'A high-tempo alliance built around aggressive rallying and constant event turnout. Known for filling every Bear Trap slot and never missing a Fire Tyrant window.',
-    art: './assets/banner-kamilkaze.webp',
+    art: './assets/banner-royallegionairs.webp',
     schedule: SCHEDULE_RYL
   },
   {
     rank: 3, tag: '[JUS]', name: 'Justice', power: '23,057,797,350', color: 'crimson',
-    leader: 'Merrie', members: 99, lang: 'English', slug: 'JUS',
+    leader: 'Merrie', members: 99, lang: 'English', slug: 'jus',
     tagline: 'Discipline on the field, chaos in Discord.',
     desc: 'A tightly organized alliance with a strong internal ranking system and rotating rally leads. Reliable second wave on every Castle Battle.',
     art: './assets/banner-saints-sinners.webp',
@@ -237,15 +237,15 @@ export const alliances = [
   },
   {
     rank: 4, tag: '[ITA]', name: 'Imperium Æternum', power: '19,215,658,611', color: 'blue',
-    leader: 'Penny', members: 201, lang: 'English & Italian', slug: 'ITA',
+    leader: 'Penny', members: 201, lang: 'English & Italian', slug: 'ita',
     tagline: "The kingdom's night shift, always awake.",
     desc: 'A largely Asia-Pacific alliance that keeps 846 covered around the clock. Smaller roster, outsized presence in every off-hours event.',
     art: './assets/banner-icehunters.webp',
     schedule: SCHEDULE_ITA
   },
     {
-    rank: 5, tag: '[ONE]', name: 'One Nation Empire', power: '19,215,658,611', color: 'blue',
-    leader: 'Hugo', members: 201, lang: 'English', slug: 'ONE',
+    rank: 5, tag: '[ONE]', name: 'One Nation Empire', power: '19,215,658,611', color: 'lime',
+    leader: 'Hugo', members: 201, lang: 'English', slug: 'one',
     tagline: "The kingdom's night shift, always awake.",
     desc: 'A largely Asia-Pacific alliance that keeps 846 covered around the clock. Smaller roster, outsized presence in every off-hours event.',
     art: './assets/banner-icehunters.webp',
@@ -636,8 +636,8 @@ export function hasPassed(iso) {
 
 // Shared alliance banner lookup (used by Dashboard, Rankings, Transfer, etc.)
 export const BANNERS = {
-  ryo: './assets/banner-spiders.webp',
-  kzk: './assets/banner-kamilkaze.webp',
+  ryo: './assets/banner-nights-watch.webp',
+  kzk: './assets/banner-royallegionairs.webp',
   sas: './assets/banner-saints-sinners.webp',
   ice: './assets/banner-icehunters.webp',
 }

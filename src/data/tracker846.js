@@ -1,8 +1,8 @@
 // Verified Kingdom 846 tracker snapshot.
 //
 // Sources, and when each block was last read off them:
-// - Kingshot Optimizer: https://kingshotoptimizer.com/kvk-rankings/kingdom/846
-//   KvK block — read 2026-10-11, after KvK 19.
+// - User-provided record and screenshot, received 2026-11-30.
+//   KvK block — supplied through KvK 21.
 // - Kingshot Atlas: https://ks-atlas.com/kingdom/846
 //   Atlas block — read 2026-10-11, after KvK 19, through a browser that runs
 //   the page's JavaScript, which a plain fetch cannot do. Atlas has since moved
@@ -16,29 +16,34 @@
 // off them, because every one of those was previously stored beside the runs
 // and every one of them was a KvK behind by the time anyone looked.
 
-// Newest first. Opponent rank and match quality are as the Optimizer shows them
-// today: an opponent's rank keeps moving after the match, so these rows drift
-// on the source too, and are re-read whole rather than appended to.
+// Newest first. Opponent rank and match quality are from the user-provided
+// record; ranks can change as opponents move on the source.
 const runs = [
-  { kvk: 19, date: '2026-10-10', opponent: 'K719', opponentRank: 351, quality: 4.42, prep: 'W', battle: 'L' },
-  { kvk: 18, date: '2026-09-12', opponent: 'K617', opponentRank: 792, quality: 4.07, prep: 'W', battle: 'W' },
-  { kvk: 17, date: '2026-08-15', opponent: 'K795', opponentRank: 492, quality: 4.25, prep: 'W', battle: 'W' },
-  { kvk: 16, date: '2026-07-18', opponent: 'K623', opponentRank: 30, quality: 5.70, prep: 'W', battle: 'L' },
-  { kvk: 15, date: '2026-06-20', opponent: 'K766', opponentRank: 230, quality: 4.63, prep: 'W', battle: 'W' },
-  { kvk: 14, date: '2026-05-23', opponent: 'K610', opponentRank: 1096, quality: 3.90, prep: 'W', battle: 'W' },
-  { kvk: 13, date: '2026-04-25', opponent: 'K832', opponentRank: 836, quality: 4.03, prep: 'W', battle: 'W' },
-  { kvk: 12, date: '2026-03-28', opponent: 'K777', opponentRank: 168, quality: 4.78, prep: 'L', battle: 'L' },
-  { kvk: 11, date: '2026-02-28', opponent: 'K833', opponentRank: 188, quality: 4.73, prep: 'W', battle: 'W' },
-  { kvk: 10, date: '2026-01-31', opponent: 'K815', opponentRank: 1208, quality: 3.88, prep: 'W', battle: 'W' },
-  { kvk: 9, date: '2026-01-03', opponent: 'K791', opponentRank: 288, quality: 4.53, prep: 'L', battle: 'W' },
-  { kvk: 8, date: '2025-12-06', opponent: 'K840', opponentRank: 769, quality: 4.08, prep: 'W', battle: 'W' },
-  { kvk: 7, date: '2025-11-08', opponent: 'K841', opponentRank: 1550, quality: 3.72, prep: 'W', battle: 'W' },
+  { kvk: 21, date: '2026-12-05', opponent: 'K233', opponentRank: 941, quality: 4.42, prep: 'W', battle: 'W' },
+  { kvk: 20, date: '2026-11-07', opponent: 'K154', opponentRank: 941, quality: 2.79, prep: 'W', battle: 'W' },
+  { kvk: 19, date: '2026-10-10', opponent: 'K151', opponentRank: 1379, quality: 2.67, prep: 'W', battle: 'L' },
+  { kvk: 18, date: '2026-09-12', opponent: 'K200', opponentRank: 118, quality: 3.53, prep: 'W', battle: 'W' },
+  { kvk: 17, date: '2026-08-15', opponent: 'K146', opponentRank: 89, quality: 3.63, prep: 'W', battle: 'W' },
+  { kvk: 16, date: '2026-07-18', opponent: 'K268', opponentRank: 746, quality: 2.52, prep: 'W', battle: 'W' },
+  { kvk: 15, date: '2026-06-20', opponent: 'K396', opponentRank: 291, quality: 2.70, prep: 'W', battle: 'W' },
+  { kvk: 14, date: '2026-05-23', opponent: 'K108', opponentRank: 325, quality: 2.61, prep: 'W', battle: 'L' },
+  { kvk: 13, date: '2026-04-25', opponent: 'K5', opponentRank: 1420, quality: 1.67, prep: 'W', battle: 'W' },
+  { kvk: 12, date: '2026-03-28', opponent: 'K87', opponentRank: 828, quality: 2.02, prep: 'W', battle: 'L' },
+  { kvk: 11, date: '2026-02-28', opponent: 'K188', opponentRank: 883228, quality: 1.86, prep: 'W', battle: 'W' },
+  { kvk: 10, date: '2026-01-31', opponent: 'K120', opponentRank: 1162, quality: 1.32, prep: 'W', battle: 'W' },
+  { kvk: 9, date: '2026-01-03', opponent: 'K151', opponentRank: 683, quality: 1.67, prep: 'L', battle: 'L' },
+  { kvk: 8, date: '2025-12-06', opponent: 'K127', opponentRank: 313, quality: 1.98, prep: 'W', battle: 'L' },
+  { kvk: 7, date: '2025-11-08', opponent: 'K134', opponentRank: 506, quality: 1.54, prep: 'L', battle: 'W' },
+  { kvk: 6, date: '2025-10-11', opponent: 'K154', opponentRank: 515, quality: 1.58, prep: 'L', battle: 'L' },
+  { kvk: 5, date: '2025-09-13', opponent: 'K136', opponentRank: 283, quality: 2.10, prep: 'L', battle: 'L' },
+  { kvk: 4, date: '2025-08-16', opponent: 'K146', opponentRank: 28, quality: 2.34, prep: 'W', battle: 'W' },
+  { kvk: 3, date: '2025-07-19', opponent: 'K157', opponentRank: 122, quality: 2.00, prep: 'W', battle: 'L' },
 ]
 
 const count = (fn) => runs.filter(fn).length
 
 // A phase record, counted rather than stored. Matches what the Optimizer
-// publishes beside it (prep 11-2, battle 10-3) -- which is the point: if a run
+// publishes beside it -- which is the point: if a run
 // is added and these disagree with the source, the run was typed wrong.
 function phase(key) {
   const wins = count((r) => r[key] === 'W')
@@ -122,21 +127,21 @@ const ratingHistory = [
 ]
 
 export const tracker846 = {
-  tier: 'S-Tier',
+  tier: 'A-Tier',
   atlas: {
     // Read off the live profile header on the date below.
     verified: '2026-10-11',
-    rating: 1196.9,
-    rank: 30,
-    prep: { rating: 1221.4, rank: 80 },
-    battle: { rating: 1176.8, rank: 48 },
+    rating: 1107.8,
+    rank: 198,
+    prep: { rating: 1023.4, rank: 788 },
+    battle: { rating: 1211.0, rank: 102 },
     // "Mystic Trials Top 100 Total" on the same header.
-    mystic: { total: 224722, rank: 112 },
+    mystic: { total: 2496.3, rank: 94 },
     trend,
     history: ratingHistory.map((point) => ({ ...point })),
   },
   kvk: {
-    verified: '2026-10-11',
+    verified: '2026-11-30',
     total: runs.length,
     dominations,
     dominationRate: Math.round((dominations / runs.length) * 100),
@@ -146,8 +151,8 @@ export const tracker846 = {
     prep: phase('prep'),
     battle: phase('battle'),
     // Published by the Optimizer, not derivable: its rating model is its own.
-    rating: 2.885,
-    rank: 25,
+    rating: 1.924,
+    rank: 189,
     latest: { ...runs[0] },
     // The hardest draw the kingdom has had, by the source's own match quality.
     toughest: runs.reduce((hardest, run) => (run.quality > hardest.quality ? run : hardest)),

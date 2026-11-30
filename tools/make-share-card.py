@@ -178,7 +178,7 @@ for ch in "THE AUBERGINE COURT":
     x += d.textlength(ch, font=fe) + 5.4
 
 draw_text_gold(card, (TX, 196), "KINGDOM", fnt(SERIF_B, 72), track=2.2)
-draw_text_gold(card, (TX, 278), "846", fnt(SERIF_B, 72), track=2.2)
+draw_text_gold(card, (TX, 278), "167", fnt(SERIF_B, 72), track=2.2)
 
 d = ImageDraw.Draw(card)
 d.line([(TX, 376), (TX + 250, 376)], fill=GOLD + (215,), width=3)

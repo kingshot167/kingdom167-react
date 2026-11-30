@@ -70,7 +70,7 @@ export default function AppHeader({
       {appMode && <img src="./assets/crest-167-sm.webp" alt="" width="28" height="28" className="h-7 w-7 shrink-0 sm:hidden" />}
       <img src="./assets/crest-167-sm.webp" alt="" width="32" height="32" className="crest-pulse h-8 w-8 hidden sm:block shrink-0" />
       <div className="min-w-0 flex-1">
-        <div className="eyebrow hidden truncate sm:block">Kingdom 846 · {title}</div>
+        <div className="eyebrow hidden truncate sm:block">Kingdom 167 · {title}</div>
         <div className="truncate font-display text-base font-bold text-gold-bright">{title}</div>
       </div>
       <div className="mr-1 flex shrink-0 flex-col items-end sm:mr-2">

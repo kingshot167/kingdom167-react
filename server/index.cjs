@@ -2358,8 +2358,8 @@ const COUNT_WORDS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 
 // they do not. Picking one alliance's banner for a mixed day would quietly say
 // the day belonged to them.
 const ALLIANCE_BANNERS = {
-  ryo: '/assets/banner-spiders.png',
-  kzk: '/assets/banner-kamilkaze.png',
+  ryo: '/assets/banner-nights-watch.png',
+  kzk: '/assets/banner-royallegionairs.png',
   sas: '/assets/banner-saints-sinners.png',
   ice: '/assets/banner-icehunters.png',
 }

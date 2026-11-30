@@ -19,13 +19,13 @@
  */
 
 const record = {
-  wars: 13,
-  dominations: 9,
+  wars: 19,
+  dominations: 13,
   comebacks: 1,
-  reversals: 2,
+  reversals: 4,
   invasions: 1,
-  prepRecord: '11-2',
-  battleRecord: '10-3',
+  prepRecord: '17-2',
+  battleRecord: '14-5',
   rating: 2.885,
   ratingRank: 25,
   atlasRating: 1196.9,

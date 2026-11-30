@@ -14,7 +14,7 @@
  * If a run is ever mistyped, the derivation walks away from them and these
  * fail -- which is the only way this file can be wrong and still look right.
  *
- * Figures below are from the profiles as read on 2026-10-11, after KvK 19.
+ * The run-derived figures below reflect the user-provided record through KvK 21.
  */
 import test from 'node:test'
 import assert from 'node:assert/strict'
@@ -22,30 +22,30 @@ import { tracker846 } from '../src/data/tracker846.js'
 
 const { kvk, atlas } = tracker846
 
-test('the runs reproduce the records both sources publish', () => {
-  assert.equal(kvk.total, 13)
-  assert.equal(kvk.prep.record, '11-2', 'Atlas and the Optimizer both print prep 11-2')
-  assert.equal(kvk.battle.record, '10-3', 'both print battle 10-3')
-  assert.equal(kvk.prep.winRate, 85)
-  assert.equal(kvk.battle.winRate, 77)
+test('the runs reproduce their derived record totals', () => {
+  assert.equal(kvk.total, 19)
+  assert.equal(kvk.prep.record, '17-2')
+  assert.equal(kvk.battle.record, '14-5')
+  assert.equal(kvk.prep.winRate, 89)
+  assert.equal(kvk.battle.winRate, 74)
 })
 
 test('the four outcome kinds add up to every KvK played', () => {
-  // Atlas's own header: 9 / 1 / 2 / 1 of 13.
-  assert.equal(kvk.dominations, 9)
+  // Counted from the supplied run history.
+  assert.equal(kvk.dominations, 13)
   assert.equal(kvk.comebacks, 1)
-  assert.equal(kvk.reversals, 2)
+  assert.equal(kvk.reversals, 4)
   assert.equal(kvk.invasions, 1)
   assert.equal(kvk.dominations + kvk.comebacks + kvk.reversals + kvk.invasions, kvk.total,
     'every KvK is exactly one of the four, so a gap means a run has no outcome')
-  assert.equal(kvk.dominationRate, 69)
+  assert.equal(kvk.dominationRate, 68)
 })
 
-test('the streaks are the ones the profile shows', () => {
-  assert.equal(kvk.prep.streak, '7W')
-  assert.equal(kvk.prep.best, '7W')
-  assert.equal(kvk.battle.streak, '1L')
-  assert.equal(kvk.battle.best, '5W')
+test('the streaks match the supplied run history', () => {
+  assert.equal(kvk.prep.streak, '3W')
+  assert.equal(kvk.prep.best, '9W')
+  assert.equal(kvk.battle.streak, '3L')
+  assert.equal(kvk.battle.best, '9W')
 })
 
 test('the history is whole, newest first, with no repeated KvK', () => {
@@ -71,12 +71,11 @@ test('the trend agrees with the record it is drawn from', () => {
   const oldestFirst = [...kvk.history].reverse()
   assert.equal(atlas.trend.length, kvk.total, 'the trend must have a point per KvK')
   oldestFirst.forEach((run, i) => assert.equal(atlas.trend[i].kvk, run.kvk, 'trend points must line up with the runs'))
-  // Atlas's Performance Trend at the points read off it on 2026-09-13 -- the
-  // last two KvKs before this one -- and where the record now ends.
+  // The cumulative win rates derived from the supplied run history.
   const at = (n) => atlas.trend.find((p) => p.kvk === n)
-  assert.deepEqual([at(17).prepWinRate, at(17).battleWinRate], [81.8, 81.8])
-  assert.deepEqual([at(18).prepWinRate, at(18).battleWinRate], [83.3, 83.3])
-  assert.deepEqual([at(19).prepWinRate, at(19).battleWinRate], [84.6, 76.9])
+  assert.deepEqual([at(19).prepWinRate, at(19).battleWinRate], [89.5, 73.7])
+  assert.deepEqual([at(20).prepWinRate, at(20).battleWinRate], [90, 70])
+  assert.deepEqual([at(21).prepWinRate, at(21).battleWinRate], [89.5, 73.7])
 })
 
 test('the Atlas ratings are the ones the profile header prints', () => {
@@ -103,7 +102,8 @@ const advisor = require_('../server/ai/record.cjs')
 
 test('the rating and ranking histories line up with the record and end on the published figures', () => {
   const oldestFirst = [...kvk.history].reverse()
-  assert.deepEqual(atlas.history.map((p) => p.kvk), oldestFirst.map((r) => r.kvk), 'a history point per KvK, oldest first')
+  assert.deepEqual(atlas.history.map((p) => p.kvk), oldestFirst.filter((r) => r.kvk >= 7 && r.kvk <= 19).map((r) => r.kvk),
+    'Atlas history retains only the previously verified range, oldest first')
   const last = atlas.history.at(-1)
   // The last point is what the profile header prints, not a reading.
   assert.deepEqual([last.rating, last.battleRating, last.prepRating], [atlas.rating, atlas.battle.rating, atlas.prep.rating])

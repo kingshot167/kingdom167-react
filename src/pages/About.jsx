@@ -141,7 +141,7 @@ export default function About() {
               <Pill tone="blue">KvK #{latestKvk.kvk}</Pill>
               <Pill tone="red">vs {latestKvk.opponent}</Pill>
             </div>
-            <h1 className="gilt-display mt-3 font-decorative text-[26px] font-black leading-tight tracking-[.03em] sm:text-3xl md:text-4xl">KINGDOM 846</h1>
+            <h1 className="gilt-display mt-3 font-decorative text-[26px] font-black leading-tight tracking-[.03em] sm:text-3xl md:text-4xl">KINGDOM 167</h1>
             <p className="mt-1.5 font-display text-[11px] tracking-[.1em] text-gold-bright/85 md:text-xs">“{kingdom.motto}”</p>
             <p className="mx-auto mt-3 max-w-xl text-[13px] leading-relaxed text-parchment/70">
               An <span className="text-gold-bright">{tracker846.tier}</span> realm of five alliances under one crown — disciplined in preparation, coordinated in the rally, kingdom-first in command. Latest chapter: <span className="text-gold-bright">K846 vs {latestKvk.opponent}</span>.
@@ -262,7 +262,7 @@ export default function About() {
 
       <Panel glow className="relative overflow-hidden p-0">
         <div className="relative h-56">
-          <ArtImage src="./assets/art-season-opening.webp" alt="Kingdom 846 royal season artwork" className="h-full w-full" />
+          <ArtImage src="./assets/art-season-opening.webp" alt="Kingdom 167 royal season artwork" className="h-full w-full" />
           <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(14,18,32,0.85) 0%, rgba(14,18,32,0.6) 50%, rgba(14,18,32,0.9) 100%)' }} />
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-6">
             <div className="eyebrow text-gold-bright" style={{ textShadow: '0 2px 12px rgba(0,0,0,1)' }}>The Realm</div>

@@ -1,4 +1,4 @@
-# Deploying Kingdom 846 to the Cloud
+# Deploying Kingdom 167 to the Cloud
 
 The app is **Express + SQLite (better-sqlite3) + React**. One Node server serves
 both the API and the built site, with a persistent volume for the database so
@@ -81,20 +81,21 @@ persist, mount an EBS or EFS volume.
 
 Vercel is serverless, so it cannot run the Express+SQLite backend persistently.
 If you want the frontend on Vercel + `kingdom846.com`:
+
 - Deploy the static frontend (`dist/`) to Vercel for the custom domain.
 - Move the backend + database to a managed store: either a persistent-host
   container (above) or switch the SQLite layer to **Turso** (libSQL) / managed
   Postgres so a serverless API can reach it.
-This is a larger change — ask and I'll wire it up.
+  This is a larger change — ask and I'll wire it up.
 
 ## Environment variables (all clouds)
 
-| Var | Required | Purpose |
-|---|---|---|
-| `SESSION_SECRET` | yes | signs auth tokens (auto-generated on Render) |
-| `DB_PATH` | yes (cloud) | path to the SQLite file inside the persistent volume, e.g. `/data/data.db` |
-| `PORT` | no | defaults to 5000; most clouds set this |
-| `NODE_ENV` | no | set to `production` to serve the built frontend |
+| Var              | Required    | Purpose                                                                    |
+| ---------------- | ----------- | -------------------------------------------------------------------------- |
+| `SESSION_SECRET` | yes         | signs auth tokens (auto-generated on Render)                               |
+| `DB_PATH`        | yes (cloud) | path to the SQLite file inside the persistent volume, e.g. `/data/data.db` |
+| `PORT`           | no          | defaults to 5000; most clouds set this                                     |
+| `NODE_ENV`       | no          | set to `production` to serve the built frontend                            |
 
 ## Health check
 
@@ -119,14 +120,14 @@ row, but not against losing the disk — the copy and the original die together.
 
 Set these four and every verified backup is also uploaded to object storage:
 
-| Variable | Example | Notes |
-|---|---|---|
-| `BACKUP_S3_ENDPOINT` | `https://<account>.r2.cloudflarestorage.com` | No bucket in the URL |
-| `BACKUP_S3_BUCKET` | `kingdom846-backups` | Create it first |
-| `BACKUP_S3_KEY` | *access key id* | |
-| `BACKUP_S3_SECRET` | *secret access key* | Set it as a secret, never in `render.yaml` |
-| `BACKUP_S3_REGION` | `auto` | Optional. `auto` for R2, a real region for AWS |
-| `BACKUP_S3_PREFIX` | `kingdom846` | Optional folder inside the bucket |
+| Variable             | Example                                      | Notes                                          |
+| -------------------- | -------------------------------------------- | ---------------------------------------------- |
+| `BACKUP_S3_ENDPOINT` | `https://<account>.r2.cloudflarestorage.com` | No bucket in the URL                           |
+| `BACKUP_S3_BUCKET`   | `kingdom846-backups`                         | Create it first                                |
+| `BACKUP_S3_KEY`      | _access key id_                              |                                                |
+| `BACKUP_S3_SECRET`   | _secret access key_                          | Set it as a secret, never in `render.yaml`     |
+| `BACKUP_S3_REGION`   | `auto`                                       | Optional. `auto` for R2, a real region for AWS |
+| `BACKUP_S3_PREFIX`   | `kingdom846`                                 | Optional folder inside the bucket              |
 
 Any S3-compatible provider works — Cloudflare R2, Backblaze B2, Wasabi, AWS S3,
 MinIO. R2 and B2 both have free tiers far larger than this database needs.

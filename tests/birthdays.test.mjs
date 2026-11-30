@@ -142,11 +142,11 @@ test('devices can turn birthdays off for themselves', () => {
 
 test('the notification wears the alliance banner when they all share one', () => {
   const ryo = [{ name: 'Shoni', alliance_slug: 'ryo' }]
-  assert.equal(server.birthdayBanner(ryo), '/assets/banner-spiders.png')
-  assert.equal(server.birthdayNotification(ryo).image, '/assets/banner-spiders.png')
+  assert.equal(server.birthdayBanner(ryo), '/assets/banner-nights-watch.png')
+  assert.equal(server.birthdayNotification(ryo).image, '/assets/banner-nights-watch.png')
 
   const bothRyo = [{ name: 'A', alliance_slug: 'ryo' }, { name: 'B', alliance_slug: 'ryo' }]
-  assert.equal(server.birthdayBanner(bothRyo), '/assets/banner-spiders.png')
+  assert.equal(server.birthdayBanner(bothRyo), '/assets/banner-nights-watch.png')
 
   // Mixed alliances get the throne room. Choosing one of them would quietly
   // say the day belonged to that alliance.

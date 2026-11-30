@@ -12,7 +12,8 @@ const colorMap = {
   gold: { ring: 'ring-gold/40', text: 'text-gold', bg: 'bg-gold/10', grad: 'from-gold/30 to-gold/5' },
   violet: { ring: 'ring-violet-400/40', text: 'text-violet-300', bg: 'bg-violet-400/10', grad: 'from-violet-400/30 to-violet-400/5' },
   crimson: { ring: 'ring-rose-400/40', text: 'text-rose-300', bg: 'bg-rose-400/10', grad: 'from-rose-400/30 to-rose-400/5' },
-  blue: { ring: 'ring-sky-400/40', text: 'text-sky-300', bg: 'bg-sky-400/10', grad: 'from-sky-400/30 to-sky-400/5' }
+  blue: { ring: 'ring-sky-400/40', text: 'text-sky-300', bg: 'bg-sky-400/10', grad: 'from-sky-400/30 to-sky-400/5' },  
+  lime: { ring: 'ring-lime-400/40', text: 'text-lime-300', bg: 'bg-lime-400/10', grad: 'from-lime-400/30 to-lime-400/5' }
 }
 
 function RankBadge({ rank }) {
@@ -57,8 +58,8 @@ export default function Alliances() {
     <div className="space-y-6">
       <PageHeader
         eyebrow="The Council"
-        title="Alliances of 846"
-        subtitle="The five pillars of Kingdom 846 — the alliances and the council that hold the realm together."
+        title="Alliances of 167"
+        subtitle="The five pillars of Kingdom 167 — the alliances and the council that hold the realm together."
         art="./assets/hero-council.webp"
       />
 
