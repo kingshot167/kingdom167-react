@@ -19,7 +19,7 @@ export const kingdom = {
   id: 846,
   name: 'Kingdom 846',
   motto: "One Throne. Five Alliances. Maximum Shenanigans.",
-  tagline: "Where legends are forged in fire and crowned in gold.",
+  tagline: "167 shades of questionable judgment.",
   season: 'Season of the Fire Tyrant',
   // Kingdom status.
   //
