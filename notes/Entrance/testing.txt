@@ -1,0 +1,14 @@
+add ?appmode=1 to website to to mobile view
+add ?appmode=0 to website to to browser view
+
+How it decides which one to show
+This is the clever bit. It doesn't check screen size, it checks how it's running:
+
+| src/lib/appMode.js | Detects app mode and stamps data-app-mode on <html>. |
+
+Logic is:
+
+Is it running installed? - checks display-mode: standalone - that's true when it's launched from home screen / installed, false when it's just a browser tab
+Override for testing: ?appmode=1 forces app mode in a normal tab, ?appmode=0 forces website mode. "It lasts for the session. Handy for checking a change to the tab bar without reinstalling"
+It stamps data-app-mode="1" or "0" on <html>
+CSS + React read that flag and switch everything:

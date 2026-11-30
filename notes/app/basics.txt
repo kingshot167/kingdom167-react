@@ -1,0 +1,8 @@
+src/components/AppLaunch.jsx     The ∼1s launch splash in app mode only
+src/lib/appMode.js               Detects standalone vs browser, handles 
+                                 ?appmode= override
+src/components/TabBar.jsx        Bottom tab bar, only in app mode
+src/index.css (APP MODE section) "The rules that turn off the browser behaviours"
+                                 - no zoom, no pull-refresh, no tap flash
+public/manifest.webmanifest      Tells the phone it's installable, standalone display, icons
+public/sw.js                     Service worker - lets it launch offline

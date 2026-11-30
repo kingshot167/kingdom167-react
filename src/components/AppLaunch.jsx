@@ -2,11 +2,7 @@ import { useEffect, useRef } from 'react'
 
 /* The launch screen shown when the portal opens as an installed app.
  *
- * The website's entrance -- the nine halls and ENTER THE REALM -- is a front
- * door, and a front door is right for somewhere you arrive at. An app is
- * somewhere you already live: you tap the icon because you want the rankings,
- * and being asked to knock every single time is the single loudest thing
- * saying "this is a web page in disguise".
+ * The website's entrance -- the nine halls and ENTER THE REALM -- 
  *
  * The screen itself is no longer here. It is markup and inline CSS in
  * index.html, because a React component cannot be drawn until 370 kB of JS and

@@ -1,0 +1,9 @@
+App mode vs website mode - appMode.js only switches layout (drawer vs tab bar, entrance vs AppLaunch). It doesn't change colours.
+
+So if you wanted to re-skin K167
+You'd only need to change 3 places:
+
+tailwind.config.js - change the palette to your K167 purple / alliance colours
+index.html - change <meta name="theme-color"> to match
+public/manifest.webmanifest - change theme_color + background_color to match
+Everything else - all the bg-xxx / text-xxx classes in src/ - would pick it up automatically.

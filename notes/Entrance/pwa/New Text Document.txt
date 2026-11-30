@@ -1,0 +1,6 @@
+
+src/components/AppLaunch.jsx - "The launch screen shown in app mode"
+public/sw.js - service worker for offline + caching
+src/lib/pwa.js - registration, install prompt
+src/components/InstallPrompt.jsx - install + "new version ready" banners
+

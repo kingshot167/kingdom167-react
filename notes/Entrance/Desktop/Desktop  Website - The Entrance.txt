@@ -1,0 +1,1 @@
+Open URL → Check appMode = website → Show Entrance (nine halls) → Click ENTER THE REALM → Show Home + Hamburger drawer
