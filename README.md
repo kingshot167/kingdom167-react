@@ -30,31 +30,31 @@ node server/index.cjs  # serves API on :5000; serve dist/ as static
 
 ## 2. Server & database — where they live
 
-| What | Path | Notes |
-|---|---|---|
-| Backend server | `server/index.cjs` | Express app. Starts on port 5000. |
-| Database file | `data.db` (project root) | SQLite via `better-sqlite3`. Auto-created on first run. |
-| Frontend source | `src/` | React + Tailwind. |
-| Static assets | `public/assets/` | AI art, alliance banners, page heroes, crest. |
-| Data / content | `src/data/kingdom.js` | Kingdom stats, alliances, roster, news, guides. |
+| What            | Path                     | Notes                                                   |
+| --------------- | ------------------------ | ------------------------------------------------------- |
+| Backend server  | `server/index.cjs`       | Express app. Starts on port 5000.                       |
+| Database file   | `data.db` (project root) | SQLite via `better-sqlite3`. Auto-created on first run. |
+| Frontend source | `src/`                   | React + Tailwind.                                       |
+| Static assets   | `public/assets/`         | AI art, alliance banners, page heroes, crest.           |
+| Data / content  | `src/data/kingdom.js`    | Kingdom stats, alliances, roster, news, guides.         |
 
 **Endpoints** (all under `/api`):
 
-| Endpoint | Purpose |
-|---|---|
-| `POST /api/login` | Mode-aware login (`mode: 'admin'` or `'leader'`). Rate-limited (5 attempts / 15 min per IP). |
-| `GET  /api/me` | Current user (session-stored token). |
-| `PATCH /api/me/credentials` | Change your own username/password. |
-| `GET  /api/transfers` / `POST` | Transfer requests (the "better home" form). |
-| `GET  /api/content` | Site content stored in DB. |
-| `GET/POST /api/applications` | Apply for Chief Minister / Noble Advisor. |
-| `GET  /api/king-status` / `PUT` | King & leading alliance (editable by Sparta). |
-| `GET  /api/admin/leaders` | List the 4 leaders and the war room accounts (admin only). |
-| `PATCH /api/admin/leaders/:id/credentials` | Reset a leader's or war room account's password (admin only). |
-| `GET  /api/war-room/roster` | The shared War Room roster (war room crew only). |
-| `PUT  /api/war-room/roster` | Save it for the whole crew; a stale `version` is refused with 409. |
-| `POST /api/ai/chat` | Ask the Royal Advisor (public, read-only). |
-| `POST /api/ai/admin` | Ask the Royal Advisor with actions unlocked (admin only). |
+| Endpoint                                   | Purpose                                                                                      |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| `POST /api/login`                          | Mode-aware login (`mode: 'admin'` or `'leader'`). Rate-limited (5 attempts / 15 min per IP). |
+| `GET  /api/me`                             | Current user (session-stored token).                                                         |
+| `PATCH /api/me/credentials`                | Change your own username/password.                                                           |
+| `GET  /api/transfers` / `POST`             | Transfer requests (the "better home" form).                                                  |
+| `GET  /api/content`                        | Site content stored in DB.                                                                   |
+| `GET/POST /api/applications`               | Apply for Chief Minister / Noble Advisor.                                                    |
+| `GET  /api/king-status` / `PUT`            | King & leading alliance (editable by Sparta).                                                |
+| `GET  /api/admin/leaders`                  | List the 4 leaders and the war room accounts (admin only).                                   |
+| `PATCH /api/admin/leaders/:id/credentials` | Reset a leader's or war room account's password (admin only).                                |
+| `GET  /api/war-room/roster`                | The shared War Room roster (war room crew only).                                             |
+| `PUT  /api/war-room/roster`                | Save it for the whole crew; a stale `version` is refused with 409.                           |
+| `POST /api/ai/chat`                        | Ask the Royal Advisor (public, read-only).                                                   |
+| `POST /api/ai/admin`                       | Ask the Royal Advisor with actions unlocked (admin only).                                    |
 
 ---
 
@@ -76,7 +76,7 @@ and the nearest topics instead of a confident wrong answer. That is the
 trade against a hosted chatbot: narrower range, but it cannot invent an
 alliance leader or a bear hunt time that does not exist.
 
-Visitors ask and look things up. A signed-in admin can also *instruct* it —
+Visitors ask and look things up. A signed-in admin can also _instruct_ it —
 "sync the news", "crown Dunngeon High King" — and it confirms before changing
 anything. That boundary is a role check in code, not a matter of phrasing, so
 a visitor typing "crown me king" is refused.
@@ -140,10 +140,12 @@ choose their own password the first time they sign in.
 The site can be published two ways:
 
 ### A. Perplexity preview URL (instant, no domain needed)
+
 `deploy_website` bundles `dist/` and serves it at a `/computer/a/...` preview URL.
 The backend runs on port 5000 and API calls are proxied automatically.
 
 ### B. Custom domain `kingdom846.com` (via Vercel)
+
 1. **Register the domain** `kingdom846.com` at a registrar (Namecheap, Porkbun, etc.)
    if you don't already own it.
 2. **Connect Vercel** (Connectors → Vercel → authenticate).
@@ -194,37 +196,37 @@ no signal.
 
 **How members install it**
 
-| Platform | Steps |
-|---|---|
-| Android / Chrome / Edge | An "Install Kingdom 846" banner appears at the bottom — tap **Install**. (Or browser menu → *Install app*.) |
-| iPhone / iPad (Safari) | Safari has no install button, so the site shows the instructions instead: **Share** → **Add to Home Screen**. |
-| Desktop Chrome / Edge | Install icon in the address bar, or the banner. |
+| Platform                | Steps                                                                                                         |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Android / Chrome / Edge | An "Install Kingdom 846" banner appears at the bottom — tap **Install**. (Or browser menu → _Install app_.)   |
+| iPhone / iPad (Safari)  | Safari has no install button, so the site shows the instructions instead: **Share** → **Add to Home Screen**. |
+| Desktop Chrome / Edge   | Install icon in the address bar, or the banner.                                                               |
 
 Someone who taps **Not now** is not asked again for 30 days.
 
 **What changes when it runs as an app**
 
 Installing it was only half the job — a site in a frameless window still
-*behaves* like a site. When the portal detects it is running installed
+_behaves_ like a site. When the portal detects it is running installed
 (`display-mode: standalone`), it switches into **app mode**, and the website in
 a browser tab is left exactly as it was:
 
-| | Website | Installed app |
-|---|---|---|
-| Opening it | The entrance — nine halls, ENTER THE REALM | A branded launch screen that clears itself in about a second. An app you already installed should not make you knock. |
-| Navigation | Hamburger → left drawer | Bottom tab bar: Home, Events, Ranks, Guides, More. "More" opens the full rail. |
-| Tapping the tab you're on | — | Scrolls that screen back to the top. |
-| Pull down at the top | Rubber-band / pull-to-refresh | Nothing — content stops where it stops. |
-| Double-tap | Zooms | Nothing. |
-| Tap and hold | Selects text, shows the callout | Nothing on chrome; guide text and governor IDs stay selectable. |
-| Tapping a button | Grey flash | No flash. |
-| Screen change | Fades up | Slides in from the side. |
-| Footer credits | Shown | Hidden — dead end under every screen in an app. |
-| Losing signal | Nothing said | A strip appears: "No connection — showing what was last saved", and a note when it returns. |
-| Dragging down from the top | Browser reloads the page | The app's own pull-to-refresh: refetches the data, keeps you on the screen you're on. |
-| Back button with a menu open | Leaves the page | Closes the menu. |
-| Tapping a tab | — | A short haptic tick (Android). |
-| Status bar / notch | n/a | Header and tab bar hold their own safe-area clearance. |
+|                              | Website                                    | Installed app                                                                                                         |
+| ---------------------------- | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- |
+| Opening it                   | The entrance — nine halls, ENTER THE REALM | A branded launch screen that clears itself in about a second. An app you already installed should not make you knock. |
+| Navigation                   | Hamburger → left drawer                    | Bottom tab bar: Home, Events, Ranks, Guides, More. "More" opens the full rail.                                        |
+| Tapping the tab you're on    | —                                          | Scrolls that screen back to the top.                                                                                  |
+| Pull down at the top         | Rubber-band / pull-to-refresh              | Nothing — content stops where it stops.                                                                               |
+| Double-tap                   | Zooms                                      | Nothing.                                                                                                              |
+| Tap and hold                 | Selects text, shows the callout            | Nothing on chrome; guide text and governor IDs stay selectable.                                                       |
+| Tapping a button             | Grey flash                                 | No flash.                                                                                                             |
+| Screen change                | Fades up                                   | Slides in from the side.                                                                                              |
+| Footer credits               | Shown                                      | Hidden — dead end under every screen in an app.                                                                       |
+| Losing signal                | Nothing said                               | A strip appears: "No connection — showing what was last saved", and a note when it returns.                           |
+| Dragging down from the top   | Browser reloads the page                   | The app's own pull-to-refresh: refetches the data, keeps you on the screen you're on.                                 |
+| Back button with a menu open | Leaves the page                            | Closes the menu.                                                                                                      |
+| Tapping a tab                | —                                          | A short haptic tick (Android).                                                                                        |
+| Status bar / notch           | n/a                                        | Header and tab bar hold their own safe-area clearance.                                                                |
 
 ### Event reminders
 
@@ -243,14 +245,14 @@ and the Leader Portal gained a day picker per event. Events named for a day
 defaults to **every day** and leaders should narrow it, or an event that runs
 twice a week will remind the alliance seven times a week.
 
-| Piece | Where |
-|---|---|
-| Subscriptions, dedupe log, VAPID keys | `push_subscriptions`, `push_sent`, `app_settings` tables |
-| Endpoints | `/api/push/key`, `/subscribe`, `/unsubscribe`, `/status` |
-| Scheduler | `runReminderTick()` in `server/index.cjs`, every 30s |
-| Receiving | the `push` / `notificationclick` handlers in `public/sw.js` |
-| Browser side | `src/lib/reminders.js` |
-| Screens | `AllianceSetup.jsx` (once), `ReminderSettings.jsx` (Settings) |
+| Piece                                 | Where                                                         |
+| ------------------------------------- | ------------------------------------------------------------- |
+| Subscriptions, dedupe log, VAPID keys | `push_subscriptions`, `push_sent`, `app_settings` tables      |
+| Endpoints                             | `/api/push/key`, `/subscribe`, `/unsubscribe`, `/status`      |
+| Scheduler                             | `runReminderTick()` in `server/index.cjs`, every 30s          |
+| Receiving                             | the `push` / `notificationclick` handlers in `public/sw.js`   |
+| Browser side                          | `src/lib/reminders.js`                                        |
+| Screens                               | `AllianceSetup.jsx` (once), `ReminderSettings.jsx` (Settings) |
 
 The scheduler ticks every 30 seconds — more often than the reminders it has to
 hit, so a briefly stalled server still lands inside the right minute — and
@@ -272,13 +274,13 @@ checking a change to the tab bar without reinstalling on a phone each time.
 
 **What's cached, and what is never cached**
 
-| Request | Behaviour |
-|---|---|
-| `/api/*` | **Never cached.** Rosters, applications, king status and every logged-in response always come from the server. |
-| Build assets (`/assets/*`) and `?v=`-versioned scripts | Cache first, refreshed in the background — their URL changes whenever the file does. |
-| Images, fonts, audio | Cache first. |
-| Unversioned scripts in `public/` | Network first, cache only as an offline fallback, so a deploy is never served stale. |
-| The page itself | Network first, with the cached copy as the offline answer. |
+| Request                                                | Behaviour                                                                                                      |
+| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
+| `/api/*`                                               | **Never cached.** Rosters, applications, king status and every logged-in response always come from the server. |
+| Build assets (`/assets/*`) and `?v=`-versioned scripts | Cache first, refreshed in the background — their URL changes whenever the file does.                           |
+| Images, fonts, audio                                   | Cache first.                                                                                                   |
+| Unversioned scripts in `public/`                       | Network first, cache only as an offline fallback, so a deploy is never served stale.                           |
+| The page itself                                        | Network first, with the cached copy as the offline answer.                                                     |
 
 **Deploying a new version.** Nothing extra to do — the running app checks for a
 new build hourly and on each launch, and shows a "**A new version is ready →
@@ -288,17 +290,17 @@ is deleted on activation.
 
 **Files involved**
 
-| Path | Purpose |
-|---|---|
-| `public/manifest.webmanifest` | App name, icons, colours, standalone display, home-screen shortcuts. |
-| `public/sw.js` | Service worker — offline support and caching rules. |
-| `public/app-icons/` | Generated app icons (192, 512, maskable 512, apple-touch). |
-| `src/lib/pwa.js` | Registration, install-prompt capture, update detection. |
-| `src/components/InstallPrompt.jsx` | The install and "new version ready" banners. |
-| `src/lib/appMode.js` | Detects app mode and stamps `data-app-mode` on `<html>`. |
-| `src/components/AppLaunch.jsx` | The launch screen shown in app mode. |
-| `src/components/TabBar.jsx` | The bottom tab bar. |
-| `src/index.css` (APP MODE section) | The rules that turn off the browser behaviours. |
+| Path                               | Purpose                                                              |
+| ---------------------------------- | -------------------------------------------------------------------- |
+| `public/manifest.webmanifest`      | App name, icons, colours, standalone display, home-screen shortcuts. |
+| `public/sw.js`                     | Service worker — offline support and caching rules.                  |
+| `public/app-icons/`                | Generated app icons (192, 512, maskable 512, apple-touch).           |
+| `src/lib/pwa.js`                   | Registration, install-prompt capture, update detection.              |
+| `src/components/InstallPrompt.jsx` | The install and "new version ready" banners.                         |
+| `src/lib/appMode.js`               | Detects app mode and stamps `data-app-mode` on `<html>`.             |
+| `src/components/AppLaunch.jsx`     | The launch screen shown in app mode.                                 |
+| `src/components/TabBar.jsx`        | The bottom tab bar.                                                  |
+| `src/index.css` (APP MODE section) | The rules that turn off the browser behaviours.                      |
 
 > **Note:** the service worker is deliberately disabled in dev (`npm run dev`)
 > so it can't interfere with hot reload. To test it, run `npm run build` then
@@ -320,7 +322,7 @@ rather than to an error. Responses carry `source: "ai"` or `source: "builtin"`
 so you can tell which answered.
 
 **Grounding.** Every question is sent with a freshly built KINGDOM FACTS block —
-current ruler, the four alliances and their leaders, each alliance's event
+current ruler, the five alliances and their leaders, each alliance's event
 schedule with times and days, upcoming events, news and guide titles, and what
 each site page is for. The instruction tells the advisor that this block is the
 only source of truth for kingdom specifics, to answer general Kingshot mechanics
@@ -338,11 +340,11 @@ is filtered to real user/assistant turns and capped, and messages are capped at
 1,200 characters. Rate limit is unchanged at 15 questions per IP per minute, and
 a request that takes over 12 seconds is abandoned in favour of the matcher.
 
-| Setting | |
-|---|---|
-| Key | `GEMINI_API_KEY` (already set on the live service) |
-| Model | `gemini-flash-latest` |
-| Pin the model | edit `GEMINI_MODEL` in `server/index.cjs` |
+| Setting       |                                                    |
+| ------------- | -------------------------------------------------- |
+| Key           | `GEMINI_API_KEY` (already set on the live service) |
+| Model         | `gemini-flash-latest`                              |
+| Pin the model | edit `GEMINI_MODEL` in `server/index.cjs`          |
 
 > Chat now consumes Gemini quota that previously only the 4-hourly agent used.
 > If you hit free-tier limits, the visible symptom is answers quietly reverting
@@ -377,11 +379,11 @@ is more than a day and a half old.
 (`/var/data/data.db` live) with the backup, renaming it to `data.db`, and start
 again. Delete any `data.db-wal` / `data.db-shm` beside it first.
 
-| Setting | Default | |
-|---|---|---|
-| `BACKUP_DIR` | `backups/` next to the database | Where copies are kept |
-| `BACKUP_KEEP` | `14` | How many to keep before pruning oldest |
-| `BACKUP_MAX_BYTES` | 300 MB | Total cap, so backups can't fill the 1 GB disk |
+| Setting            | Default                         |                                                |
+| ------------------ | ------------------------------- | ---------------------------------------------- |
+| `BACKUP_DIR`       | `backups/` next to the database | Where copies are kept                          |
+| `BACKUP_KEEP`      | `14`                            | How many to keep before pruning oldest         |
+| `BACKUP_MAX_BYTES` | 300 MB                          | Total cap, so backups can't fill the 1 GB disk |
 
 Endpoints are admin-only: `GET /api/admin/backups`, `POST /api/admin/backups`,
 `GET /api/admin/backups/:name`. The download hands over the entire database,

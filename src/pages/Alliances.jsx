@@ -58,7 +58,7 @@ export default function Alliances() {
       <PageHeader
         eyebrow="The Council"
         title="Alliances of 846"
-        subtitle="The four pillars of Kingdom 846 — the alliances and the council that hold the realm together."
+        subtitle="The five pillars of Kingdom 846 — the alliances and the council that hold the realm together."
         art="./assets/hero-council.webp"
       />
 

@@ -8,7 +8,7 @@
       "your name",
       "what can you do"
     ],
-    "answer": "I am the Royal Advisor of Kingdom 846, the official community portal for the strategy game Kingshot.\n\nI can answer questions about:\n- The four alliances and their leaders\n- The current King or Queen\n- Event schedules and timings\n- How to transfer or apply to join\n- Strategy guides and playbooks\n- Kingdom history and doctrine\n\nWhat would you like to know?",
+    "answer": "I am the Royal Advisor of Kingdom 846, the official community portal for the strategy game Kingshot.\n\nI can answer questions about:\n- The five alliances and their leaders\n- The current King or Queen\n- Event schedules and timings\n- How to transfer or apply to join\n- Strategy guides and playbooks\n- Kingdom history and doctrine\n\nWhat would you like to know?",
     "indexBody": false
   },
   {
@@ -318,7 +318,7 @@
       "kingdom number",
       "what kingdom"
     ],
-    "answer": "We are Kingdom 846 in the game Kingshot. When transferring or migrating, search for kingdom 846 to find us.\n\nAll four alliances welcome new members — use the Transfer page to apply."
+    "answer": "We are Kingdom 846 in the game Kingshot. When transferring or migrating, search for kingdom 846 to find us.\n\nAll five alliances welcome new members — use the Transfer page to apply."
   },
   {
     "id": "rule",
@@ -435,7 +435,7 @@
       "dead",
       "alive"
     ],
-    "answer": "Kingdom 846 is very active! All four alliances participate in daily events, bear hunts, rallies, and KvK.\n\nJoin our Discord (https://discord.gg/rcxJCh97A) to see real-time activity and coordinate with alliance members. New members are always welcome."
+    "answer": "Kingdom 846 is very active! All five alliances participate in daily events, bear hunts, rallies, and KvK.\n\nJoin our Discord (https://discord.gg/rcxJCh97A) to see real-time activity and coordinate with alliance members. New members are always welcome."
   },
   {
     "id": "wiki",
@@ -905,7 +905,7 @@
       "leave alliance",
       "different alliance"
     ],
-    "answer": "Switching Alliances:\n\n1. Check with the new alliance leader first — make sure they have space\n2. Leave your current alliance (in the Alliance menu)\n3. Join the new alliance immediately — don't stay alliance-less for long\n4. Use Alliance Teleport to move near your new alliance\n\nNote: You cannot join a new alliance during KvK. Plan your switch during peacetime.\n\nIn Kingdom 846, all four alliances are part of the same kingdom — switching is allowed but discuss with both leaders first."
+    "answer": "Switching Alliances:\n\n1. Check with the new alliance leader first — make sure they have space\n2. Leave your current alliance (in the Alliance menu)\n3. Join the new alliance immediately — don't stay alliance-less for long\n4. Use Alliance Teleport to move near your new alliance\n\nNote: You cannot join a new alliance during KvK. Plan your switch during peacetime.\n\nIn Kingdom 846, all five alliances are part of the same kingdom — switching is allowed but discuss with both leaders first."
   },
   {
     "id": "got-attacked",
@@ -1218,7 +1218,7 @@
       "new alliance to kingdom",
       "more alliances"
     ],
-    "answer": "Kingdom 846 currently has four alliances: RYO (Spiders), KzK (KamikazeKarnival), SAS (SaintsAndSinners), and ICE (IceHunters).\n\nAdding a fifth alliance would require approval from the King/Queen and the council. Contact Spartan (admin) through Discord (https://discord.gg/rcxJCh97A) to discuss.\n\nAll alliances in Kingdom 846 work together under one crown."
+    "answer": "Kingdom 846 currently has five alliances: RYO (Spiders), KzK (KamikazeKarnival), SAS (SaintsAndSinners), and ICE (IceHunters).\n\nAdding a fifth alliance would require approval from the King/Queen and the council. Contact Spartan (admin) through Discord (https://discord.gg/rcxJCh97A) to discuss.\n\nAll alliances in Kingdom 846 work together under one crown."
   },
   {
     "id": "bug",
@@ -1597,7 +1597,7 @@
       "is it over",
       "end of game"
     ],
-    "answer": "Kingdom 846 is very much alive! All four alliances are active daily with events, rallies, bear hunts, and Discord activity.\n\nThe game Kingshot is also continuously updated with new content. Join our Discord (https://discord.gg/rcxJCh97A) to see real-time activity — you'll find members online 24/7 across multiple time zones."
+    "answer": "Kingdom 846 is very much alive! All five alliances are active daily with events, rallies, bear hunts, and Discord activity.\n\nThe game Kingshot is also continuously updated with new content. Join our Discord (https://discord.gg/rcxJCh97A) to see real-time activity — you'll find members online 24/7 across multiple time zones."
   },
   {
     "id": "youtube",
@@ -1642,7 +1642,7 @@
   },
   {
     "id": "strongest-alliance",
-    "title": "All four alliances in Kingdom 846 are strong in different ways",
+    "title": "All five alliances in Kingdom 846 are strong in different ways",
     "keywords": [
       "strongest alliance",
       "most powerful alliance",
@@ -1651,7 +1651,7 @@
       "which is the best",
       "top alliance"
     ],
-    "answer": "All four alliances in Kingdom 846 are strong in different ways:\n\n- RYO (Spiders): Best at strategy and coordination\n- KzK (KamikazeKarnival): Best at aggressive PvP\n- SAS (SaintsAndSinners): Best at balanced gameplay\n- ICE (IceHunters): Best at focused execution\n\nThere is no \"best\" alliance — each excels in its own way. The real strength of Kingdom 846 is that all four work together under one crown.\n\nChoose the alliance that matches your playstyle."
+    "answer": "All five alliances in Kingdom 846 are strong in different ways:\n\n- RYO (Spiders): Best at strategy and coordination\n- KzK (KamikazeKarnival): Best at aggressive PvP\n- SAS (SaintsAndSinners): Best at balanced gameplay\n- ICE (IceHunters): Best at focused execution\n\nThere is no \"best\" alliance — each excels in its own way. The real strength of Kingdom 846 is that all four work together under one crown.\n\nChoose the alliance that matches your playstyle."
   },
   {
     "id": "win-pvp",
@@ -1829,7 +1829,7 @@
       "tell me about spartan",
       "about spartan"
     ],
-    "answer": "Spartan is the Sovereign Admin of Kingdom 846.\n\n- Role: King/Admin of the kingdom\n- Responsibilities: Website design & development, data management, king status, news sync, guide sync, and overall kingdom leadership\n- Alliance: Admin (oversees all four alliances)\n- Avatar: Spartan warrior\n- Contact: Through Discord (https://discord.gg/rcxJCh97A)\n\nSpartan built this entire website from scratch and manages all kingdom operations."
+    "answer": "Spartan is the Sovereign Admin of Kingdom 846.\n\n- Role: King/Admin of the kingdom\n- Responsibilities: Website design & development, data management, king status, news sync, guide sync, and overall kingdom leadership\n- Alliance: Admin (oversees all five alliances)\n- Avatar: Spartan warrior\n- Contact: Through Discord (https://discord.gg/rcxJCh97A)\n\nSpartan built this entire website from scratch and manages all kingdom operations."
   },
   {
     "id": "who-is-shoni",
@@ -1969,7 +1969,7 @@
       "can i become queen",
       "can i rule"
     ],
-    "answer": "Becoming King/Queen of Kingdom 846:\n\n1. You must be an alliance leader (or supported by one)\n2. During the King Event, your alliance must capture and hold the throne\n3. The alliance holding the throne longest wins\n4. That alliance's leader becomes King/Queen\n5. The King gets kingdom-wide buff powers and the crown\n\nIt requires a massive troop investment, perfect coordination, and the support of all four alliances.\n\nCurrently, Spartan holds the crown as Sovereign Admin."
+    "answer": "Becoming King/Queen of Kingdom 846:\n\n1. You must be an alliance leader (or supported by one)\n2. During the King Event, your alliance must capture and hold the throne\n3. The alliance holding the throne longest wins\n4. That alliance's leader becomes King/Queen\n5. The King gets kingdom-wide buff powers and the crown\n\nIt requires a massive troop investment, perfect coordination, and the support of all five alliances.\n\nCurrently, Spartan holds the crown as Sovereign Admin."
   },
   {
     "id": "leader-portal",
@@ -2070,7 +2070,7 @@
       "how to apply",
       "application"
     ],
-    "answer": "The Transfer Page:\n\n- Where visitors apply to join Kingdom 846\n- Select your preferred alliance (RYO, KzK, SAS, or ICE)\n- Fill out the application form\n- Alliance leaders review applications\n- Once accepted, use the in-game transfer/migration to join kingdom 846\n\nAll four alliances welcome new members. Choose based on your playstyle!"
+    "answer": "The Transfer Page:\n\n- Where visitors apply to join Kingdom 846\n- Select your preferred alliance (RYO, KzK, SAS, or ICE)\n- Fill out the application form\n- Alliance leaders review applications\n- Once accepted, use the in-game transfer/migration to join kingdom 846\n\nAll five alliances welcome new members. Choose based on your playstyle!"
   },
   {
     "id": "cheat",
@@ -2920,7 +2920,7 @@
       "council",
       "alliance"
     ],
-    "answer": "The Council of Kingdom 846:\n\n- Composed of all four alliance leaders + the King/Queen\n- Shoni (RYO), Lovely Khaos (KzK), Lady Charlotte (SAS), Dunngeon (ICE), and Spartan (Admin)\n- Makes kingdom-wide decisions\n- Manages diplomacy, NAPs, and KvK strategy\n- Coordinates event schedules\n- Meets on Discord\n\nThe Council ensures all four alliances work together as one kingdom."
+    "answer": "The Council of Kingdom 846:\n\n- Composed of all four alliance leaders + the King/Queen\n- Shoni (RYO), Lovely Khaos (KzK), Lady Charlotte (SAS), Dunngeon (ICE), and Spartan (Admin)\n- Makes kingdom-wide decisions\n- Manages diplomacy, NAPs, and KvK strategy\n- Coordinates event schedules\n- Meets on Discord\n\nThe Council ensures all five alliances work together as one kingdom."
   },
   {
     "id": "four-pillars",
@@ -2930,7 +2930,7 @@
       "pillars",
       "4 pillars"
     ],
-    "answer": "The Four Pillars of Kingdom 846:\n\n1. RYO (Spiders) — Strategy\n2. KzK (KamikazeKarnival) — Aggression\n3. SAS (SaintsAndSinners) — Balance\n4. ICE (IceHunters) — Precision\n\nThese four alliances are the pillars that hold the kingdom together. Each brings a unique strength. Together, they are unbreakable.\n\nVisit the Alliances page for more details."
+    "answer": "The Four Pillars of Kingdom 846:\n\n1. RYO (Spiders) — Strategy\n2. KzK (KamikazeKarnival) — Aggression\n3. SAS (SaintsAndSinners) — Balance\n4. ICE (IceHunters) — Precision\n\nThese five alliances are the pillars that hold the kingdom together. Each brings a unique strength. Together, they are unbreakable.\n\nVisit the Alliances page for more details."
   },
   {
     "id": "kingdom-color",
@@ -3092,7 +3092,7 @@
       "original alliance",
       "founding alliance"
     ],
-    "answer": "All four alliances in Kingdom 846 were founded together as part of the kingdom's creation.\n\n- RYO (Spiders) — Founding member\n- KzK (KamikazeKarnival) — Founding member\n- SAS (SaintsAndSinners) — Founding member\n- ICE (IceHunters) — Founding member\n\nAll four are equal founding pillars of the kingdom. No alliance is older than another."
+    "answer": "All five alliances in Kingdom 846 were founded together as part of the kingdom's creation.\n\n- RYO (Spiders) — Founding member\n- KzK (KamikazeKarnival) — Founding member\n- SAS (SaintsAndSinners) — Founding member\n- ICE (IceHunters) — Founding member\n\nAll four are equal founding pillars of the kingdom. No alliance is older than another."
   },
   {
     "id": "officer",
@@ -3573,7 +3573,7 @@
       "alliance rank",
       "how does our alliance rank"
     ],
-    "answer": "Alliance Rankings:\n\n- Alliances are ranked by total power and contribution\n- Rankings visible on the Alliances page\n- Each alliance's strength is different (strategy, PvP, balance, precision)\n- In Kingdom 846, all four alliances are competitive\n- No official \"best\" — each excels differently\n\nVisit the Alliances page for details on each alliance."
+    "answer": "Alliance Rankings:\n\n- Alliances are ranked by total power and contribution\n- Rankings visible on the Alliances page\n- Each alliance's strength is different (strategy, PvP, balance, precision)\n- In Kingdom 846, all five alliances are competitive\n- No official \"best\" — each excels differently\n\nVisit the Alliances page for details on each alliance."
   },
   {
     "id": "personal-ranking",

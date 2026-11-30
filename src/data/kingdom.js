@@ -159,7 +159,7 @@ export function buildSchedule(saved) {
 }
 
 // Alliance event schedules (UTC times)
-const SCHEDULE_DEFAULT = [
+const SCHEDULE_TNW = [
   { event: 'Bear Hunt -1', time: '04:00' },
   { event: 'Bear Hunt-2', time: '12:00' },
   { event: 'Vikings Vengeance Tuesday', time: '16:00' },
@@ -169,7 +169,37 @@ const SCHEDULE_DEFAULT = [
   { event: 'Swordland Showdown Legion-1', time: '21:00' },
   { event: 'Swordland Showdown Legion-2', time: '21:00' }
 ]
-const SCHEDULE_ICE = [
+const SCHEDULE_JUS = [
+  { event: 'Bear Hunt -1', time: '04:00' },
+  { event: 'Bear Hunt-2', time: '12:00' },
+  { event: 'Vikings Vengeance Tuesday', time: '16:00' },
+  { event: 'Vikings Vengeance Thursday', time: '16:00' },
+  { event: 'Tri-Alliance Clash Legion-1', time: '20:00' },
+  { event: 'Tri-Alliance Clash Legion-2', time: '20:00' },
+  { event: 'Swordland Showdown Legion-1', time: '21:00' },
+  { event: 'Swordland Showdown Legion-2', time: '21:00' }
+]
+const SCHEDULE_RYL = [
+  { event: 'Bear Hunt -1', time: '04:00' },
+  { event: 'Bear Hunt-2', time: '12:00' },
+  { event: 'Vikings Vengeance Tuesday', time: '16:00' },
+  { event: 'Vikings Vengeance Thursday', time: '16:00' },
+  { event: 'Tri-Alliance Clash Legion-1', time: '20:00' },
+  { event: 'Tri-Alliance Clash Legion-2', time: '20:00' },
+  { event: 'Swordland Showdown Legion-1', time: '21:00' },
+  { event: 'Swordland Showdown Legion-2', time: '21:00' }
+]
+const SCHEDULE_ITA = [
+  { event: 'Bear Hunt -1', time: '04:00' },
+  { event: 'Bear Hunt-2', time: '12:00' },
+  { event: 'Vikings Vengeance Tuesday', time: '16:00' },
+  { event: 'Vikings Vengeance Thursday', time: '16:00' },
+  { event: 'Tri-Alliance Clash Legion-1', time: '20:00' },
+  { event: 'Tri-Alliance Clash Legion-2', time: '20:00' },
+  { event: 'Swordland Showdown Legion-1', time: '21:00' },
+  { event: 'Swordland Showdown Legion-2', time: '21:00' }
+]
+const SCHEDULE_ONE = [
   { event: 'Bear Hunt -1', time: '14:00' },
   { event: 'Bear Hunt-2', time: '22:00' },
   { event: 'Vikings Vengeance Tuesday', time: '02:00' },
@@ -179,40 +209,47 @@ const SCHEDULE_ICE = [
   { event: 'Swordland Showdown Legion-1', time: '07:00' },
   { event: 'Swordland Showdown Legion-2', time: '07:00' }
 ]
-
-// Real alliances (4) — from the user's Kingdom 846 portal.
+// Real alliances (5) — from the user's Kingdom 167 portal.
 export const alliances = [
   {
-    rank: 1, tag: '[RYO]', name: 'Spiders', power: '31,734,600,086', color: 'gold',
-    leader: 'Shoni', members: 312, lang: 'English', slug: 'ryo',
+    rank: 1, tag: '[TNW]', name: 'The Nights Watch', power: '31,734,600,086', color: 'gold',
+    leader: 'BanditHeeler', members: 99, lang: 'English & Turkish', slug: 'TNW',
     tagline: 'First to muster, last to fall back.',
     desc: "The kingdom's founding alliance and current Castle leadership. Deep veteran core, strongest rally coordination in 846, and the backbone of every KVK matchmaking push.",
     art: './assets/banner-spiders.webp',
-    schedule: SCHEDULE_DEFAULT
+    schedule: SCHEDULE_TNW
   },
   {
-    rank: 2, tag: '[KzK]', name: 'KamikazeKarnival', power: '23,589,950,586', color: 'violet',
-    leader: 'Lovely Khaos', members: 288, lang: 'English & Turkish', slug: 'kzk',
+    rank: 2, tag: '[RYL]', name: 'RoyalLegionairs', power: '23,589,950,586', color: 'violet',
+    leader: 'Big Daddy T', members: 99, lang: 'English & Turkish', slug: 'TNW',
     tagline: 'Loud, fast, and impossible to ignore.',
     desc: 'A high-tempo alliance built around aggressive rallying and constant event turnout. Known for filling every Bear Trap slot and never missing a Fire Tyrant window.',
     art: './assets/banner-kamilkaze.webp',
-    schedule: SCHEDULE_DEFAULT
+    schedule: SCHEDULE_RYL
   },
   {
-    rank: 3, tag: '[SAS]', name: 'SaintsAndSinners', power: '23,057,797,350', color: 'crimson',
-    leader: 'Lady Charlotte', members: 265, lang: 'English', slug: 'sas',
+    rank: 3, tag: '[JUS]', name: 'Justice', power: '23,057,797,350', color: 'crimson',
+    leader: 'Merrie', members: 99, lang: 'English', slug: 'JUS',
     tagline: 'Discipline on the field, chaos in Discord.',
     desc: 'A tightly organized alliance with a strong internal ranking system and rotating rally leads. Reliable second wave on every Castle Battle.',
     art: './assets/banner-saints-sinners.webp',
-    schedule: SCHEDULE_DEFAULT
+    schedule: SCHEDULE_JUS
   },
   {
-    rank: 4, tag: '[ICE]', name: 'IceHunters', power: '19,215,658,611', color: 'blue',
-    leader: 'Dunngeon', members: 201, lang: 'English & Chinese', slug: 'ice',
+    rank: 4, tag: '[ITA]', name: 'Imperium Æternum', power: '19,215,658,611', color: 'blue',
+    leader: 'Penny', members: 201, lang: 'English & Italian', slug: 'ITA',
     tagline: "The kingdom's night shift, always awake.",
     desc: 'A largely Asia-Pacific alliance that keeps 846 covered around the clock. Smaller roster, outsized presence in every off-hours event.',
     art: './assets/banner-icehunters.webp',
-    schedule: SCHEDULE_ICE
+    schedule: SCHEDULE_ITA
+  },
+    {
+    rank: 5, tag: '[ONE]', name: 'One Nation Empire', power: '19,215,658,611', color: 'blue',
+    leader: 'Hugo', members: 201, lang: 'English', slug: 'ONE',
+    tagline: "The kingdom's night shift, always awake.",
+    desc: 'A largely Asia-Pacific alliance that keeps 846 covered around the clock. Smaller roster, outsized presence in every off-hours event.',
+    art: './assets/banner-icehunters.webp',
+    schedule: SCHEDULE_ONE
   }
 ]
 

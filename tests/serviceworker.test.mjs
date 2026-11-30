@@ -163,8 +163,8 @@ test('every crest the app pulls is the size it is drawn at', () => {
 
 test('the welcome screen is in the page, not behind 370 kB of code', () => {
   const html = fs.readFileSync(path.join(here, '..', 'index.html'), 'utf8')
-  assert.ok(html.includes('id="k846-launch"'), 'the launch screen must ship in the HTML')
-  assert.ok(html.includes('#k846-launch{'), 'and be styled inline, not from the CSS bundle')
+  assert.ok(html.includes('id="k167-launch"'), 'the launch screen must ship in the HTML')
+  assert.ok(html.includes('#k167-launch{'), 'and be styled inline, not from the CSS bundle')
 })
 
 test('what reveals the welcome screen runs before any stylesheet', () => {
@@ -222,9 +222,9 @@ test('priming asks for nothing that is already local', async () => {
  */
 test('the crest screen stays the app\'s', () => {
   const html = fs.readFileSync(path.join(here, '..', 'index.html'), 'utf8')
-  const rule = html.match(/#k846-launch\{[^}]*\}/)
+  const rule = html.match(/#k167-launch\{[^}]*\}/)
   assert.ok(rule && /display:none/.test(rule[0]), 'hidden by default')
-  assert.match(html, /html\[data-app-launch\]\s*#k846-launch\{display:flex\}/, 'shown only in the app')
+  assert.match(html, /html\[data-app-launch\]\s*#k167-launch\{display:flex\}/, 'shown only in the app')
 })
 
 test('the website waits in the hall it is about to open in', () => {

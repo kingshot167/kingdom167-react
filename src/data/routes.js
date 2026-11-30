@@ -19,7 +19,7 @@ export const ROUTES = [
     // and they are what a player actually types. The trackers that currently
     // outrank the portal for its own name use both.
     title: 'Kingdom 846 (K846) — Official Kingshot Kingdom Portal',
-    description: "The official portal for Kingdom 846 (K846) in Kingshot: the crown, the four alliances, bear hunt and KvK schedules, rankings, transfer windows and guides.",
+    description: "The official portal for Kingdom 846 (K846) in Kingshot: the crown, the five alliances, bear hunt and KvK schedules, rankings, transfer windows and guides.",
   },
   {
     id: 'about', path: '/about', index: true, changefreq: 'monthly', priority: '0.8',
@@ -29,7 +29,7 @@ export const ROUTES = [
   {
     id: 'alliances', path: '/alliances', index: true, changefreq: 'weekly', priority: '0.9',
     title: 'Kingdom 846 Alliances — Spiders, KamiKaze, Saints & IceHunters | Kingshot',
-    description: 'The four alliances of Kingdom 846: leadership, power, bear hunt and rally schedules, and how to join each one.',
+    description: 'The five alliances of Kingdom 846: leadership, power, bear hunt and rally schedules, and how to join each one.',
   },
   {
     id: 'events', path: '/events', index: true, changefreq: 'daily', priority: '0.9',
