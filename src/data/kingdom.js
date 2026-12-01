@@ -4,9 +4,9 @@
 // from the user's original Kingdom 846 portal.
 // REAL public tracker data (Atlas rank, KvK rating, timeline, KvK history,
 // reputation, transfers) sourced from:
-//  - Kingshot Atlas: https://ks-atlas.com/kingdom/846
-//  - Kingshot Optimizer timeline: https://kingshotoptimizer.com/kingdom-timeline/846
-//  - Kingshot Optimizer KvK rankings: https://kingshotoptimizer.com/kvk-rankings/kingdom/846
+//  - Kingshot Atlas: https://ks-atlas.com/kingdom/167
+//  - Kingshot Optimizer timeline: https://kingshotoptimizer.com/kingdom-timeline/167
+//  - Kingshot Optimizer KvK rankings: https://kingshotoptimizer.com/kvk-rankings/kingdom167
 
 import { tracker846 } from './tracker846'
 
