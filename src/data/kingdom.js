@@ -212,7 +212,7 @@ const SCHEDULE_ONE = [
 // Real alliances (5) — from the user's Kingdom 167 portal.
 export const alliances = [
   {
-    rank: 1, tag: '[TNW]', name: 'The Nights Watch', power: '31,734,600,086', color: 'gold',
+    rank: 1, tag: '[TNW]', name: 'The Nights Watch', power: '31,734,600,086', color: 'blue',
     leader: 'BanditHeeler', members: 99, lang: 'English & Turkish', slug: 'tnw',
     tagline: 'We hold the Wall. Someone hold our ale.',
     desc: "We guard Kingdom 167 from whatever is beyond the Wall, rally when duty calls, and try not to miss arena reset. The realm is safer with us on watch—probably.",
@@ -220,7 +220,7 @@ export const alliances = [
     schedule: SCHEDULE_TNW
   },
   {
-    rank: 2, tag: '[RYL]', name: 'RoyalLegionairs', power: '23,589,950,586', color: 'violet',
+    rank: 2, tag: '[RYL]', name: 'RoyalLegionairs', power: '23,589,950,586', color: 'crimson',
     leader: 'Big Daddy T', members: 99, lang: 'English & Turkish', slug: 'ryl',
     tagline: 'Royal by name. Rowdy by nature.',
     desc: 'A high-tempo alliance built around aggressive rallying and constant event turnout. Known for filling every Bear Trap slot and never missing a Fire Tyrant window.',
@@ -228,7 +228,7 @@ export const alliances = [
     schedule: SCHEDULE_RYL
   },
   {
-    rank: 3, tag: '[JUS]', name: 'Justice', power: '23,057,797,350', color: 'crimson',
+    rank: 3, tag: '[JUS]', name: 'Justice', power: '23,057,797,350', color: 'violet',
     leader: 'Merrie', members: 99, lang: 'English', slug: 'jus',
     tagline: 'Discipline on the field, chaos in Discord.',
     desc: 'A tightly organized alliance with a strong internal ranking system and rotating rally leads. Reliable second wave on every Castle Battle.',
@@ -236,7 +236,7 @@ export const alliances = [
     schedule: SCHEDULE_JUS
   },
   {
-    rank: 4, tag: '[ITA]', name: 'Imperium Æternum', power: '19,215,658,611', color: 'blue',
+    rank: 4, tag: '[ITA]', name: 'Imperium Æternum', power: '19,215,658,611', color: 'gold',
     leader: 'Penny', members: 201, lang: 'English & Italian', slug: 'ita',
     tagline: "The kingdom's night shift, always awake.",
     desc: 'A largely Asia-Pacific alliance that keeps 846 covered around the clock. Smaller roster, outsized presence in every off-hours event.',

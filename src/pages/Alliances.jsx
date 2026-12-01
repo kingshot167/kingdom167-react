@@ -17,7 +17,7 @@ const colorMap = {
 }
 
 function RankBadge({ rank }) {
-  const styles = { 1: 'bg-gold text-ink', 2: 'bg-parchment/80 text-ink', 3: 'bg-amber-600 text-parchment', 4: 'bg-ink-700 text-parchment' }
+  const styles = { 1: 'bg-ink-700 text-parchment', 2: 'bg-ink-700 text-parchment', 3: 'bg-ink-700 text-parchment', 4: 'bg-ink-700 text-parchment', 5: 'bg-ink-700 text-parchment' }
   return <div className={`badge-shine relative grid h-9 w-9 place-items-center rounded-md border-2 border-gold/40 font-display text-sm font-bold ${styles[rank] || styles[4]}`}>{rank}<div className="absolute -inset-1 rounded-md border border-gold/20" /></div>
 }
 

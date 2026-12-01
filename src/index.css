@@ -902,22 +902,23 @@ input:focus, textarea:focus, select:focus {
 /* Royal page header — big title with crest glow */
 
 /* Royal plaque — for schedule items, list rows, info cards */
+/* New theme: #180B20 Royal midnight / #321443 Aubergine purple / #7728A5 Mascot purple / #E8B93F Royal gold */
 .royal-plaque {
   position: relative;
-  background: linear-gradient(135deg, rgba(22,27,48,.85) 0%, rgba(14,18,32,.92) 100%);
-  border: 1px solid rgba(212,175,55,.18);
+  background: linear-gradient(135deg, rgba(50,20,67,.88) 0%, rgba(24,11,32,.94) 100%);
+  border: 1px solid rgba(232,185,63,.22);
   border-radius: 0.75rem;
   padding: 0.875rem 1rem;
   transition: all 0.3s cubic-bezier(0.16,1,0.3,1);
   overflow: hidden;
-  box-shadow: inset 0 1px 0 rgba(232,199,102,.04), 0 2px 12px -4px rgba(0,0,0,.5);
+  box-shadow: inset 0 1px 0 rgba(232,185,63,.06), 0 2px 12px -4px rgba(0,0,0,.55);
 }
 .royal-plaque::before {
   content: '';
   position: absolute;
   left: 0; top: 0; bottom: 0;
   width: 3px;
-  background: linear-gradient(180deg, transparent, rgba(212,175,55,.5), transparent);
+  background: linear-gradient(180deg, transparent, rgba(232,185,63,.6), transparent);
   transform: scaleY(0.6);
   transition: transform 0.3s;
 }
@@ -926,15 +927,15 @@ input:focus, textarea:focus, select:focus {
   position: absolute;
   top: 0; left: -100%;
   width: 50%; height: 100%;
-  background: linear-gradient(100deg, transparent, rgba(212,175,55,.06), transparent);
+  background: linear-gradient(100deg, transparent, rgba(232,185,63,.08), transparent);
   transform: skewX(-15deg);
   transition: left 0.6s cubic-bezier(0.16,1,0.3,1);
   pointer-events: none;
 }
 .royal-plaque:hover {
-  border-color: rgba(212,175,55,.4);
-  background: linear-gradient(135deg, rgba(22,27,48,.9) 0%, rgba(14,18,32,.95) 100%);
-  box-shadow: 0 4px 20px -8px rgba(0,0,0,.6), 0 0 16px -4px rgba(212,175,55,.2);
+  border-color: rgba(232,185,63,.45);
+  background: linear-gradient(135deg, rgba(119,40,165,.32) 0%, rgba(24,11,32,.96) 100%);
+  box-shadow: 0 4px 20px -8px rgba(0,0,0,.65), 0 0 16px -4px rgba(232,185,63,.25);
   transform: translateX(2px);
 }
 .royal-plaque:hover::before {
