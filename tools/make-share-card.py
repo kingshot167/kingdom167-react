@@ -1,4 +1,4 @@
-"""Kingdom 846 share card.
+"""Kingdom 167 share card.
 
 Builds public/assets/kingdom846-share.jpg at 1200x630 -- the 1.91:1 ratio the
 social platforms crop to, so nothing is trimmed.

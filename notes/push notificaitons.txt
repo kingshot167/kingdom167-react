@@ -1,0 +1,17 @@
+1. Worker + KV
+2. VAPID keys
+3. 2 endpoints: save subscription + send notification
+
+Your PWA (frontend)
+  -> Service Worker asks user for permission
+  -> Browser gives you a Subscription object { endpoint, keys }
+  -> POST that to your Worker -> Worker saves it in KV
+  -> When an event is due, you POST to Worker /send
+  -> Worker loops through saved subscriptions and sends Web Push to each browser
+
+Branding: Kingdom 846 → Kingdom 167, VAPID subject mailto:admin@kingdom167.com
+
+Optional but useful:
+
+src/data/kingdom.js — to confirm the exact K167 alliance tags/names used in crown pushes, so they match what the app already displays.
+package.json — to see your dev / build scripts and whether npm run dev still boots Express on :5000..

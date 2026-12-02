@@ -1,10 +1,10 @@
 # Battle Lab — Model & Provenance
 
-Battle Lab is an original Kingdom 846 feature implemented independently in React/JavaScript.
+Battle Lab is an original Kingdom 167 feature implemented independently in React/JavaScript.
 
 ## Clean-room approach
 
-The implementation does **not** use or reproduce Frakinator source code, Streamlit code, assets, CSS, wording, screenshots, branding, or page layout. Battle Lab's code, component structure, labels, interaction design, result presentation, profile system, and calculation implementations were written specifically for Kingdom 846.
+The implementation does **not** use or reproduce Frakinator source code, Streamlit code, assets, CSS, wording, screenshots, branding, or page layout. Battle Lab's code, component structure, labels, interaction design, result presentation, profile system, and calculation implementations were written specifically for Kingdom 167.
 
 ## Player Profiles
 

@@ -1,6 +1,6 @@
-# Kingdom 846 — Portal
+# Kingdom 167 — Portal
 
-A graphical community portal for Kingshot **Kingdom 846** (United We Rise).
+A graphical community portal for Kingshot **Kingdom 167** (United We Rise).
 Built with **React + Vite + Tailwind** on the frontend and a self-contained
 **Express + SQLite** backend (no external database accounts required).
 
@@ -198,7 +198,7 @@ no signal.
 
 | Platform                | Steps                                                                                                         |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------- |
-| Android / Chrome / Edge | An "Install Kingdom 846" banner appears at the bottom — tap **Install**. (Or browser menu → _Install app_.)   |
+| Android / Chrome / Edge | An "Install Kingdom 167" banner appears at the bottom — tap **Install**. (Or browser menu → _Install app_.)   |
 | iPhone / iPad (Safari)  | Safari has no install button, so the site shows the instructions instead: **Share** → **Add to Home Screen**. |
 | Desktop Chrome / Edge   | Install icon in the address bar, or the banner.                                                               |
 

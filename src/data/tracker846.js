@@ -1,9 +1,9 @@
-// Verified Kingdom 846 tracker snapshot.
+// Verified Kingdom 167 tracker snapshot.
 //
 // Sources, and when each block was last read off them:
 // - User-provided record and screenshot, received 2026-11-30.
 //   KvK block — supplied through KvK 21.
-// - Kingshot Atlas: https://ks-atlas.com/kingdom/846
+// - Kingshot Atlas: https://ks-atlas.com/kingdom/167
 //   Atlas block — read 2026-10-11, after KvK 19, through a browser that runs
 //   the page's JavaScript, which a plain fetch cannot do. Atlas has since moved
 //   from a 0-100 score (with a breakdown and radar) to three ratings, each with

@@ -48,7 +48,7 @@ function KingdomClock() {
 //     `flex-1` alone was not enough and the long titles wrapped instead;
 //   * everything to its right is `shrink-0`, so the title is the only thing
 //     that gives;
-//   * the eyebrow is hidden on phones. It reads "Kingdom 846 - War Room"
+//   * the eyebrow is hidden on phones. It reads "Kingdom 167 - War Room"
 //     directly above a title reading "War Room", so on the width where
 //     something has to go, it is the half that is already said;
 //   * the signed-in name is capped and truncated. "Sparta (Sovereign)" is

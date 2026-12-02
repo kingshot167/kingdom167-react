@@ -1,4 +1,4 @@
-// Icons via lucide-react (matches the original Kingdom 846 project dependency)
+// Icons via lucide-react (matches the original Kingdom 167 project dependency)
 import {
   Home, Castle, Shield, CalendarDays, Newspaper, BookOpen, Trophy, Users,
   Crown, Bell, Settings, Swords, Clock, Search, Flame, ArrowRight, ChevronRight,

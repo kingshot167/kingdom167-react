@@ -1,12 +1,12 @@
 // Kingdom 846 — data layer.
 //
 // REAL kingdom roster (alliances, players, ministry, kingdom status) sourced
-// from the user's original Kingdom 846 portal.
+// from the user's original Kingdom 167 portal.
 // REAL public tracker data (Atlas rank, KvK rating, timeline, KvK history,
 // reputation, transfers) sourced from:
-//  - Kingshot Atlas: https://ks-atlas.com/kingdom/846
-//  - Kingshot Optimizer timeline: https://kingshotoptimizer.com/kingdom-timeline/846
-//  - Kingshot Optimizer KvK rankings: https://kingshotoptimizer.com/kvk-rankings/kingdom/846
+//  - Kingshot Atlas: https://ks-atlas.com/kingdom/167
+//  - Kingshot Optimizer timeline: https://kingshotoptimizer.com/kingdom-timeline/167
+//  - Kingshot Optimizer KvK rankings: https://kingshotoptimizer.com/kvk-rankings/kingdom167
 
 import { tracker846 } from './tracker846'
 
@@ -161,7 +161,7 @@ export function buildSchedule(saved) {
 // Alliance event schedules (UTC times)
 const SCHEDULE_TNW = [
   { event: 'Bear Hunt -1', time: '04:00' },
-  { event: 'Bear Hunt-2', time: '12:00' },
+  { event: 'Bear Hunt-2', time: '10:40' },
   { event: 'Vikings Vengeance Tuesday', time: '16:00' },
   { event: 'Vikings Vengeance Thursday', time: '16:00' },
   { event: 'Tri-Alliance Clash Legion-1', time: '20:00' },
