@@ -1,4 +1,4 @@
-# Putting Kingdom 846 on the Google Play Store
+# Putting Kingdom 167 on the Google Play Store
 
 The app is already built. What goes in the store is a thin Android wrapper — a
 **Trusted Web Activity** — which is a Chrome window with the browser furniture
@@ -55,8 +55,8 @@ are all prepared and were sent to you alongside this file.
 
 | Field             | Use                                                                                                              |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------- |
-| App name          | `Kingdom 846`                                                                                                    |
-| Short description | _The official portal for Kingshot Kingdom 846 — events, rankings, guides and alliance reminders._ (max 80 chars) |
+| App name          | `Kingdom 167`                                                                                                    |
+| Short description | _The official portal for Kingshot Kingdom 167 — events, rankings, guides and alliance reminders._ (max 80 chars) |
 | Full description  | See below                                                                                                        |
 | App icon          | `store-icon-512.png` (512×512)                                                                                   |
 | Feature graphic   | `feature-graphic-1024x500.png`                                                                                   |
@@ -67,9 +67,9 @@ are all prepared and were sent to you alongside this file.
 ### Full description
 
 ```
-Kingdom 846 — One Throne. Five Alliances. Maximum Shenanigans.
+Kingdom 167 — One Throne. Five Alliances. Maximum Shenanigans.
 
-The official companion app for Kingshot Kingdom 846. Everything the kingdom
+The official companion app for Kingshot Kingdom 167. Everything the kingdom
 runs on, on your phone.
 
 EVENT REMINDERS
@@ -97,7 +97,7 @@ and a full library of Kingshot guides.
 WORKS WITHOUT SIGNAL
 Opens and reads offline. Notifications still arrive.
 
-Kingdom 846 is a player-run community for the mobile strategy game Kingshot.
+Kingdom 167 is a player-run community for the mobile strategy game Kingshot.
 Not affiliated with or endorsed by the makers of Kingshot.
 ```
 

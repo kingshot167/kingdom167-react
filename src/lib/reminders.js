@@ -5,9 +5,9 @@
  * whether or not the app is open, because it is the server's schedule and the
  * server's clock doing the work.
  */
-import { apiJson } from './api'
+import { pushJson } from './api'
 
-const CHOICE_KEY = 'k846-reminder-alliance'
+const CHOICE_KEY = 'k167-reminder-alliance'
 
 /** The push service needs the VAPID key as bytes, not the base64url it ships as. */
 function urlBase64ToUint8Array(base64) {
@@ -63,7 +63,7 @@ export async function enableReminders(allianceSlug) {
 
   try {
     const reg = await registration()
-    const { publicKey } = await apiJson('/api/push/key')
+    const { publicKey } = await pushJson('/api/push/key')
     if (!publicKey) return { ok: false, reason: 'no-key' }
 
     // An existing subscription is reused. Unsubscribing and resubscribing would
@@ -77,7 +77,7 @@ export async function enableReminders(allianceSlug) {
       applicationServerKey: urlBase64ToUint8Array(publicKey),
     })
 
-    await apiJson('/api/push/subscribe', {
+    await pushJson('/api/push/subscribe', {
       method: 'POST',
       body: JSON.stringify({ subscription: sub.toJSON(), alliance_slug: allianceSlug }),
     })
@@ -95,7 +95,7 @@ export async function changeAlliance(allianceSlug) {
     const reg = await registration()
     const sub = await reg.pushManager.getSubscription()
     if (!sub) return enableReminders(allianceSlug)
-    await apiJson('/api/push/subscribe', {
+    await pushJson('/api/push/subscribe', {
       method: 'POST',
       body: JSON.stringify({ subscription: sub.toJSON(), alliance_slug: allianceSlug }),
     })
@@ -116,7 +116,7 @@ export async function disableReminders() {
     // Tell the server first. If the order were reversed and the unsubscribe
     // succeeded but the request failed, the server would keep pushing to an
     // endpoint that no longer exists until the push service reported it gone.
-    await apiJson('/api/push/unsubscribe', {
+    await pushJson('/api/push/unsubscribe', {
       method: 'POST',
       body: JSON.stringify({ endpoint: sub.endpoint }),
     }).catch(() => {})
@@ -138,7 +138,7 @@ export async function reminderStatus() {
     const reg = await registration()
     const sub = await reg.pushManager.getSubscription()
     if (!sub) return { subscribed: false, alliance: savedAlliance(), permission: permission() }
-    const status = await apiJson('/api/push/status', {
+    const status = await pushJson('/api/push/status', {
       method: 'POST',
       body: JSON.stringify({ endpoint: sub.endpoint }),
     })
@@ -171,7 +171,7 @@ export async function getNotificationPrefs() {
   const endpoint = await currentEndpoint()
   if (!endpoint) return null
   try {
-    const status = await apiJson('/api/push/status', {
+    const status = await pushJson('/api/push/status', {
       method: 'POST',
       body: JSON.stringify({ endpoint }),
     })
@@ -183,7 +183,7 @@ export async function setNotificationPref(key, value) {
   const endpoint = await currentEndpoint()
   if (!endpoint) return { ok: false, reason: 'no-subscription' }
   try {
-    const out = await apiJson('/api/push/prefs', {
+    const out = await pushJson('/api/push/prefs', {
       method: 'POST',
       body: JSON.stringify({ endpoint, prefs: { [key]: value } }),
     })
@@ -198,7 +198,7 @@ export async function sendTestNotification() {
   const endpoint = await currentEndpoint()
   if (!endpoint) return { ok: false, reason: 'no-subscription' }
   try {
-    await apiJson('/api/push/test', { method: 'POST', body: JSON.stringify({ endpoint }) })
+    await pushJson('/api/push/test', { method: 'POST', body: JSON.stringify({ endpoint }) })
     return { ok: true }
   } catch (err) {
     return { ok: false, reason: 'failed', detail: err?.message }

@@ -123,7 +123,7 @@ export default function About() {
       <Panel glow className="relative overflow-hidden p-0 gold-corners">
         <div>
           <div className="relative h-60 overflow-hidden md:h-80">
-            <ArtImage src={realmImage} alt="Kingdom 846 at first light" className="h-full w-full hall-breathe" />
+            <ArtImage src={realmImage} alt="Kingdom 167 at first light" className="h-full w-full hall-breathe" />
             <div className="hero-grade absolute inset-0" aria-hidden="true" />
             <div className="hero-bloom" aria-hidden="true" />
             <div className="hero-rake absolute inset-0" aria-hidden="true" />
@@ -147,8 +147,8 @@ export default function About() {
               An <span className="text-gold-bright">{tracker846.tier}</span> realm of five alliances under one crown — disciplined in preparation, coordinated in the rally, kingdom-first in command. Latest chapter: <span className="text-gold-bright">K846 vs {latestKvk.opponent}</span>.
             </p>
             <div className="mt-4 flex flex-wrap justify-center gap-2">
-              <a href="https://ks-atlas.com/kingdom/846" target="_blank" rel="noreferrer" className="btn-secondary btn-sm"><Icon name="arrow" size={13} /> Atlas</a>
-              <a href="https://kingshotoptimizer.com/kvk-rankings/kingdom/846" target="_blank" rel="noreferrer" className="btn-secondary btn-sm"><Icon name="swords" size={13} /> KvK Ranking</a>
+              <a href="https://ks-atlas.com/kingdom/167" target="_blank" rel="noreferrer" className="btn-secondary btn-sm"><Icon name="arrow" size={13} /> Atlas</a>
+              <a href="https://kingshotoptimizer.com/kvk-rankings/kingdom/167" target="_blank" rel="noreferrer" className="btn-secondary btn-sm"><Icon name="swords" size={13} /> KvK Ranking</a>
               <span className="btn-ghost btn-sm"><Icon name="crown" size={13} /> Kingdom 846</span>
             </div>
           </div>
@@ -273,7 +273,7 @@ export default function About() {
       </Panel>
 
       <p className="text-center text-[10px] text-parchment/30">
-        Kingdom data: <a href="https://ks-atlas.com/kingdom/846" target="_blank" rel="noreferrer" className="text-gold/70 hover:text-gold-bright underline">Kingshot Atlas</a> · <a href="https://kingshotoptimizer.com/kvk-rankings/kingdom/846" target="_blank" rel="noreferrer" className="text-gold/70 hover:text-gold-bright underline">Kingshot Optimizer</a>
+        Kingdom data: <a href="https://ks-atlas.com/kingdom/167" target="_blank" rel="noreferrer" className="text-gold/70 hover:text-gold-bright underline">Kingshot Atlas</a> · <a href="https://kingshotoptimizer.com/kvk-rankings/kingdom/167" target="_blank" rel="noreferrer" className="text-gold/70 hover:text-gold-bright underline">Kingshot Optimizer</a>
       </p>
     </div>
   )

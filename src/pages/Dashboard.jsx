@@ -135,7 +135,7 @@ export default function Dashboard({ onNavigate }) {
               while the texture loads, and what remains if WebGL is absent or
               the context is lost. LiveHall paints the same image over it,
               burning. */}
-          <div className="absolute inset-0"><ArtImage src={hallImageFor(hall)} alt="Kingdom 846" className="h-full w-full hall-breathe" /></div>
+          <div className="absolute inset-0"><ArtImage src={hallImageFor(hall)} alt="Kingdom 167" className="h-full w-full hall-breathe" /></div>
           <LiveHall src={hallImageFor(hall)} hall={hall} />
           {/* No hero-overlay here: hero-grade below is this hero's scrim, and
               stacking both is what crushed the hall to near-black. */}

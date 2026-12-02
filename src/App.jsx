@@ -463,7 +463,7 @@ function Shell() {
               <PageStage page={page}>{render()}</PageStage>
             <footer className="site-footer mt-12 pt-6 pb-4 relative">
               <div className="flex flex-col items-center gap-2 text-center">
-                <div className="flex items-center gap-3"><span className="text-gold-bright float-anim"><Icon name="crown" size={20} /></span><span className="font-serif text-lg tracking-wider gradient-gold font-bold">Kingdom 846</span><span className="text-gold-bright float-anim" style={{ animationDelay: '2s' }}><Icon name="crown" size={20} /></span></div>
+                <div className="flex items-center gap-3"><span className="text-gold-bright float-anim"><Icon name="crown" size={20} /></span><span className="font-serif text-lg tracking-wider gradient-gold font-bold">Kingdom 167</span><span className="text-gold-bright float-anim" style={{ animationDelay: '2s' }}><Icon name="crown" size={20} /></span></div>
                 <p className="text-[12px] text-gold/50 italic font-serif">167 shades of questionable judgment</p>
                 <div className="footer-credits mt-2 flex items-center gap-2 text-[11px] text-parchment/50"><span>Crafted by</span><span></span><span className="text-gold/70 font-semibold">BanditHeeler</span><span className="text-gold/30">◆</span><span>Credit to Spartan</span><span className="text-gold/30">◆</span><a href="https://discord.gg/rcxJCh97A" target="_blank" rel="noreferrer" className="tap-y text-gold/60 hover:text-gold-bright transition">Discord</a><span className="text-gold/30">◆</span><a href="/privacy" onClick={(e) => { e.preventDefault(); navigate('privacy') }} className="tap-y text-gold/60 hover:text-gold-bright transition">Privacy</a></div>
               </div>

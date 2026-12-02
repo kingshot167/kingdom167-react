@@ -36,7 +36,7 @@ test('stemming collapses inflections onto one token', () => {
 
 test('digits survive tokenizing', () => {
   // Kingdom numbers and troop tiers are content here, not noise: stripping
-  // them would make "kingdom 846" and "kingdom 123" the same question.
+  // them would make "kingdom 167" and "kingdom 123" the same question.
   assert.deepEqual(tokenize('kingdom 846 t10 troops'), ['kingdom', '846', 't10', 'troop'])
 })
 

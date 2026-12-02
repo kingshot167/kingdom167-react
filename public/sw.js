@@ -1,4 +1,4 @@
-/* Kingdom 846 — service worker.
+/* Kingdom 167 — service worker.
  *
  * Two jobs: make the installed app open instantly, and let it open at all when
  * the phone has no signal. Live data is deliberately conservative — a portal
@@ -26,10 +26,10 @@
 // v9: KvK 19, Atlas's new ratings, the October Mystic Trial top fifteen.
 // v10: Atlas's ratings and ranking history charts.
 // v11: the KvK 19 line on About reads the result instead of assuming a sweep.
-const CACHE_VERSION = 'v11'
-const SHELL_CACHE = `k846-shell-${CACHE_VERSION}`
-const ASSET_CACHE = `k846-assets-${CACHE_VERSION}`
-const FONT_CACHE = `k846-fonts-${CACHE_VERSION}`
+const CACHE_VERSION = 'v12'
+const SHELL_CACHE = `k167-shell-${CACHE_VERSION}`
+const ASSET_CACHE = `k167-assets-${CACHE_VERSION}`
+const FONT_CACHE = `k167-fonts-${CACHE_VERSION}`
 const KEEP = new Set([SHELL_CACHE, ASSET_CACHE, FONT_CACHE])
 
 // Enough to paint the shell offline. Deliberately small: the hashed build
@@ -271,7 +271,7 @@ self.addEventListener('fetch', (event) => {
 self.addEventListener('push', (event) => {
   let data = {}
   try { data = event.data ? event.data.json() : {} } catch {}
-  const title = data.title || 'Kingdom 846'
+  const title = data.title || 'Kingdom 167'
 
   // A notification is the only part of this app most members will see on a busy
   // evening, so it gets the same treatment as a page: the event's own artwork,
@@ -289,9 +289,9 @@ self.addEventListener('push', (event) => {
     // The tag collapses a 10-minute and a 5-minute reminder for the same event
     // onto one notification rather than stacking two in the shade; renotify
     // makes the second one still buzz.
-    tag: data.tag || 'k846',
+    tag: data.tag || 'k167',
     renotify: true,
-    data: { url: data.url || '/#/events' },
+    data: { url: data.url || '/#/events', actionUrls: data.actionUrls || {} },
     // A short double tap for a heads-up, a longer insistent pattern when the
     // thing is about to start.
     vibrate: data.urgent ? [120, 60, 120, 60, 240] : [90, 45, 90],

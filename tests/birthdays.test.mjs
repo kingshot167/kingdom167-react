@@ -67,13 +67,13 @@ test('several on one day share a single message', () => {
     { name: 'Shoni', alliance_slug: 'ryo' },
     { name: 'Lady Charlotte', alliance_slug: 'sas' },
   ])
-  assert.equal(two.title, 'Two birthdays in Kingdom 846 today 🎂')
+  assert.equal(two.title, 'Two birthdays in Kingdom 167 today 🎂')
   assert.equal(two.body, 'Shoni [RYO] and Lady Charlotte [SAS]. Raise a horn for them.')
 
   const three = server.birthdayNotification([
     { name: 'A', alliance_slug: 'ryo' }, { name: 'B', alliance_slug: 'sas' }, { name: 'C', alliance_slug: null },
   ])
-  assert.equal(three.title, 'Three birthdays in Kingdom 846 today 🎂')
+  assert.equal(three.title, 'Three birthdays in Kingdom 167 today 🎂')
   assert.equal(three.body, 'A [RYO], B [SAS] and C. Raise a horn for them.')
 })
 
