@@ -23,7 +23,7 @@ function useNow() {
   return now
 }
 
-const KINGDOM_NAME = 'KINGDOM 846'
+const KINGDOM_NAME = 'KINGDOM 167'
 
 export default function Dashboard({ onNavigate }) {
   // Resolved per render, never at module scope -- see the note at the foot of
@@ -107,7 +107,7 @@ export default function Dashboard({ onNavigate }) {
   }, [])
 
   // Easter egg: click Kingdom Status panel 3x
-  const statusEgg = useEgg({ clicks: 3, message: 'The kingdom is strong, but the throne is always watchful. — Kingdom 846' })
+  const statusEgg = useEgg({ clicks: 3, message: 'The kingdom is strong, but the throne is always watchful. — Kingdom 167' })
 
   return (
     <div className="space-y-6">
@@ -205,7 +205,7 @@ export default function Dashboard({ onNavigate }) {
         <GraphicTile image="./assets/hero-alliances.webp" label="Alliances" sublabel="View ranks" icon="shield" onClick={() => onNavigate('alliances')} />
         <GraphicTile image="./assets/hero-events.webp" label="Events" sublabel="Next countdown" icon="calendar" onClick={() => onNavigate('events')} badge={{ label: 'Live', tone: 'red' }} />
         <GraphicTile image="./assets/hero-apply-chief.webp" label="Apply" sublabel="Chief / Noble" icon="crown" onClick={() => onNavigate('apply')} />
-        <GraphicTile image="./assets/hero-transfer.webp" label="Transfer" sublabel="Join 846" icon="castle" onClick={() => onNavigate('transfer')} />
+        <GraphicTile image="./assets/hero-transfer.webp" label="Transfer" sublabel="Join 167" icon="castle" onClick={() => onNavigate('transfer')} />
       </div>
 
       {/* Apply CTA */}
