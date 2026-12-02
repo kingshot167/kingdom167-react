@@ -161,7 +161,7 @@ export function buildSchedule(saved) {
 // Alliance event schedules (UTC times)
 const SCHEDULE_TNW = [
   { event: 'Bear Hunt -1', time: '04:00' },
-  { event: 'Bear Hunt-2', time: '12:00' },
+  { event: 'Bear Hunt-2', time: '10:40' },
   { event: 'Vikings Vengeance Tuesday', time: '16:00' },
   { event: 'Vikings Vengeance Thursday', time: '16:00' },
   { event: 'Tri-Alliance Clash Legion-1', time: '20:00' },
