@@ -27,7 +27,7 @@ export default function ReminderSettings() {
       <Panel className="p-5">
         <SectionTitle eyebrow="Reminders" title="Event Reminders" />
         <p className="mt-3 text-sm text-parchment/55">
-          This browser cannot deliver event reminders. Install Kingdom 846 to your home screen and open it from there
+          This browser cannot deliver event reminders. Install Kingdom 167 to your home screen and open it from there
           — on iPhone, reminders need iOS 16.4 or later and the app added to the Home Screen.
         </p>
       </Panel>

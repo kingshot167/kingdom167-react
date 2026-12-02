@@ -96,7 +96,7 @@ export default function InstallPrompt() {
     return (
       <Banner
         icon="crown"
-        title="Install Kingdom 846"
+        title="Install Kingdom 167"
         body="Add the portal to your home screen — opens like an app, full screen, and works without signal."
         onDismiss={dismiss}
         action={<button onClick={install} className="btn-primary !py-1.5 !text-xs">Install</button>}
