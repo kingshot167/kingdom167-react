@@ -14,4 +14,4 @@ Branding: Kingdom 846 → Kingdom 167, VAPID subject mailto:admin@kingdom167.com
 Optional but useful:
 
 src/data/kingdom.js — to confirm the exact K167 alliance tags/names used in crown pushes, so they match what the app already displays.
-package.json — to see your dev / build scripts and whether npm run dev still boots Express on :5000.
+package.json — to see your dev / build scripts and whether npm run dev still boots Express on :5000..
