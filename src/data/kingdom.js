@@ -1,7 +1,7 @@
 // Kingdom 846 — data layer.
 //
 // REAL kingdom roster (alliances, players, ministry, kingdom status) sourced
-// from the user's original Kingdom 846 portal.
+// from the user's original Kingdom 167 portal.
 // REAL public tracker data (Atlas rank, KvK rating, timeline, KvK history,
 // reputation, transfers) sourced from:
 //  - Kingshot Atlas: https://ks-atlas.com/kingdom/167

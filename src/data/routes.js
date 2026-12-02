@@ -74,7 +74,7 @@ export const ROUTES = [
   {
     id: 'privacy', path: '/privacy', index: true, changefreq: 'monthly', priority: '0.3',
     title: 'Privacy — Kingdom 846',
-    description: 'What the Kingdom 846 portal stores, why, and how to have it removed.',
+    description: 'What the Kingdom 167 portal stores, why, and how to have it removed.',
   },
 
   // Signed-in surfaces. Routable, never indexed.
