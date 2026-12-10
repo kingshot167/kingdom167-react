@@ -1,4 +1,4 @@
-# The Royal Advisor — Kingdom 846's own AI
+# The Royal Advisor — Kingdom 167's own AI
 
 This is the kingdom's own AI. It runs entirely on this website's server: no
 external model, no API key, no per-message cost, and no visitor question ever
@@ -17,14 +17,14 @@ your database.
 
 Stages run in order; the first that can answer wins.
 
-| # | Stage | Example |
-|---|-------|---------|
-| 1 | Pending confirmation | "yes" after being asked to confirm |
-| 2 | Action, role-checked | "sync the news", "crown Dunngeon king" |
-| 3 | Small talk | "hi", "thanks", "tell me a joke" |
-| 4 | Live database state | "who is the king", "when is ICE's bear hunt" |
-| 5 | Retrieval over the corpus | "what is kvk", "best formation" |
-| 6 | Honest "not sure" + suggestions | "what is the capital of france" |
+| #   | Stage                           | Example                                      |
+| --- | ------------------------------- | -------------------------------------------- |
+| 1   | Pending confirmation            | "yes" after being asked to confirm           |
+| 2   | Action, role-checked            | "sync the news", "crown Dunngeon king"       |
+| 3   | Small talk                      | "hi", "thanks", "tell me a joke"             |
+| 4   | Live database state             | "who is the king", "when is ICE's bear hunt" |
+| 5   | Retrieval over the corpus       | "what is kvk", "best formation"              |
+| 6   | Honest "not sure" + suggestions | "what is the capital of france"              |
 
 Stage 6 is the point of the design: retrieval reports a **confidence**, so an
 unfamiliar question gets an admission and the nearest topics rather than a
@@ -32,20 +32,20 @@ confident wrong answer.
 
 ## Files
 
-| File | Role |
-|------|------|
-| `engine.cjs` | Orchestrator — runs the stages above |
-| `bm25.cjs` | Ranking: inverted index, IDF, BM25, confidence |
-| `tokenize.cjs` | Normalising, Porter stemmer, stopwords |
-| `synonyms.cjs` | Kingshot vocabulary — the file to edit most often |
-| `fuzzy.cjs` | Damerau-Levenshtein typo correction |
-| `live.cjs` | Answers read from SQLite at request time |
-| `tools.cjs` | Turning an instruction into an action, with role checks |
-| `memory.cjs` | Per-visitor conversation context |
-| `knowledge.json` | The 323 topics |
-| `smalltalk.json` | Greetings and pleasantries |
-| `jokes.json` | Joke rotation |
-| `eval.cjs` | Retrieval quality check |
+| File             | Role                                                    |
+| ---------------- | ------------------------------------------------------- |
+| `engine.cjs`     | Orchestrator — runs the stages above                    |
+| `bm25.cjs`       | Ranking: inverted index, IDF, BM25, confidence          |
+| `tokenize.cjs`   | Normalising, Porter stemmer, stopwords                  |
+| `synonyms.cjs`   | Kingshot vocabulary — the file to edit most often       |
+| `fuzzy.cjs`      | Damerau-Levenshtein typo correction                     |
+| `live.cjs`       | Answers read from SQLite at request time                |
+| `tools.cjs`      | Turning an instruction into an action, with role checks |
+| `memory.cjs`     | Per-visitor conversation context                        |
+| `knowledge.json` | The 323 topics                                          |
+| `smalltalk.json` | Greetings and pleasantries                              |
+| `jokes.json`     | Joke rotation                                           |
+| `eval.cjs`       | Retrieval quality check                                 |
 
 ## Who may do what
 

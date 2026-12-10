@@ -37,6 +37,7 @@ const Alliances = lazy(() => import('./pages/Alliances'))
 const Events = lazy(() => import('./pages/Events'))
 const Timeline = lazy(() => import('./pages/Timeline'))
 const News = lazy(() => import('./pages/News'))
+const SideEvents = lazy(() => import('./pages/SideEvents'))
 const Guides = lazy(() => import('./pages/Guides'))
 const Rankings = lazy(() => import('./pages/Rankings'))
 const Transfer = lazy(() => import('./pages/Transfer'))
@@ -50,7 +51,7 @@ const Settings = lazy(() => import('./pages/Settings'))
 const Privacy = lazy(() => import('./pages/Privacy'))
 
 const titles = {
-  dashboard: 'Home', about: 'About Kingdom', kingdom: 'Kingdom', alliances: 'Alliances', events: 'Events', timeline: 'Timeline', news: 'News', guides: 'Guides', rankings: 'Rankings', transfer: 'Transfer', 'battle-lab': 'Battle Lab',
+  dashboard: 'Home', about: 'About Kingdom', kingdom: 'Kingdom', alliances: 'Alliances', events: 'Events', timeline: 'Timeline', news: 'News', guides: 'Guides', rankings: 'Rankings', transfer: 'Transfer', 'side-events': 'Side Events', 'battle-lab': 'Battle Lab',
   'apply-chief': 'Apply · Chief Minister', 'apply-noble': 'Apply · Noble Advisor', apply: 'Apply', admin: 'Admin Editor', console: 'Master Console', settings: 'Settings', 'leader-portal': 'Event Schedule', 'war-room': 'War Room'
 }
 
@@ -381,6 +382,7 @@ function Shell() {
         case 'news': return <News />
         case 'guides': return <Guides />
         case 'rankings': return <Rankings />
+        case 'side-events': return <SideEvents />
         case 'transfer': return <Transfer />
         case 'battle-lab': return <BattleLab />
         case 'apply': return <Apply onNavigate={navigate} />

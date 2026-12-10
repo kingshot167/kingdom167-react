@@ -89,7 +89,7 @@ export default function Privacy() {
 
       <Block title="Where it lives">
         <p>
-          Everything stays in Kingdom 846’s own database on our own hosting. No analytics company, ad network or
+          Everything stays in Kingdom 167's own database on our own hosting. No analytics company, ad network or
           data broker receives any of it, and none of it leaves the site.
         </p>
       </Block>

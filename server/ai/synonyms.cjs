@@ -1,5 +1,5 @@
 /**
- * Domain vocabulary for Kingshot and Kingdom 846.
+ * Domain vocabulary for Kingshot and Kingdom 167.
  *
  * This is the part of the engine that carries knowledge no general-purpose
  * model would have: that "kvk" means kingdom versus kingdom, that [RYO] is

@@ -938,7 +938,7 @@ app.put('/api/king-status', auth, adminOnly, (req, res) => {
   // save must not fail because a push service is having a bad afternoon.
   sendKingdomWide('alert_crown', {
     title: `${next.king_type} ${next.name} takes the throne`,
-    body: `${next.alliance_tag} ${next.alliance_name} holds the crown of Kingdom 846. Long may they reign.`,
+    body: `${next.alliance_tag} ${next.alliance_name} holds the crown of Kingdom 167. Long may they reign.`,
     image: '/assets/hero-throne-room.webp',
     tag: `crown-${Date.now()}`,
     urgent: false,
@@ -3215,7 +3215,7 @@ async function executeTool(toolName, args) {
   }
 }
 
-// ===== Royal Advisor — Kingdom 846's own AI =====
+// ===== Royal Advisor — Kingdom 167's own AI =====
 //
 // Retrieval, intent detection and a tool layer, all running on this server.
 // There is no external model or API behind it: the engine ranks the kingdom's
@@ -3260,7 +3260,7 @@ function rateLimited(ip, max = 15, windowMs = 60000) {
 app.post('/api/ai/chat', async (req, res) => {
   const { message, sessionId } = req.body || {}
   if (!message || typeof message !== 'string') {
-    return res.json({ reply: 'Please ask a question about Kingdom 846.' })
+    return res.json({ reply: 'Please ask a question about Kingdom 167.' })
   }
   if (rateLimited(req.ip)) {
     return res.json({ reply: 'You are asking questions too quickly. Please wait a moment and try again.' })

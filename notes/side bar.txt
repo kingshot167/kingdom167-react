@@ -1,0 +1,24 @@
+1. Add it to the nav data
+In src/data/kingdom.js (or wherever nav is defined), add an entry in the order you want it to appear:
+
+JavaScript
+export const nav = [
+  // ...existing pages
+  { id: 'my-new-page', label: 'My New Page', icon: 'sparkles' },
+]
+id — this is the important one, it's what onNavigate receives
+label — what shows in the sidebar
+icon — must be a name your Icon component already knows
+2. Make the page component
+Create e.g. src/pages/MyNewPage.jsx:
+
+JSX
+export default function MyNewPage() {
+  return <div>My new page</div>
+}
+3. Wire that id up in your main App
+Somewhere in your App there's a switch / if-chain that decides what to render based on active. Add your id there:
+
+JSX
+{active === 'my-new-page' && <MyNewPage />}
+If you skip step 3, the button will appear and highlight, but clicking it will show a blank / fallback page — that's the most common gotcha.

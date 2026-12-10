@@ -84,7 +84,7 @@ export default function ReminderSettings() {
 
       {blocked && (
         <p className="mt-3 rounded-lg border border-rose-400/25 bg-rose-500/5 p-3 text-xs leading-relaxed text-rose-200/90">
-          Notifications are blocked for Kingdom 846. Allow them in your phone's settings for this app, then reopen
+          Notifications are blocked for Kingdom 167. Allow them in your phone's settings for this app, then reopen
           this page — nothing here can work until then.
         </p>
       )}

@@ -86,7 +86,7 @@ export default function Settings() {
         title="Settings"
         subtitle="Your account, and what the kingdom is allowed to send you."
         art="./assets/hero-throne-room.webp"
-        alt="The throne room of Kingdom 846"
+        alt="The throne room of Kingdom 167"
       />
 
       <ReminderSettings />
