@@ -44,7 +44,7 @@
       <section class="k167-import-dialog" role="dialog" aria-modal="true" aria-labelledby="k167-import-title">
         <header class="k167-import-head">
           <div>
-            <div class="k167-import-eyebrow">KINGDOM 846 · BATTLE LAB</div>
+            <div class="k167-import-eyebrow">KINGDOM 167 · BATTLE LAB</div>
             <h2 id="k167-import-title">Import Combat Stats</h2>
             <p>Upload a Kingshot battle-report screenshot or enter the values manually.</p>
           </div>
