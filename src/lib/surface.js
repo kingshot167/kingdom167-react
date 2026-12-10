@@ -23,7 +23,7 @@ const TILT_MAX = 7
 
 export function installSurfaceTracking() {
   if (typeof window === 'undefined') return () => {}
-  if (window.__k846SurfaceTracking) return window.__k846SurfaceTracking
+  if (window.__k167SurfaceTracking) return window.__k167SurfaceTracking
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {}
   // Touch devices have no hover, so the highlight would either never appear or
   // stick wherever the last tap landed. Skip entirely rather than half-work.
@@ -131,8 +131,8 @@ export function installSurfaceTracking() {
     window.removeEventListener('blur', onLeave)
     if (frame) cancelAnimationFrame(frame)
     onLeave()
-    delete window.__k846SurfaceTracking
+    delete window.__k167SurfaceTracking
   }
-  window.__k846SurfaceTracking = teardown
+  window.__k167SurfaceTracking = teardown
   return teardown
 }

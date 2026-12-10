@@ -27,7 +27,7 @@ export default function Apply({ type, onNavigate }) {
     return (
       <div className="space-y-4">
         <PageHeader
-          eyebrow="Kingdom 846 Leadership"
+          eyebrow="Kingdom 167 Leadership"
           title="Apply for a Role"
           subtitle="Choose a position to begin your reservation."
           art="./assets/hero-apply-chief.webp"
@@ -64,7 +64,7 @@ export default function Apply({ type, onNavigate }) {
   return (
     <div className="space-y-4">
       <PageHeader
-        eyebrow="Kingdom 846 Leadership"
+        eyebrow="Kingdom 167 Leadership"
         title={form.title}
         subtitle="Complete the form below to reserve this position."
         art={form.art}

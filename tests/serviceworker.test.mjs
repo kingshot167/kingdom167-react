@@ -229,7 +229,7 @@ test('the crest screen stays the app\'s', () => {
 
 test('the website waits in the hall it is about to open in', () => {
   const html = fs.readFileSync(path.join(here, '..', 'index.html'), 'utf8')
-  assert.match(html, /html\[data-hall\]\s*#boot-veil\{[^}]*var\(--k846-hall\)/,
+  assert.match(html, /html\[data-hall\]\s*#boot-veil\{[^}]*var\(--k167-hall\)/,
     'the cover carries the hall image, not a flat colour')
   // Same nine, same order, same start -- the entrance picks from these too, and
   // a cover showing a different room than the door behind it is worse than none.

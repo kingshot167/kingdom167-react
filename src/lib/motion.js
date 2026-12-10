@@ -98,7 +98,7 @@ const JS_FLAG = 'k846-js-stagger'
  */
 export function installStagger(opts = {}) {
   if (typeof window === 'undefined') return () => {}
-  if (window.__k846Stagger) return window.__k846Stagger
+  if (window.__k167Stagger) return window.__k167Stagger
 
   // Defaults come from the motion system below, so the stagger shares its
   // rhythm with the section reveal rather than carrying its own timing.
@@ -117,8 +117,8 @@ export function installStagger(opts = {}) {
     reveal()
     const mo = new MutationObserver(reveal)
     mo.observe(document.body, { childList: true, subtree: true })
-    const stop = () => { mo.disconnect(); root.classList.remove(JS_FLAG); window.__k846Stagger = null }
-    window.__k846Stagger = stop
+    const stop = () => { mo.disconnect(); root.classList.remove(JS_FLAG); window.__k167Stagger = null }
+    window.__k167Stagger = stop
     return stop
   }
 
@@ -250,9 +250,9 @@ export function installStagger(opts = {}) {
     window.removeEventListener('scroll', onScroll, { capture: true })
     if (sweepTimer) clearTimeout(sweepTimer)
     root.classList.remove(JS_FLAG)
-    window.__k846Stagger = null
+    window.__k167Stagger = null
   }
-  window.__k846Stagger = stop
+  window.__k167Stagger = stop
   return stop
 }
 
@@ -594,7 +594,7 @@ export function playPageTransition(container) {
 export function installTorch() {
   if (typeof window === 'undefined' || prefersReducedMotion()) return () => {}
   if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return () => {}
-  if (window.__k846Torch) return window.__k846Torch
+  if (window.__k167Torch) return window.__k167Torch
 
   // Two elements on purpose: anime.js owns the outer one's transform, CSS owns
   // the inner one's. One element could not carry both a driven translate and a
@@ -647,9 +647,9 @@ export function installTorch() {
     try { light.revert?.() } catch {}
     torch.remove()
     document.documentElement.classList.remove('k846-torch-live')
-    window.__k846Torch = null
+    window.__k167Torch = null
   }
-  window.__k846Torch = stop
+  window.__k167Torch = stop
   return stop
 }
 
@@ -724,7 +724,7 @@ export function bloomHeading(root) {
  */
 export function whenEntered(fn, timeout = 9000) {
   if (typeof window === 'undefined') return () => {}
-  if (window.__k846Entered) { fn(); return () => {} }
+  if (window.__k167Entered) { fn(); return () => {} }
 
   let done = false
   let timer = 0
@@ -1373,7 +1373,7 @@ export function installTapRipple({
   selector = 'a, button, [role="button"], .tilt-tile, .nav-item, .app-tab, summary',
 } = {}) {
   if (typeof window === 'undefined' || prefersReducedMotion()) return () => {}
-  if (window.__k846Ripple) return window.__k846Ripple
+  if (window.__k167Ripple) return window.__k167Ripple
 
   const layer = document.createElement('div')
   layer.className = 'k846-ripple-layer'
@@ -1412,9 +1412,9 @@ export function installTapRipple({
   const stop = () => {
     window.removeEventListener('pointerdown', onDown)
     layer.remove()
-    window.__k846Ripple = null
+    window.__k167Ripple = null
   }
-  window.__k846Ripple = stop
+  window.__k167Ripple = stop
   return stop
 }
 

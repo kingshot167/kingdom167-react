@@ -13,7 +13,7 @@ const SKIP = '.kv-live, .k846-v2, .k846-cmd'
 
 export function installPressFeedback() {
   if (typeof window === 'undefined') return () => {}
-  if (window.__k846Press) return window.__k846Press
+  if (window.__k167Press) return window.__k167Press
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {}
 
   const onDown = (e) => {
@@ -68,8 +68,8 @@ export function installPressFeedback() {
   const teardown = () => {
     document.removeEventListener('pointerdown', onDown)
     document.querySelectorAll('.k-ripple').forEach((n) => n.remove())
-    delete window.__k846Press
+    delete window.__k167Press
   }
-  window.__k846Press = teardown
+  window.__k167Press = teardown
   return teardown
 }

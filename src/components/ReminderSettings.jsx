@@ -44,7 +44,7 @@ export default function ReminderSettings() {
     const result = on ? await changeAlliance(slug) : await enableReminders(slug)
     setBusy(false)
     if (result.ok) { setNote(on ? 'Alliance updated.' : 'Reminders are on.'); await refresh() }
-    else if (result.reason === 'denied') setNote('Notifications are blocked. Turn them on for Kingdom 846 in your phone settings, then come back.')
+    else if (result.reason === 'denied') setNote('Notifications are blocked. Turn them on for Kingdom 167 in your phone settings, then come back.')
     else setNote('Could not update reminders just now. Try again in a moment.')
   }
 
@@ -55,7 +55,7 @@ export default function ReminderSettings() {
     setBusy(true); setNote(null)
     const result = await sendTestNotification()
     setBusy(false)
-    if (result.ok) setNote('Sent — it should appear in a second or two. If nothing arrives, check Kingdom 846 is allowed to notify you in your phone settings.')
+    if (result.ok) setNote('Sent — it should appear in a second or two. If nothing arrives, check Kingdom 167 is allowed to notify you in your phone settings.')
     else if (result.reason === 'no-subscription') setNote('Turn reminders on first, then try again.')
     else setNote(result.detail || 'Could not send the test just now.')
   }

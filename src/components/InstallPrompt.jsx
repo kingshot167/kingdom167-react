@@ -108,7 +108,7 @@ export default function InstallPrompt() {
     return (
       <Banner
         icon="crown"
-        title="Add Kingdom 846 to your Home Screen"
+        title="Add Kingdom 167 to your Home Screen"
         body="Tap the Share button below, then choose “Add to Home Screen”. The portal then opens full screen, like an app."
         onDismiss={dismiss}
         action={null}

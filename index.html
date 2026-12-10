@@ -57,7 +57,7 @@
      iPhone as a black screen at kingdom846.com with nothing on it.
      The image is the same file the entrance itself uses, so this costs no extra
      bytes: the iframe finds it already fetched. */
-  html[data-hall] #boot-veil{background:#120A1E var(--k846-hall) center/cover no-repeat}
+  html[data-hall] #boot-veil{background:#120A1E var(--k167-hall) center/cover no-repeat}
   html[data-hall] #boot-veil::after{content:'';position:absolute;inset:0;
     background:radial-gradient(120% 80% at 50% 40%,transparent 0%,rgba(6,8,16,.55) 70%,rgba(6,8,16,.85) 100%)}
 
@@ -135,7 +135,7 @@
           hall = halls[((week % halls.length) + halls.length) % halls.length];
         }
         var src = '/royal-welcome-2/assets/hall-' + hall + '.webp';
-        document.documentElement.style.setProperty('--k846-hall', "url('" + src + "')");
+        document.documentElement.style.setProperty('--k167-hall', "url('" + src + "')");
         document.documentElement.setAttribute('data-hall', hall);
         // No preload link here. There used to be one, injected on the very next
         // line after the two above -- but those two lines are what put the hall
@@ -208,8 +208,8 @@
   </div>
   <script>
     // Never let the veil outlive its purpose, whatever happens to the iframe.
-    window.__k846DropVeil = () => { const v = document.getElementById('boot-veil'); if (v) v.classList.add('gone'); };
-    setTimeout(window.__k846DropVeil, 8000);
+    window.__k167DropVeil = () => { const v = document.getElementById('boot-veil'); if (v) v.classList.add('gone'); };
+    setTimeout(window.__k167DropVeil, 8000);
 
     // React removes the welcome screen when the app is ready. Whether to show
     // it at all was decided in the head, above the stylesheets, so that this
@@ -217,14 +217,14 @@
     // first paint is waiting for. If React never arrives -- a
     // broken bundle, a dead connection -- the screen must not strand the app
     // behind a crest forever.
-    window.__k846DismissLaunch = function () {
+    window.__k167DismissLaunch = function () {
       var el = document.getElementById('k167-launch');
       if (!el) return;
       el.classList.add('gone');
       setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 460);
       document.documentElement.removeAttribute('data-app-launch');
     };
-    setTimeout(window.__k846DismissLaunch, 6000);
+    setTimeout(window.__k167DismissLaunch, 6000);
   </script>
   <div id="root"></div>
   <script src="/battle-lab-fresh-session.js"></script>
@@ -280,7 +280,7 @@
       entranceImpact.playsInline = true
       royalFanfare.playsInline = true
       const audioState = { entranceImpact, royalFanfare, playing: false, fadeTimer: null }
-      window.__k846WelcomeAudio = audioState
+      window.__k167WelcomeAudio = audioState
       document.addEventListener('pointerdown', (event) => {
         const button = event.target?.closest?.('button')
         if (!button || !/enter\s+the\s+realm/i.test(button.textContent || '') || audioState.playing) return

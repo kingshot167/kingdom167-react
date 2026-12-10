@@ -18,53 +18,53 @@ export const ROUTES = [
     // every form of it. "Kingshot" and "K846" are what separate this from that,
     // and they are what a player actually types. The trackers that currently
     // outrank the portal for its own name use both.
-    title: 'Kingdom 846 (K846) — Official Kingshot Kingdom Portal',
-    description: "The official portal for Kingdom 846 (K846) in Kingshot: the crown, the five alliances, bear hunt and KvK schedules, rankings, transfer windows and guides.",
+    title: 'Kingdom 167 (K167) — Official Kingshot Kingdom Portal',
+    description: "The official portal for Kingdom 167 (K167) in Kingshot: the crown, the five alliances, bear hunt and KvK schedules, rankings, transfer windows and guides.",
   },
   {
     id: 'about', path: '/about', index: true, changefreq: 'monthly', priority: '0.8',
-    title: 'About Kingdom 846 (K846) — Kingshot Atlas Standing & KvK Record',
-    description: "Kingdom 846's Kingshot Atlas standing, KvK win record, full match history, transfer windows and kingdom reputation, rebuilt from the public trackers.",
+    title: 'About Kingdom 167 (K167) — Kingshot Atlas Standing & KvK Record',
+    description: "Kingdom 167's Kingshot Atlas standing, KvK win record, full match history, transfer windows and kingdom reputation, rebuilt from the public trackers.",
   },
   {
     id: 'alliances', path: '/alliances', index: true, changefreq: 'weekly', priority: '0.9',
-    title: 'Kingdom 846 Alliances — Spiders, KamiKaze, Saints & IceHunters | Kingshot',
-    description: 'The five alliances of Kingdom 846: leadership, power, bear hunt and rally schedules, and how to join each one.',
+    title: 'Kingdom 167 Alliances — Spiders, KamiKaze, Saints & IceHunters | Kingshot',
+    description: 'The five alliances of Kingdom 167: leadership, power, bear hunt and rally schedules, and how to join each one.',
   },
   {
     id: 'events', path: '/events', index: true, changefreq: 'daily', priority: '0.9',
-    title: 'Kingdom 846 Events — Bear Hunts, KvK & Competition Schedule',
-    description: "Every scheduled event in Kingdom 846: bear hunts, rallies, KvK phases, Castle Battle and the competitions ahead, with live countdowns.",
+    title: 'Kingdom 167 Events — Bear Hunts, KvK & Competition Schedule',
+    description: "Every scheduled event in Kingdom 167: bear hunts, rallies, KvK phases, Castle Battle and the competitions ahead, with live countdowns.",
   },
   {
     id: 'timeline', path: '/timeline', index: true, changefreq: 'daily', priority: '0.8',
-    title: 'Kingdom 846 (K846) Timeline — Every Kingshot Milestone & Unlock Date',
-    description: 'The full Kingshot milestone history of Kingdom 846 (K846): hero and pet generations, Truegold tiers, Masters, feature unlocks and KvK firsts, with the dates ahead.',
+    title: 'Kingdom 167 (K167) Timeline — Every Kingshot Milestone & Unlock Date',
+    description: 'The full Kingshot milestone history of Kingdom 167 (K167): hero and pet generations, Truegold tiers, Masters, feature unlocks and KvK firsts, with the dates ahead.',
   },
   {
     id: 'news', path: '/news', index: true, changefreq: 'daily', priority: '0.8',
-    title: 'Kingdom 846 News — Announcements from the Realm',
-    description: 'Announcements, KvK results and kingdom news from Kingdom 846.',
+    title: 'Kingdom 167 News — Announcements from the Realm',
+    description: 'Announcements, KvK results and kingdom news from Kingdom 167.',
   },
   {
     id: 'guides', path: '/guides', index: true, changefreq: 'weekly', priority: '0.9',
     title: 'Kingshot Guides — Bear Hunt, Combat, Heroes & Gear',
-    description: 'Kingshot strategy guides collected for Kingdom 846: bear hunt formations, combat mechanics, hero gear, Truegold and KvK preparation.',
+    description: 'Kingshot strategy guides collected for Kingdom 167: bear hunt formations, combat mechanics, hero gear, Truegold and KvK preparation.',
   },
   {
     id: 'rankings', path: '/rankings', index: true, changefreq: 'weekly', priority: '0.8',
-    title: 'Kingdom 846 Rankings — Commanders & Alliance Standings',
-    description: 'Commander rankings and alliance standings across Kingdom 846.',
+    title: 'Kingdom 167 Rankings — Commanders & Alliance Standings',
+    description: 'Commander rankings and alliance standings across Kingdom 167.',
   },
   {
     id: 'transfer', path: '/transfer', index: true, changefreq: 'monthly', priority: '0.7',
-    title: 'Transfer to Kingdom 846 — Windows, Groups & Requirements',
-    description: 'How to transfer into Kingdom 846: open transfer windows, transfer group, what the kingdom looks for, and how to request a place.',
+    title: 'Transfer to Kingdom 167 — Windows, Groups & Requirements',
+    description: 'How to transfer into Kingdom 167: open transfer windows, transfer group, what the kingdom looks for, and how to request a place.',
   },
   {
     id: 'apply', path: '/apply', index: true, changefreq: 'monthly', priority: '0.6',
-    title: 'Apply to Kingdom 846 — Chief Minister & Noble Advisor',
-    description: 'Apply for a ministry position in Kingdom 846 — Chief Minister or Noble Advisor.',
+    title: 'Apply to Kingdom 167 — Chief Minister & Noble Advisor',
+    description: 'Apply for a ministry position in Kingdom 167 — Chief Minister or Noble Advisor.',
   },
   {
     id: 'battle-lab', path: '/battle-lab', index: true, changefreq: 'weekly', priority: '0.7',
@@ -73,21 +73,21 @@ export const ROUTES = [
   },
   {
     id: 'privacy', path: '/privacy', index: true, changefreq: 'monthly', priority: '0.3',
-    title: 'Privacy — Kingdom 846',
+    title: 'Privacy — Kingdom 167',
     description: 'What the Kingdom 167 portal stores, why, and how to have it removed.',
   },
 
   // Signed-in surfaces. Routable, never indexed.
-  { id: 'apply-chief',   path: '/apply-chief',   index: false, title: 'Apply: Chief Minister — Kingdom 846' },
-  { id: 'apply-noble',   path: '/apply-noble',   index: false, title: 'Apply: Noble Advisor — Kingdom 846' },
-  { id: 'admin',         path: '/admin',         index: false, title: 'Admin — Kingdom 846' },
-  { id: 'console',       path: '/console',       index: false, title: 'Master Console — Kingdom 846' },
-  { id: 'leader-portal', path: '/leader-portal', index: false, title: 'Leader Portal — Kingdom 846' },
-  { id: 'war-room',      path: '/war-room',      index: false, title: 'War Room — Kingdom 846' },
-  { id: 'settings',      path: '/settings',      index: false, title: 'Settings — Kingdom 846' },
+  { id: 'apply-chief',   path: '/apply-chief',   index: false, title: 'Apply: Chief Minister — Kingdom 167' },
+  { id: 'apply-noble',   path: '/apply-noble',   index: false, title: 'Apply: Noble Advisor — Kingdom 167' },
+  { id: 'admin',         path: '/admin',         index: false, title: 'Admin — Kingdom 167' },
+  { id: 'console',       path: '/console',       index: false, title: 'Master Console — Kingdom 167' },
+  { id: 'leader-portal', path: '/leader-portal', index: false, title: 'Leader Portal — Kingdom 167' },
+  { id: 'war-room',      path: '/war-room',      index: false, title: 'War Room — Kingdom 167' },
+  { id: 'settings',      path: '/settings',      index: false, title: 'Settings — Kingdom 167' },
 ]
 
-export const SITE_ORIGIN = 'https://kingdom846.com'
+export const SITE_ORIGIN = 'https://kingdom167.com'
 
 export const routeById = (id) => ROUTES.find((r) => r.id === id)
 export const indexableRoutes = () => ROUTES.filter((r) => r.index)

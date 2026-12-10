@@ -313,7 +313,7 @@ export default function BearSuite(){
  useEffect(()=>{setFormationCalculated(false)},[formationStats,formationTier,formationTg,formationHeroes])
  useEffect(()=>{setDamageCalculated(false)},[impactStats,impactTier,tg,troopCounts,impactHeroes,capacity,participants,joiners])
  useEffect(()=>{const onReport=e=>{const r=e.detail||{},withReport=prev=>({infantry:{attack:r.stats?.infantry?.attack??'',lethality:r.stats?.infantry?.lethality??'',widget:prev.infantry.widget,widgetStat:prev.infantry.widgetStat},cavalry:{attack:r.stats?.cavalry?.attack??'',lethality:r.stats?.cavalry?.lethality??'',widget:prev.cavalry.widget,widgetStat:prev.cavalry.widgetStat},archers:{attack:r.stats?.archers?.attack??'',lethality:r.stats?.archers?.lethality??'',widget:prev.archers.widget,widgetStat:prev.archers.widgetStat}});if(uploadTarget==='ratio')setFormationStats(withReport);else{setImpactStats(withReport);if(r.capacity!==''&&r.capacity!=null)setCapacity(String(r.capacity));if(r.participants!==''&&r.participants!=null)setParticipants(String(r.participants));if(r.troopCounts)setTroopCounts({infantry:String(r.troopCounts.infantry??''),cavalry:String(r.troopCounts.cavalry??''),archers:String(r.troopCounts.archers??'')});if(r.tier)setImpactTier(String(r.tier).startsWith('TG')?'T11':r.tier);if(r.tg!==''&&r.tg!=null)setTg(Number(r.tg))}};window.addEventListener('k846:report-applied',onReport);return()=>window.removeEventListener('k846:report-applied',onReport)},[uploadTarget])
- const openUpload=target=>{setUploadTarget(target);const importer=target==='ratio'?window.__k846HuntFormationImport:window.__k846HuntImpactImport;if(importer?.open)importer.open();else if(window.__k846BattleLabImport?.open)window.__k846BattleLabImport.open();else alert('Report reader is loading. Try again in a moment.')}
+ const openUpload=target=>{setUploadTarget(target);const importer=target==='ratio'?window.__k167HuntFormationImport:window.__k167HuntImpactImport;if(importer?.open)importer.open();else if(window.__k167BattleLabImport?.open)window.__k167BattleLabImport.open();else alert('Report reader is loading. Try again in a moment.')}
  const formationReady=validStats(formationStats),formationResult=useMemo(()=>formationReady?optimizeBearFormation({stats:normalized(formationStats),tier:formationTier,tg:formationTg,leadHeroes:formationHeroes}):null,[formationReady,formationStats,formationTier,formationTg,formationHeroes])
  const ratio=useMemo(()=>ratioFromCounts(troopCounts),[troopCounts]),total=useMemo(()=>TROOPS.reduce((s,t)=>s+Math.max(0,n(troopCounts[t.key])),0),[troopCounts]),ready=validStats(impactStats)&&n(capacity)>0&&n(participants)>0&&total>0
  const result=useMemo(()=>ready?computeHuntImpact({stats:normalized(impactStats),tier:impactTier,tg,ratio,leadHeroes:impactHeroes,troopCounts:Object.fromEntries(TROOPS.map(t=>[t.key,n(troopCounts[t.key])])),capacity:n(capacity),participants:n(participants),joiners}):null,[ready,impactStats,impactTier,tg,ratio,impactHeroes,troopCounts,capacity,participants,joiners])
@@ -333,7 +333,7 @@ export default function BearSuite(){
  // this when present and only falls back to scraping if it is missing.
  useEffect(()=>{
   if(typeof window==='undefined')return
-  window.__k846HuntImpact = ready&&result ? {
+  window.__k167HuntImpact = ready&&result ? {
    ready:true, at:Date.now(),
    stats:normalized(impactStats), heroes:impactHeroes, tier:impactTier, tg,
    counts:Object.fromEntries(TROOPS.map(t=>[t.key,n(troopCounts[t.key])])),
