@@ -149,7 +149,7 @@ export default function About() {
             <div className="mt-4 flex flex-wrap justify-center gap-2">
               <a href="https://ks-atlas.com/kingdom/167" target="_blank" rel="noreferrer" className="btn-secondary btn-sm"><Icon name="arrow" size={13} /> Atlas</a>
               <a href="https://kingshotoptimizer.com/kvk-rankings/kingdom/167" target="_blank" rel="noreferrer" className="btn-secondary btn-sm"><Icon name="swords" size={13} /> KvK Ranking</a>
-              <span className="btn-ghost btn-sm"><Icon name="crown" size={13} /> Kingdom 846</span>
+              <span className="btn-ghost btn-sm"><Icon name="crown" size={13} /> Kingdom 167</span>
             </div>
           </div>
         </div>
