@@ -534,6 +534,17 @@ export function playPageTransition(container) {
     }
     blocks = [...host.children]
 
+    // A page made of a single banner should animate the banner panel itself.
+    // On pages with more sections the normal cascade animates each section;
+    // when the header is the only section, keep its entrance equally visible.
+    const header = blocks.length === 1 && blocks[0].matches?.('.page-header')
+      ? blocks[0]
+      : null
+    if (header) {
+      host = header.parentElement
+      blocks = [header]
+    }
+
     try {
       host.style.perspective = '1400px'
       tl = createTimeline()
