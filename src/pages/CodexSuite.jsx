@@ -84,7 +84,7 @@ function Thanks() {
       <Card title="The wider Kingshot theory-crafting community">
         <p>Working out exactly how Widgets, Exclusive Gear, and Expedition Skills behave — particularly that a Widget only fires when its hero is leading a rally or defending a garrison, never in a solo attack — came from cross-referencing multiple independent community guide sites' published mechanics writeups. That research directly shaped the Widget field's design on this site.</p>
       </Card>
-      <Card title="Kingdom 846">
+      <Card title="Kingdom 167">
         <p>And to the alliance itself — every stat, report, and edge case that got tested against this calculator came from real hunts, real rallies, and real feedback from people actually playing. That's what kept the math honest.</p>
       </Card>
     </div>

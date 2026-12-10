@@ -631,7 +631,7 @@ function AdminAI() {
       {/* The "Run Agent" button triggered an autonomous Gemini agent that has
           been removed. The kingdom's advisor answers on demand and has nothing
           to schedule, so there is nothing left to trigger. */}
-      <RoyalSectionHeader icon="sparkles" eyebrow="Kingdom 846" title="Royal Advisor" />
+      <RoyalSectionHeader icon="sparkles" eyebrow="Kingdom 167" title="Royal Advisor" />
 
       {/* Agent insights */}
       {agentStatus?.insights?.length > 0 && (

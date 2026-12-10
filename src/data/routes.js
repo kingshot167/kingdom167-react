@@ -14,7 +14,7 @@
 export const ROUTES = [
   {
     id: 'dashboard', path: '/', index: true, changefreq: 'daily', priority: '1.0',
-    // "Kingdom 846" alone is unwinnable: chapter 846 of the Kingdom manga owns
+    // "Kingdom 167" alone is unwinnable: chapter 846 of the Kingdom manga owns
     // every form of it. "Kingshot" and "K846" are what separate this from that,
     // and they are what a player actually types. The trackers that currently
     // outrank the portal for its own name use both.

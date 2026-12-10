@@ -15,7 +15,7 @@ function TransferMonitor({ isAdmin }) {
         frameBorder="0"
         marginHeight="0"
         marginWidth="0"
-        title="846 Transfer Form"
+        title="167 Transfer Form"
         style={{ border: 'none', minHeight: '700px' }}
       >
         Loading…
@@ -29,10 +29,10 @@ export default function Transfer() {
     <div className="space-y-4">
       <PageHeader
         eyebrow="Recruitment Open"
-        title="Transfer to Kingdom 846"
+        title="Transfer to Kingdom 167"
         subtitle="Your power deserves a better home."
         art="./assets/hero-transfer.webp"
-        alt="Transfer to 846"
+        alt="Transfer to 167"
       />
       <TransferMonitor isAdmin={false} />
       <Panel className="text-center">
