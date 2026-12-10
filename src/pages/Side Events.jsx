@@ -22,15 +22,15 @@ function TransferMonitor({ isAdmin }) {
   )
 }
 
-export default function Transfer() {
+export default function SideEvents() {
   return (
     <div className="space-y-4">
       <PageHeader
         eyebrow="Recruitment Open"
-        title="Transfer to Kingdom 167"
-        subtitle="Your power deserves a better home."
+        title="Side Events"
+        subtitle="Join us for exciting side events!"
         art="./assets/hero-transfer.webp"
-        alt="Transfer to 167"
+        alt="Side Events"
       />
       <TransferMonitor isAdmin={false} />
     </div>
