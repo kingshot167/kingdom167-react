@@ -2764,36 +2764,13 @@ html[data-app-mode] .page-enter { animation: app-page-in .28s cubic-bezier(0.22,
   /* A comfortable thumb target at any height, before the safe-area padding. */
   min-height: 3.5rem;
   padding: .5rem .25rem .55rem;
-  /* Was: rgba(239,230,207,.45) — warm parchment, too faint on purple */
-  /* Now: muted lavender — readable on aubergine, still clearly inactive */
-  color: #B9A8C9;
+  color: rgba(239, 230, 207, .45);
   background: none;
   border: 0;
   transition: color .18s ease, transform .18s ease;
 }
 .app-tab:active { transform: scale(.94); }
-/* Active: brighter gold, same as LOGIN / ROYAL ACCESS / header active state */
-.app-tab.is-active { color: #F2D67C; }
-
-/* Icon — add this if your tab icons don't already have a wrapper.
-   Keeps them from looking dimmer than the label on purple. */
-.app-tab .app-tab-icon {
-  display: grid;
-  place-items: center;
-  width: 1.5rem;
-  height: 1.5rem;
-  opacity: .85;
-  transition: filter .18s ease, transform .18s ease, opacity .18s ease;
-}
-.app-tab .app-tab-icon svg {
-  width: 1.5rem;
-  height: 1.5rem;
-}
-.app-tab.is-active .app-tab-icon {
-  opacity: 1;
-  filter: drop-shadow(0 0 8px rgba(242, 214, 124, .85));
-  transform: translateY(-1px);
-}
+.app-tab.is-active { color: #E8C766; }
 
 .app-tab-label {
   font-size: 10px;
@@ -2814,9 +2791,7 @@ html[data-app-mode] .page-enter { animation: app-page-in .28s cubic-bezier(0.22,
   border-radius: 0 0 3px 3px;
   transform: translateX(-50%) scaleX(0);
   transform-origin: center;
-  /* Was: #E8C766 — now brighter gold to pop on #321443 */
-  background: linear-gradient(90deg, transparent, #F2D67C, transparent);
-  box-shadow: 0 0 10px rgba(242, 214, 124, .9);
+  background: linear-gradient(90deg, transparent, #E8C766, transparent);
   transition: transform .22s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .app-tab.is-active .app-tab-mark { transform: translateX(-50%) scaleX(1); }
@@ -2826,8 +2801,7 @@ html[data-app-mode] .page-enter { animation: app-page-in .28s cubic-bezier(0.22,
   top: 0; left: 50%;
   width: 3.5rem; height: 1.75rem;
   transform: translateX(-50%);
-  /* Slightly stronger glow — was .22, now .32 so it reads on purple */
-  background: radial-gradient(ellipse at top, rgba(242, 214, 124, .32), transparent 70%);
+  background: radial-gradient(ellipse at top, rgba(232, 199, 102, .22), transparent 70%);
   pointer-events: none;
 }
 
