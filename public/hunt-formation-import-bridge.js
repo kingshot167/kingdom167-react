@@ -10,9 +10,9 @@
   }
 
   function patch() {
-    const legacy = window.__k846BattleLabImport
-    const formation = window.__k846HuntFormationImport
-    const impact = window.__k846HuntImpactImport
+    const legacy = window.__k167BattleLabImport
+    const formation = window.__k167HuntFormationImport
+    const impact = window.__k167HuntImpactImport
     if (!legacy?.open || !formation?.open || !impact?.open || legacy.__huntRouted) return false
     const originalOpen = legacy.open.bind(legacy)
     legacy.open = (...args) => {

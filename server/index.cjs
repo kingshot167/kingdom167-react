@@ -1213,7 +1213,7 @@ app.get('/api/admin/analytics/export', auth, adminOnly, (req, res) => {
     for (const r of rows) out.push(map(r).map(cell).join(','))
   }
 
-  comment('report', 'Kingdom 846 analytics export')
+  comment('report', 'Kingdom 167 analytics export')
   comment('generated', new Date().toISOString())
   comment('window_days', days)
   comment('window_from', since)
@@ -2009,7 +2009,7 @@ async function digestTick() {
       await webpush.sendNotification(
         { endpoint: sub.endpoint, keys: { p256dh: sub.p256dh, auth: sub.auth } },
         JSON.stringify({
-          title: 'Kingdom 846 — this week',
+          title: 'Kingdom 167 — this week',
           body,
           image: '/assets/hero-news.webp',
           tag: key,
@@ -2375,7 +2375,7 @@ function birthdayNotification(rows) {
   const single = rows.length === 1
   const count = COUNT_WORDS[rows.length] || String(rows.length)
   return {
-    title: single ? `Today is ${rows[0].name}'s birthday 🎂` : `${count} birthdays in Kingdom 846 today 🎂`,
+    title: single ? `Today is ${rows[0].name}'s birthday 🎂` : `${count} birthdays in Kingdom 167 today 🎂`,
     body: single
       ? `${birthdayLabel(rows[0])} — raise a horn for them.`
       : `${joinNames(labels)}. Raise a horn for them.`,
@@ -3517,7 +3517,7 @@ function webpNegotiation(root) {
     app.use(vite.middlewares)
   }
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Kingdom 846 backend listening on ${PORT} (${isProduction ? 'production' : 'dev'})`)
+    console.log(`Kingdom 167 backend listening on ${PORT} (${isProduction ? 'production' : 'dev'})`)
     // Backups. One immediately, because a server that has just started is a
     // server that has just changed -- a deploy is exactly when you want a copy
     // of what came before it -- and then a check every half hour that does

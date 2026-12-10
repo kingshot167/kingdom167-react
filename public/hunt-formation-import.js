@@ -36,8 +36,8 @@
 
   function loadTesseract() {
     if (window.Tesseract) return Promise.resolve(window.Tesseract)
-    if (window.__k846TesseractPromise) return window.__k846TesseractPromise
-    window.__k846TesseractPromise = new Promise((resolve, reject) => {
+    if (window.__k167TesseractPromise) return window.__k167TesseractPromise
+    window.__k167TesseractPromise = new Promise((resolve, reject) => {
       const script = document.createElement('script')
       script.src = TESSERACT_SRC
       script.async = true
@@ -45,7 +45,7 @@
       script.onerror = () => reject(new Error('Unable to load screenshot reader.'))
       document.head.appendChild(script)
     })
-    return window.__k846TesseractPromise
+    return window.__k167TesseractPromise
   }
 
   function template() {
@@ -177,5 +177,5 @@
     })
   }
 
-  window.__k846HuntFormationImport = { open, parseRallyBonus }
+  window.__k167HuntFormationImport = { open, parseRallyBonus }
 })()

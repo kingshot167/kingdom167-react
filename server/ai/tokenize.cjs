@@ -1,5 +1,5 @@
 /**
- * Text normalisation for the Kingdom 846 advisor.
+ * Text normalisation for the Kingdom 167 advisor.
  *
  * Everything the engine indexes and every query it answers passes through
  * `tokenize`, so a question and the topic that answers it get reduced to the

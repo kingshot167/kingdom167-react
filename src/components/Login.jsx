@@ -75,7 +75,7 @@ export default function Login({ onClose, onSuccess, mode = 'leader' }) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 text-gold">
               <Icon name="shield" size={18} />
-              <span className="font-display text-sm uppercase tracking-widest">Kingdom 846</span>
+              <span className="font-display text-sm uppercase tracking-widest">Kingdom 167</span>
             </div>
             <button onClick={onClose} className="text-parchment/50 hover:text-parchment"><Icon name="logout" size={16} /></button>
           </div>

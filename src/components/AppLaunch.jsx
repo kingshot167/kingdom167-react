@@ -27,11 +27,11 @@ export default function AppLaunch({ onDone }) {
     // Measured from mount, not from page load: by the time React is running,
     // the screen has usually been on display for a while already, and adding a
     // fixed delay on top of a slow start is how a launch screen becomes a wait.
-    const hold = setTimeout(() => { try { window.__k846DismissLaunch?.() } catch { /* already gone */ } }, 700)
+    const hold = setTimeout(() => { try { window.__k167DismissLaunch?.() } catch { /* already gone */ } }, 700)
     const done = setTimeout(() => onDoneRef.current?.(), 1120)
     // The boot veil in index.html is still covering the document; this screen
     // has replaced its job, so let it go or it sits over everything forever.
-    try { window.__k846DropVeil?.() } catch { /* veil already gone */ }
+    try { window.__k167DropVeil?.() } catch { /* veil already gone */ }
     return () => { clearTimeout(hold); clearTimeout(done) }
   }, [])
 

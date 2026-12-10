@@ -14,7 +14,7 @@ function useNow() {
 }
 
 function milestoneDesc(t) {
-  if (t.category === 'Anniversary') return 'Kingdom 846 celebrates one year since founding. Anniversary rewards and a kingdom-wide celebration event.'
+  if (t.category === 'Anniversary') return 'Kingdom 167 celebrates one year since founding. Anniversary rewards and a kingdom-wide celebration event.'
   if (t.category === 'Heroes') return 'A new hero generation unlocks — new commanders become available for recruitment and rallies.'
   if (t.category === 'Pets') return 'New pets enter the roster. Plan your pet materials and bonding resources ahead of release.'
   if (t.category === 'PvP') return 'A new competitive event begins. Prepare your marches, shields, and rally compositions.'
@@ -134,7 +134,7 @@ export default function Events() {
         </div>
       </Panel>
 
-      <p className="text-center text-[10px] text-parchment/30">Kingdom 846 milestone schedule · live countdowns</p>
+      <p className="text-center text-[10px] text-parchment/30">Kingdom 167 milestone schedule · live countdowns</p>
     </div>
   )
 }

@@ -77,8 +77,8 @@ export default function SplashScreen({ onEnter }) {
     return () => {
       window.removeEventListener('message', handleMessage)
       unlock()
-      try { window.__k846DropVeil?.() } catch { /* veil already gone */ }
-      try { window.__k846DismissLaunch?.() } catch { /* already gone */ }
+      try { window.__k167DropVeil?.() } catch { /* veil already gone */ }
+      try { window.__k167DismissLaunch?.() } catch { /* already gone */ }
     }
     // Once. See the ref above -- a dependency here is a cleanup every second.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -111,8 +111,8 @@ export default function SplashScreen({ onEnter }) {
 
   const revealNow = () => {
     setReady(true)
-    try { window.__k846DropVeil?.() } catch { /* veil already gone */ }
-    try { window.__k846DismissLaunch?.() } catch { /* already gone */ }
+    try { window.__k167DropVeil?.() } catch { /* veil already gone */ }
+    try { window.__k167DismissLaunch?.() } catch { /* already gone */ }
   }
 
   const reveal = (event) => {
@@ -142,7 +142,7 @@ export default function SplashScreen({ onEnter }) {
   return (
     <section className={`royal-welcome-shell ${opening ? 'is-opening' : ''}`}>
       <iframe
-        title="Kingdom 846 Royal Welcome"
+        title="Kingdom 167 Royal Welcome"
         src="/royal-welcome-2/index.html"
         className={`royal-welcome-frame ${ready ? 'is-ready' : ''}`}
         allow="autoplay"

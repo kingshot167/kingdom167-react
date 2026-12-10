@@ -47,7 +47,7 @@
     button.addEventListener('click', (event) => {
       event.preventDefault()
       event.stopPropagation()
-      if (window.__k846BattleLabImport?.open) window.__k846BattleLabImport.open()
+      if (window.__k167BattleLabImport?.open) window.__k167BattleLabImport.open()
     })
 
     const description = [...section.querySelectorAll('p')].find((node) => /percentages from the report/i.test(node.textContent || ''))

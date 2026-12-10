@@ -58,7 +58,7 @@ export default function Timeline() {
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <div className="eyebrow">Realm Chronicle</div>
-            <h2 className="mt-1 font-display text-2xl font-bold text-parchment">Kingdom 846 Timeline</h2>
+            <h2 className="mt-1 font-display text-2xl font-bold text-parchment">Kingdom 167 Timeline</h2>
             <p className="mt-1 text-sm text-parchment/60">Founded {new Date(kingdom.created + 'T00:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })} · Day {kingdom.currentDay}. Every hero generation, truegold tier, feature unlock, and KvK first in the kingdom's history.</p>
           </div>
         </div>
@@ -143,7 +143,7 @@ export default function Timeline() {
         </div>
       </Panel>
 
-      <p className="text-center text-[10px] text-parchment/30">Kingdom 846 milestone schedule</p>
+      <p className="text-center text-[10px] text-parchment/30">Kingdom 167 milestone schedule</p>
     </div>
   )
 }
