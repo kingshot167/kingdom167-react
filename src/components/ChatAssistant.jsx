@@ -38,7 +38,7 @@ const CrownIcon = ({ size = 28 }) => (
 export default function ChatAssistant() {
   const [open, setOpen] = useState(false)
   const [messages, setMessages] = useState([
-    { role: 'assistant', content: 'Greetings, traveler. I am the Royal Advisor of Kingdom 846.\n\nI can help you with:\n- Alliance information\n- Current ruler and kingdom status\n- Event schedules\n- How to join or transfer\n- Strategy guides\n- Latest news\n\nAsk me anything about the realm.' }
+    { role: 'assistant', content: 'Greetings, traveler. I am the Royal Advisor of Kingdom 167.\n\nI can help you with:\n- Alliance information\n- Current ruler and kingdom status\n- Event schedules\n- How to join or transfer\n- Strategy guides\n- Latest news\n\nAsk me anything about the realm.' }
   ])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)

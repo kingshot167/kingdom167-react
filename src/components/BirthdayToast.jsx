@@ -14,7 +14,7 @@ import { BANNERS } from '../data/kingdom'
  * instant as the page paints reads as a bug; arriving just after reads as the
  * kingdom noticing.
  */
-const SEEN_KEY = 'k846.birthday.seen'
+const SEEN_KEY = 'k167.birthday.seen'
 
 /* The one-time alliance question owns the screen while it is up: it is how
  * somebody gets reminders at all, and a cake landing on top of it buries the

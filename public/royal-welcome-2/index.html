@@ -1969,14 +1969,14 @@ document.getElementById('enter').addEventListener('click', () => {
   BG.push();
   document.body.classList.add('entering');
   // Same handoff as the first build: inside the app's splash iframe the site is
-  // opened by posting k846-enter-realm to the parent, not by navigating. Same
+  // opened by posting k167-enter-realm to the parent, not by navigating. Same
   // origin asserted explicitly rather than '*' -- the message unlocks the site.
   // enterUrl still applies when opened standalone, which is how the gallery
   // and ?preview=1 are used.
   const inFrame = window.parent && window.parent !== window;
   if (inFrame) {
     setTimeout(() => {
-      try { window.parent.postMessage({ type: 'k846-enter-realm' }, window.location.origin); } catch (e) {}
+      try { window.parent.postMessage({ type: 'k167-enter-realm' }, window.location.origin); } catch (e) {}
     }, 1400);
   } else if (CONFIG.enterUrl) {
     setTimeout(() => { location.href = CONFIG.enterUrl; }, 1500);

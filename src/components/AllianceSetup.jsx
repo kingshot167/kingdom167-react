@@ -3,7 +3,7 @@ import Icon from './Icon'
 import { alliances } from '../data/kingdom'
 import { remindersSupported, permission, savedAlliance, enableReminders, reminderStatus } from '../lib/reminders'
 
-const SEEN_KEY = 'k846-reminder-setup-seen'
+const SEEN_KEY = 'k167-reminder-setup-seen'
 
 /* Asked once, shortly after the app is installed: which alliance are you in?
  *

@@ -66,7 +66,7 @@ export default function SplashScreen({ onEnter }) {
 
     const handleMessage = (event) => {
       if (event.origin !== window.location.origin) return
-      if (event.data?.type !== 'k846-enter-realm') return
+      if (event.data?.type !== 'k167-enter-realm') return
       setOpening(true)
       setTimeout(() => {
         unlock()
@@ -77,8 +77,8 @@ export default function SplashScreen({ onEnter }) {
     return () => {
       window.removeEventListener('message', handleMessage)
       unlock()
-      try { window.__k167DropVeil?.() } catch { /* veil already gone */ }
-      try { window.__k167DismissLaunch?.() } catch { /* already gone */ }
+      try { window.__k846DropVeil?.() } catch { /* veil already gone */ }
+      try { window.__k846DismissLaunch?.() } catch { /* already gone */ }
     }
     // Once. See the ref above -- a dependency here is a cleanup every second.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -87,7 +87,7 @@ export default function SplashScreen({ onEnter }) {
   // The front door is /royal-welcome-2/ -- the nine halls, one per week.
   // It was /perplexity-welcome/, a single fixed room, which is why the nine
   // were never seen by anyone who did not type their URL by hand. Both pages
-  // hand off the same way (postMessage 'k846-enter-realm' to this parent), so
+  // hand off the same way (postMessage 'k167-enter-realm' to this parent), so
   // the swap is the src and nothing else.
   // The veil in index.html is covering the page until this says otherwise. It
   // comes down when the entrance has actually painted, not when React decides
@@ -111,8 +111,8 @@ export default function SplashScreen({ onEnter }) {
 
   const revealNow = () => {
     setReady(true)
-    try { window.__k167DropVeil?.() } catch { /* veil already gone */ }
-    try { window.__k167DismissLaunch?.() } catch { /* already gone */ }
+    try { window.__k846DropVeil?.() } catch { /* veil already gone */ }
+    try { window.__k846DismissLaunch?.() } catch { /* already gone */ }
   }
 
   const reveal = (event) => {

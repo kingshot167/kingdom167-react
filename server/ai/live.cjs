@@ -173,7 +173,7 @@ function createLive({ db, scheduleDefaults = {} }) {
       if (king && king.name) {
         const where = [king.alliance_tag, king.alliance_name].filter(Boolean).join(' ')
         return { topic: 'live:king', answer:
-          `The current ruler of Kingdom 846 is ${king.king_type} ${king.name}${where ? ` of ${where}` : ''}.\n\nVisit the Kingdom page for the full royal lineage and history.` }
+          `The current ruler of Kingdom 167 is ${king.king_type} ${king.name}${where ? ` of ${where}` : ''}.\n\nVisit the Kingdom page for the full royal lineage and history.` }
       }
       return { topic: 'live:king', answer:
         'The throne is currently being contested. Visit the Kingdom page for the latest ruler information.' }
@@ -193,7 +193,7 @@ function createLive({ db, scheduleDefaults = {} }) {
       if (alliances.length) {
         const list = alliances.map(a => `[${a.slug.toUpperCase()}] ${a.name} — Leader: ${a.leader}`).join('\n')
         return { topic: 'live:alliances', answer:
-          `Kingdom 846 has ${alliances.length} alliances:\n\n${list}\n\nEach has its own leader, schedule and culture. Ask me about any one by name.` }
+          `Kingdom 167 has ${alliances.length} alliances:\n\n${list}\n\nEach has its own leader, schedule and culture. Ask me about any one by name.` }
       }
     }
 
@@ -201,7 +201,7 @@ function createLive({ db, scheduleDefaults = {} }) {
     if (intent.stats) {
       const king = q.king()
       return { topic: 'live:stats', answer:
-        `Kingdom 846 Statistics:\n- Ruler: ${king && king.name ? `${king.king_type} ${king.name}` : 'Not set'}\n- Alliances: ${alliances.length}\n- Transfer applications: ${q.transferCount()}\n- Event schedule entries: ${q.allSchedules().length}\n- Strategy guides: ${q.guides().length}\n\nVisit the Rankings page for player rankings.` }
+        `Kingdom 167 Statistics:\n- Ruler: ${king && king.name ? `${king.king_type} ${king.name}` : 'Not set'}\n- Alliances: ${alliances.length}\n- Transfer applications: ${q.transferCount()}\n- Event schedule entries: ${q.allSchedules().length}\n- Strategy guides: ${q.guides().length}\n\nVisit the Rankings page for player rankings.` }
     }
 
     // 7. Latest news.

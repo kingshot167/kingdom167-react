@@ -887,7 +887,7 @@ document.getElementById('enter').addEventListener('click', () => {
   BG.push();
   document.body.classList.add('entering');
   // This screen runs inside the app's splash iframe, and the app opens when it
-  // receives k846-enter-realm on the parent window -- so the handoff is a
+  // receives k167-enter-realm on the parent window -- so the handoff is a
   // postMessage, not a navigation. Same origin is asserted explicitly rather
   // than using '*': the message unlocks the site.
   // enterUrl is still honoured when the page is opened standalone (no parent),
@@ -895,7 +895,7 @@ document.getElementById('enter').addEventListener('click', () => {
   const inFrame = window.parent && window.parent !== window;
   if (inFrame) {
     setTimeout(() => {
-      try { window.parent.postMessage({ type: 'k846-enter-realm' }, window.location.origin); } catch (e) {}
+      try { window.parent.postMessage({ type: 'k167-enter-realm' }, window.location.origin); } catch (e) {}
     }, 1400);
   } else if (CONFIG.enterUrl) {
     setTimeout(() => { location.href = CONFIG.enterUrl; }, 1500);

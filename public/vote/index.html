@@ -481,12 +481,12 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowRight') step(1);
 });
 
-/* The entrance posts k846-enter-realm when someone presses ENTER THE REALM.
+/* The entrance posts k167-enter-realm when someone presses ENTER THE REALM.
    Inside the real site that unlocks the app; here it is simply the moment a
    person has watched the whole thing, which is exactly when to ask for a vote. */
 window.addEventListener('message', (e) => {
   if (e.origin !== location.origin) return;
-  if (e.data && e.data.type === 'k846-enter-realm' && current) {
+  if (e.data && e.data.type === 'k167-enter-realm' && current) {
     const id = current;
     // The gate has closed to black by now. Leaving the viewer staring at a black
     // rectangle is not an ending, so bring them back to the ballot -- which is
