@@ -2,7 +2,7 @@
   const SRC='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'
   const clean=v=>{const n=Number(String(v??'').replace(/,/g,'').replace(/[^0-9]/g,''));return Number.isFinite(n)?n:0}
   const valid=n=>n>=10000&&n<=5000000
-  const loadT=()=>window.Tesseract?Promise.resolve(window.Tesseract):(window.__k846TesseractPromise||(window.__k846TesseractPromise=new Promise((res,rej)=>{const s=document.createElement('script');s.src=SRC;s.onload=()=>window.Tesseract?res(window.Tesseract):rej(new Error('Reader failed to load'));s.onerror=()=>rej(new Error('Reader failed to load'));document.head.appendChild(s)})))
+  const loadT=()=>window.Tesseract?Promise.resolve(window.Tesseract):(window.__k167TesseractPromise||(window.__k167TesseractPromise=new Promise((res,rej)=>{const s=document.createElement('script');s.src=SRC;s.onload=()=>window.Tesseract?res(window.Tesseract):rej(new Error('Reader failed to load'));s.onerror=()=>rej(new Error('Reader failed to load'));document.head.appendChild(s)})))
 
   async function imageFromFile(file){
     const url=URL.createObjectURL(file)
@@ -85,7 +85,7 @@
       const T=await loadT(),img=await imageFromFile(file)
       let vals=await readFixedTroopRow(T,img)
       if(!vals){const r=await T.recognize(file,'eng');vals=extractCounts(r?.data?.text)}
-      if(vals){window.__k846LastTroopAutofill=vals.slice();keepApplied(vals)}
+      if(vals){window.__k167LastTroopAutofill=vals.slice();keepApplied(vals)}
     }catch(e){console.warn('Hunt Impact troop autofill failed',e)}
   }
 

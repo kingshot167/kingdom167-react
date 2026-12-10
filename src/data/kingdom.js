@@ -1,4 +1,4 @@
-// Kingdom 846 — data layer.
+// Kingdom 167 — data layer.
 //
 // REAL kingdom roster (alliances, players, ministry, kingdom status) sourced
 // from the user's original Kingdom 167 portal.
@@ -322,7 +322,7 @@ const chronicle = [
     category: 'KVK',
     date: 'Oct 10, 2026',
     excerpt: `Preparation taken for a ${tracker846.kvk.prep.streak} prep streak; the battle went to ${tracker846.kvk.latest.opponent}. ${tracker846.kvk.prep.record} in prep, ${tracker846.kvk.battle.record} in battle, rating ${tracker846.kvk.rating.toFixed(3)} at global rank #${tracker846.kvk.rank}.`,
-    body: `KvK ${tracker846.kvk.latest.kvk} (October 10, 2026) matched Kingdom 846 against ${tracker846.kvk.latest.opponent}, ranked #${tracker846.kvk.latest.opponentRank} globally, at match quality ${tracker846.kvk.latest.quality.toFixed(2)}. Preparation was won -- the prep streak now stands at ${tracker846.kvk.prep.streak} -- and the battle was lost, the kingdom's second reversal.\n\nAcross ${tracker846.kvk.total} KvKs that makes ${tracker846.kvk.prep.record} in preparation and ${tracker846.kvk.battle.record} in battle, with ${tracker846.kvk.dominations} dominations -- a ${tracker846.kvk.dominationRate}% domination rate. The KvK rating stands at ${tracker846.kvk.rating.toFixed(3)} for global rank #${tracker846.kvk.rank}, and the Atlas Rating at ${tracker846.atlas.rating.toLocaleString('en-US', { minimumFractionDigits: 1 })} (#${tracker846.atlas.rank}).`,
+    body: `KvK ${tracker846.kvk.latest.kvk} (October 10, 2026) matched Kingdom 167 against ${tracker846.kvk.latest.opponent}, ranked #${tracker846.kvk.latest.opponentRank} globally, at match quality ${tracker846.kvk.latest.quality.toFixed(2)}. Preparation was won -- the prep streak now stands at ${tracker846.kvk.prep.streak} -- and the battle was lost, the kingdom's second reversal.\n\nAcross ${tracker846.kvk.total} KvKs that makes ${tracker846.kvk.prep.record} in preparation and ${tracker846.kvk.battle.record} in battle, with ${tracker846.kvk.dominations} dominations -- a ${tracker846.kvk.dominationRate}% domination rate. The KvK rating stands at ${tracker846.kvk.rating.toFixed(3)} for global rank #${tracker846.kvk.rank}, and the Atlas Rating at ${tracker846.atlas.rating.toLocaleString('en-US', { minimumFractionDigits: 1 })} (#${tracker846.atlas.rank}).`,
     source: kingdom.kvkSource
   },
   {
@@ -333,7 +333,7 @@ const chronicle = [
     category: 'KVK',
     date: 'Sep 12, 2026',
     excerpt: 'Prep and battle both won. 10-2 in prep, 10-2 in battle, and the rating climbs to 3.115 at global rank #10.',
-    body: 'KvK 18 (September 12, 2026) matched Kingdom 846 against K617. Both phases were won, and the preparation streak reached 6W.\n\nAcross 12 KvKs that made 10-2 in preparation and 10-2 in battle, with 9 dominations -- a 75% domination rate. The rating stood at 3.115 for global rank #10.',
+    body: 'KvK 18 (September 12, 2026) matched Kingdom 167 against K617. Both phases were won, and the preparation streak reached 6W.\n\nAcross 12 KvKs that made 10-2 in preparation and 10-2 in battle, with 9 dominations -- a 75% domination rate. The rating stood at 3.115 for global rank #10.',
     source: kingdom.kvkSource
   },
   {
@@ -356,11 +356,11 @@ const chronicle = [
   },
   {
     id: 'first-anniversary',
-    title: 'Kingdom 846 marks its First Anniversary',
+    title: 'Kingdom 167 marks its First Anniversary',
     category: 'ANNIVERSARY',
     date: 'Aug 17, 2026',
     excerpt: 'Founded August 17, 2025. The anniversary milestone unlocked August 16, and Generation 6 landed the day after.',
-    body: 'Kingdom 846 was founded on August 17, 2025. The First Anniversary milestone unlocked on August 16, 2026, with Generation 6 Heroes and Pets following on the 17th — the kingdom\'s first birthday and its sixth hero generation inside a single day.',
+    body: 'Kingdom 167 was founded on August 17, 2025. The First Anniversary milestone unlocked on August 16, 2026, with Generation 6 Heroes and Pets following on the 17th — the kingdom\'s first birthday and its sixth hero generation inside a single day.',
     source: kingdom.timelineSource
   },
   {
@@ -369,7 +369,7 @@ const chronicle = [
     category: 'KVK',
     date: 'Aug 15, 2026',
     excerpt: 'Prep and battle both won, at match quality 4.36 — the start of the run the kingdom is still on.',
-    body: 'KvK 17 (August 15, 2026) matched Kingdom 846 against K795 at match quality 4.36. Both phases were won.\n\nIt opened the run the kingdom is still on: no phase lost in either KvK since.',
+    body: 'KvK 17 (August 15, 2026) matched Kingdom 167 against K795 at match quality 4.36. Both phases were won.\n\nIt opened the run the kingdom is still on: no phase lost in either KvK since.',
     source: kingdom.kvkSource
   },
   {
@@ -378,7 +378,7 @@ const chronicle = [
     category: 'FEATURE',
     date: 'Jul 20, 2026',
     excerpt: 'The kingdom unlocked its fifth and sixth Masters on July 20, 2026.',
-    body: 'On July 20, 2026, Kingdom 846 unlocked its fifth and sixth Masters, expanding the available Master roster for combat formations.',
+    body: 'On July 20, 2026, Kingdom 167 unlocked its fifth and sixth Masters, expanding the available Master roster for combat formations.',
     source: kingdom.timelineSource
   },
   {
@@ -387,7 +387,7 @@ const chronicle = [
     category: 'KVK',
     date: 'Jul 18, 2026',
     excerpt: `The toughest matchup in the kingdom's history by match quality (${tracker846.kvk.toughest.quality}). The preparation phase was won; the battle phase was not.`,
-    body: `KvK 16 (July 18, 2026) put Kingdom 846 against ${tracker846.kvk.toughest.opponent}, ranked #${tracker846.kvk.toughest.opponentRank} globally, at match quality ${tracker846.kvk.toughest.quality} — the hardest draw in the kingdom's history. Preparation was won and the battle phase was lost.\n\nIt is the last phase the kingdom has dropped: every KvK since has been taken in both.`,
+    body: `KvK 16 (July 18, 2026) put against ${tracker846.kvk.toughest.opponent}, ranked #${tracker846.kvk.toughest.opponentRank} globally, at match quality ${tracker846.kvk.toughest.quality} — the hardest draw in the kingdom's history. Preparation was won and the battle phase was lost.\n\nIt is the last phase the kingdom has dropped: every KvK since has been taken in both.`,
     source: kingdom.kvkSource
   }
 ]
@@ -415,7 +415,7 @@ export const guides = [
     excerpt: 'How non-aggression pacts are registered, tracked, and enforced across the season.',
     body: [
       'A NAP (Non-Aggression Pact) is a formal agreement between alliances not to attack each other. NAPs are typically established at the kingdom level by the King and leading alliances.',
-      'NAP Registration: NAPs are registered with the Kingdom 846 leadership. The King or a Chief Minister records the NAP in the kingdom diplomacy channel, including the allied alliance tag, duration, and any special terms.',
+      'NAP Registration: NAPs are registered with the Kingdom 167 leadership. The King or a Chief Minister records the NAP in the kingdom diplomacy channel, including the allied alliance tag, duration, and any special terms.',
       'Royal Decrees: The King can issue Royal Decrees that apply to the entire kingdom. These include mandatory NAPs during KvK prep, rally coordination orders, and resource-sharing agreements.',
       'Enforcement: Violations of a NAP are handled by the King and leadership. Repeated violations can result in being kicked from the kingdom or being targeted in the next Castle Battle.',
       'Always check the current NAP list before attacking an unknown target. When in doubt, ask in the kingdom Discord.',
@@ -452,7 +452,7 @@ export const guides = [
       'Transfer events allow players to move between kingdoms during designated windows. Each kingdom is assigned to a Transfer Group based on age and power.',
       'Eligibility: Your account must meet the power requirements for the destination kingdom. High-power players may require a Special Invitation from the King.',
       'Invitations: Kingdom leadership receives a limited number of Special Invitations each transfer season. These are reserved for players who will strengthen the kingdom roster.',
-      'Before Transferring: Contact Kingdom 846 leadership on Discord. Do not transfer without approval — alliance spots and event schedules need to be coordinated.',
+      'Before Transferring: Contact Kingdom 167 leadership on Discord. Do not transfer without approval — alliance spots and event schedules need to be coordinated.',
       'After Arrival: Join your assigned alliance immediately, update your in-game name/tag if required, and introduce yourself in the kingdom Discord.',
     ].join('\n\n')
   },

@@ -29,7 +29,7 @@ export default function Privacy() {
 
       <div className="rounded-2xl border border-emerald-300/20 bg-emerald-300/[.04] p-5">
         <p className="text-sm leading-relaxed text-emerald-100/80">
-          <b className="text-emerald-200">The short version.</b> Kingdom 846 counts visits so we know whether the
+          <b className="text-emerald-200">The short version.</b> Kingdom 167 counts visits so we know whether the
           site is worth maintaining. There are no advertising trackers, no Google Analytics, no Meta pixel, and
           nothing is sold or shared with anyone. We do not store your IP address, and we do not put a cookie or
           any other identifier on your device for analytics.
@@ -99,12 +99,12 @@ export default function Privacy() {
           Depending on where you live you may have the right to ask what is held about you, to have it corrected,
           or to have it deleted. For anonymous visits there is genuinely nothing to look up — the daily code cannot
           be traced back to you, which is the point of it. For an account or a form you submitted, ask an admin in
-          the Kingdom 846 Discord and it will be dealt with.
+          the Kingdom 167 Discord and it will be dealt with.
         </p>
       </Block>
 
       <p className="text-[11px] leading-relaxed text-parchment/35">
-        Kingdom 846 is a fan-run community site for the game Kingshot. It is not affiliated with, endorsed by, or
+        Kingdom 167 is a fan-run community site for the game Kingshot. It is not affiliated with, endorsed by, or
         connected to Century Games. This page describes the site as it actually behaves; if the site changes, this
         page changes with it.
       </p>

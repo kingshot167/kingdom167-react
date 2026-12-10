@@ -217,7 +217,7 @@ function Shell() {
      it opened. Anything that should be SEEN on arrival waits for this. */
   useEffect(() => {
     if (showSplash) return
-    window.__k846Entered = true
+    window.__k167Entered = true
     document.documentElement.classList.add('k846-entered')
     window.dispatchEvent(new Event('k846:entered'))
   }, [showSplash])

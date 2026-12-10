@@ -2,7 +2,7 @@
   const STORAGE_KEY = 'kingdom846.battleLab.profiles.v1'
   const ACTIVE_KEY = 'kingdom846.battleLab.activeProfile.v1'
   const REPORT_KEY = 'kingdom846.battleLab.lastReport.v1'
-  const MODAL_ID = 'k846-battle-import-modal'
+  const MODAL_ID = 'k167-battle-import-modal'
 
   const TYPES = [
     { key: 'infantry', label: 'Infantry', aliases: ['infantry', 'inf'] },
@@ -33,7 +33,7 @@
   }
 
   function rawText(modal) {
-    return modal?.querySelector('.k846-import-raw pre')?.textContent || ''
+    return modal?.querySelector('.k167-import-raw pre')?.textContent || ''
   }
 
   function statLineValues(raw, troop, stat) {

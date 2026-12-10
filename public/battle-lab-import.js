@@ -1,5 +1,5 @@
 (() => {
-  const MODAL_ID = 'k846-battle-import-modal'
+  const MODAL_ID = 'k167-battle-import-modal'
   const TESSERACT_SRC = 'https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'
   const TYPES = [
     { key: 'infantry', label: 'Infantry', short: 'INF' },
@@ -28,152 +28,152 @@
 
   function modalTemplate() {
     const fields = TYPES.map((troop) => `
-      <div class="k846-import-troop" data-troop="${troop.key}">
-        <div class="k846-import-troop-head"><span>${troop.short}</span>${troop.label}</div>
-        <div class="k846-import-stat-grid">
+      <div class="k167-import-troop" data-troop="${troop.key}">
+        <div class="k167-import-troop-head"><span>${troop.short}</span>${troop.label}</div>
+        <div class="k167-import-stat-grid">
           ${STATS.map((stat) => `
             <label>
               <span>${stat.label}</span>
-              <div class="k846-import-input-wrap"><input inputmode="decimal" type="number" min="0" step="0.01" data-field="${troop.key}.${stat.key}" placeholder="—"><b>%</b></div>
+              <div class="k167-import-input-wrap"><input inputmode="decimal" type="number" min="0" step="0.01" data-field="${troop.key}.${stat.key}" placeholder="—"><b>%</b></div>
             </label>`).join('')}
         </div>
       </div>`).join('')
 
     return `
-      <div class="k846-import-backdrop" data-action="close"></div>
-      <section class="k846-import-dialog" role="dialog" aria-modal="true" aria-labelledby="k846-import-title">
-        <header class="k846-import-head">
+      <div class="k167-import-backdrop" data-action="close"></div>
+      <section class="k167-import-dialog" role="dialog" aria-modal="true" aria-labelledby="k167-import-title">
+        <header class="k167-import-head">
           <div>
-            <div class="k846-import-eyebrow">KINGDOM 846 · BATTLE LAB</div>
-            <h2 id="k846-import-title">Import Combat Stats</h2>
+            <div class="k167-import-eyebrow">KINGDOM 846 · BATTLE LAB</div>
+            <h2 id="k167-import-title">Import Combat Stats</h2>
             <p>Upload a Kingshot battle-report screenshot or enter the values manually.</p>
           </div>
-          <button class="k846-import-close" type="button" data-action="close" aria-label="Close">×</button>
+          <button class="k167-import-close" type="button" data-action="close" aria-label="Close">×</button>
         </header>
 
-        <div class="k846-import-tabs">
+        <div class="k167-import-tabs">
           <button type="button" class="active" data-tab="screenshot">▣ Screenshot Import</button>
           <button type="button" data-tab="manual">⌨ Manual Entry</button>
         </div>
 
-        <div class="k846-import-body">
+        <div class="k167-import-body">
           <div data-panel="screenshot">
-            <input id="k846-import-file" type="file" accept="image/png,image/jpeg,image/webp" hidden>
-            <div class="k846-import-drop" tabindex="0" role="button">
-              <div class="k846-import-upload-icon">⇧</div>
+            <input id="k167-import-file" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+            <div class="k167-import-drop" tabindex="0" role="button">
+              <div class="k167-import-upload-icon">⇧</div>
               <strong>Drop your battle report screenshot here</strong>
               <span>or tap to choose a picture</span>
               <small>PNG, JPG or WEBP · max 8 MB</small>
             </div>
-            <div class="k846-import-preview" hidden>
+            <div class="k167-import-preview" hidden>
               <img alt="Battle report preview">
               <div>
-                <strong class="k846-import-file-name"></strong>
-                <span class="k846-import-file-meta"></span>
+                <strong class="k167-import-file-name"></strong>
+                <span class="k167-import-file-meta"></span>
                 <button type="button" data-action="replace-image">Choose another picture</button>
               </div>
             </div>
-            <button type="button" class="k846-import-analyze" data-action="analyze" disabled>✦ Read Screenshot</button>
-            <div class="k846-import-progress" hidden><div></div><span>Preparing image…</span></div>
-            <div class="k846-import-note">The image is processed in your browser for text recognition. Review detected values before applying them.</div>
+            <button type="button" class="k167-import-analyze" data-action="analyze" disabled>✦ Read Screenshot</button>
+            <div class="k167-import-progress" hidden><div></div><span>Preparing image…</span></div>
+            <div class="k167-import-note">The image is processed in your browser for text recognition. Review detected values before applying them.</div>
           </div>
 
           <div data-panel="manual" hidden>
-            <div class="k846-import-note manual">Enter the values exactly as shown in your Kingshot report.</div>
+            <div class="k167-import-note manual">Enter the values exactly as shown in your Kingshot report.</div>
           </div>
 
-          <div class="k846-import-detected" hidden>
-            <div class="k846-import-section-title"><span>Detected / Manual Values</span><em>Review before applying</em></div>
-            <label class="k846-import-capacity"><span>March Capacity <small>(optional)</small></span><input inputmode="numeric" type="number" min="1" step="1000" data-field="capacity" placeholder="e.g. 750000"></label>
-            <div class="k846-import-fields">${fields}</div>
-            <details class="k846-import-raw" hidden><summary>Show recognized text</summary><pre></pre></details>
+          <div class="k167-import-detected" hidden>
+            <div class="k167-import-section-title"><span>Detected / Manual Values</span><em>Review before applying</em></div>
+            <label class="k167-import-capacity"><span>March Capacity <small>(optional)</small></span><input inputmode="numeric" type="number" min="1" step="1000" data-field="capacity" placeholder="e.g. 750000"></label>
+            <div class="k167-import-fields">${fields}</div>
+            <details class="k167-import-raw" hidden><summary>Show recognized text</summary><pre></pre></details>
           </div>
         </div>
 
-        <footer class="k846-import-footer">
-          <button type="button" class="k846-import-json" data-action="json-restore">Restore JSON backup</button>
-          <div class="k846-import-footer-actions">
-            <button type="button" class="k846-import-cancel" data-action="close">Cancel</button>
-            <button type="button" class="k846-import-apply" data-action="apply" disabled>Apply to Profile</button>
+        <footer class="k167-import-footer">
+          <button type="button" class="k167-import-json" data-action="json-restore">Restore JSON backup</button>
+          <div class="k167-import-footer-actions">
+            <button type="button" class="k167-import-cancel" data-action="close">Cancel</button>
+            <button type="button" class="k167-import-apply" data-action="apply" disabled>Apply to Profile</button>
           </div>
         </footer>
       </section>`
   }
 
   function injectStyles() {
-    if (document.getElementById('k846-battle-import-style')) return
+    if (document.getElementById('k167-battle-import-style')) return
     const style = document.createElement('style')
-    style.id = 'k846-battle-import-style'
+    style.id = 'k167-battle-import-style'
     style.textContent = `
       #${MODAL_ID}{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:18px;font-family:Montserrat,system-ui,sans-serif}
-      #${MODAL_ID} .k846-import-backdrop{position:absolute;inset:0;background:rgba(2,8,20,.82);backdrop-filter:blur(7px)}
-      #${MODAL_ID} .k846-import-dialog{position:relative;width:min(760px,100%);max-height:min(90vh,900px);overflow:hidden;border:1px solid rgba(222,184,76,.28);border-radius:24px;background:linear-gradient(145deg,rgba(12,28,50,.99),rgba(4,14,29,.99));box-shadow:0 30px 100px rgba(0,0,0,.62),0 0 50px rgba(212,175,55,.07);color:#f1e7ce}
-      #${MODAL_ID} .k846-import-head{display:flex;justify-content:space-between;gap:16px;padding:24px 26px 18px;border-bottom:1px solid rgba(212,175,55,.12);background:radial-gradient(circle at 10% 0%,rgba(212,175,55,.10),transparent 42%)}
-      #${MODAL_ID} .k846-import-eyebrow{font-size:10px;font-weight:800;letter-spacing:.18em;color:rgba(232,199,102,.62)}
+      #${MODAL_ID} .k167-import-backdrop{position:absolute;inset:0;background:rgba(2,8,20,.82);backdrop-filter:blur(7px)}
+      #${MODAL_ID} .k167-import-dialog{position:relative;width:min(760px,100%);max-height:min(90vh,900px);overflow:hidden;border:1px solid rgba(222,184,76,.28);border-radius:24px;background:linear-gradient(145deg,rgba(12,28,50,.99),rgba(4,14,29,.99));box-shadow:0 30px 100px rgba(0,0,0,.62),0 0 50px rgba(212,175,55,.07);color:#f1e7ce}
+      #${MODAL_ID} .k167-import-head{display:flex;justify-content:space-between;gap:16px;padding:24px 26px 18px;border-bottom:1px solid rgba(212,175,55,.12);background:radial-gradient(circle at 10% 0%,rgba(212,175,55,.10),transparent 42%)}
+      #${MODAL_ID} .k167-import-eyebrow{font-size:10px;font-weight:800;letter-spacing:.18em;color:rgba(232,199,102,.62)}
       #${MODAL_ID} h2{margin:5px 0 4px;font-family:Cinzel,serif;font-size:25px;color:#f6e5ad}
-      #${MODAL_ID} .k846-import-head p{margin:0;font-size:12px;line-height:1.55;color:rgba(241,231,206,.5)}
-      #${MODAL_ID} .k846-import-close{border:0;background:transparent;color:rgba(241,231,206,.6);font-size:32px;line-height:1;cursor:pointer;padding:0 4px;align-self:flex-start}
-      #${MODAL_ID} .k846-import-tabs{display:grid;grid-template-columns:1fr 1fr;padding:0 26px;border-bottom:1px solid rgba(212,175,55,.10)}
-      #${MODAL_ID} .k846-import-tabs button{border:0;border-bottom:2px solid transparent;background:transparent;color:rgba(241,231,206,.42);padding:15px 8px 13px;font-weight:800;font-size:12px;cursor:pointer}
-      #${MODAL_ID} .k846-import-tabs button.active{color:#f0cd69;border-bottom-color:#d4af37}
-      #${MODAL_ID} .k846-import-body{padding:22px 26px;overflow:auto;max-height:calc(90vh - 250px)}
-      #${MODAL_ID} .k846-import-drop{display:flex;min-height:200px;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:1.5px dashed rgba(232,199,102,.38);border-radius:18px;background:linear-gradient(180deg,rgba(212,175,55,.035),rgba(255,255,255,.018));cursor:pointer;text-align:center;transition:.2s}
-      #${MODAL_ID} .k846-import-drop:hover,#${MODAL_ID} .k846-import-drop.drag{border-color:rgba(240,205,105,.75);background:rgba(212,175,55,.07);transform:translateY(-1px)}
-      #${MODAL_ID} .k846-import-upload-icon{display:grid;width:52px;height:52px;place-items:center;border-radius:16px;border:1px solid rgba(232,199,102,.22);background:rgba(212,175,55,.08);font-size:27px;color:#f0cd69}
-      #${MODAL_ID} .k846-import-drop strong{font-family:Cinzel,serif;font-size:14px;color:#f2dfaa}
-      #${MODAL_ID} .k846-import-drop span{font-size:12px;color:rgba(241,231,206,.46)}
-      #${MODAL_ID} .k846-import-drop small{margin-top:8px;font-size:10px;color:rgba(241,231,206,.28)}
-      #${MODAL_ID} .k846-import-preview{display:flex;align-items:center;gap:14px;border:1px solid rgba(212,175,55,.14);border-radius:16px;padding:12px;background:rgba(255,255,255,.025)}
-      #${MODAL_ID} .k846-import-preview img{width:92px;height:72px;object-fit:cover;border-radius:10px;border:1px solid rgba(212,175,55,.16)}
-      #${MODAL_ID} .k846-import-preview div{min-width:0;display:flex;flex:1;flex-direction:column;gap:4px}
-      #${MODAL_ID} .k846-import-preview strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#f1e7ce}
-      #${MODAL_ID} .k846-import-preview span{font-size:10px;color:rgba(241,231,206,.38)}
-      #${MODAL_ID} .k846-import-preview button{align-self:flex-start;border:0;background:transparent;padding:2px 0;color:#e8c766;font-size:10px;font-weight:700;cursor:pointer}
-      #${MODAL_ID} .k846-import-analyze{width:100%;margin-top:12px;border:1px solid rgba(232,199,102,.35);border-radius:12px;background:linear-gradient(180deg,#d4af37,#ad8620);color:#0b1424;font-weight:900;padding:11px 15px;cursor:pointer}
-      #${MODAL_ID} .k846-import-analyze:disabled{opacity:.38;cursor:not-allowed}
-      #${MODAL_ID} .k846-import-progress{margin-top:12px;border-radius:10px;background:rgba(255,255,255,.035);padding:10px 12px}
-      #${MODAL_ID} .k846-import-progress div{height:4px;width:0;border-radius:99px;background:#d4af37;transition:width .2s}
-      #${MODAL_ID} .k846-import-progress span{display:block;margin-top:7px;font-size:10px;color:rgba(241,231,206,.45)}
-      #${MODAL_ID} .k846-import-note{margin-top:12px;border:1px solid rgba(88,166,255,.12);border-radius:12px;background:rgba(88,166,255,.035);padding:10px 12px;font-size:10px;line-height:1.55;color:rgba(199,225,255,.55)}
-      #${MODAL_ID} .k846-import-note.manual{margin-top:0;margin-bottom:14px}
-      #${MODAL_ID} .k846-import-section-title{display:flex;align-items:end;justify-content:space-between;gap:8px;margin:20px 0 10px;padding-top:18px;border-top:1px solid rgba(212,175,55,.10)}
-      #${MODAL_ID} .k846-import-section-title span{font-family:Cinzel,serif;font-size:13px;font-weight:800;color:#ead393}
-      #${MODAL_ID} .k846-import-section-title em{font-style:normal;font-size:9px;text-transform:uppercase;letter-spacing:.12em;color:rgba(241,231,206,.30)}
-      #${MODAL_ID} .k846-import-capacity{display:block;margin-bottom:12px}
-      #${MODAL_ID} .k846-import-capacity>span,#${MODAL_ID} .k846-import-stat-grid label>span{display:block;margin-bottom:5px;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:rgba(241,231,206,.42)}
-      #${MODAL_ID} .k846-import-capacity small{font-size:8px;color:rgba(241,231,206,.25)}
+      #${MODAL_ID} .k167-import-head p{margin:0;font-size:12px;line-height:1.55;color:rgba(241,231,206,.5)}
+      #${MODAL_ID} .k167-import-close{border:0;background:transparent;color:rgba(241,231,206,.6);font-size:32px;line-height:1;cursor:pointer;padding:0 4px;align-self:flex-start}
+      #${MODAL_ID} .k167-import-tabs{display:grid;grid-template-columns:1fr 1fr;padding:0 26px;border-bottom:1px solid rgba(212,175,55,.10)}
+      #${MODAL_ID} .k167-import-tabs button{border:0;border-bottom:2px solid transparent;background:transparent;color:rgba(241,231,206,.42);padding:15px 8px 13px;font-weight:800;font-size:12px;cursor:pointer}
+      #${MODAL_ID} .k167-import-tabs button.active{color:#f0cd69;border-bottom-color:#d4af37}
+      #${MODAL_ID} .k167-import-body{padding:22px 26px;overflow:auto;max-height:calc(90vh - 250px)}
+      #${MODAL_ID} .k167-import-drop{display:flex;min-height:200px;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:1.5px dashed rgba(232,199,102,.38);border-radius:18px;background:linear-gradient(180deg,rgba(212,175,55,.035),rgba(255,255,255,.018));cursor:pointer;text-align:center;transition:.2s}
+      #${MODAL_ID} .k167-import-drop:hover,#${MODAL_ID} .k167-import-drop.drag{border-color:rgba(240,205,105,.75);background:rgba(212,175,55,.07);transform:translateY(-1px)}
+      #${MODAL_ID} .k167-import-upload-icon{display:grid;width:52px;height:52px;place-items:center;border-radius:16px;border:1px solid rgba(232,199,102,.22);background:rgba(212,175,55,.08);font-size:27px;color:#f0cd69}
+      #${MODAL_ID} .k167-import-drop strong{font-family:Cinzel,serif;font-size:14px;color:#f2dfaa}
+      #${MODAL_ID} .k167-import-drop span{font-size:12px;color:rgba(241,231,206,.46)}
+      #${MODAL_ID} .k167-import-drop small{margin-top:8px;font-size:10px;color:rgba(241,231,206,.28)}
+      #${MODAL_ID} .k167-import-preview{display:flex;align-items:center;gap:14px;border:1px solid rgba(212,175,55,.14);border-radius:16px;padding:12px;background:rgba(255,255,255,.025)}
+      #${MODAL_ID} .k167-import-preview img{width:92px;height:72px;object-fit:cover;border-radius:10px;border:1px solid rgba(212,175,55,.16)}
+      #${MODAL_ID} .k167-import-preview div{min-width:0;display:flex;flex:1;flex-direction:column;gap:4px}
+      #${MODAL_ID} .k167-import-preview strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#f1e7ce}
+      #${MODAL_ID} .k167-import-preview span{font-size:10px;color:rgba(241,231,206,.38)}
+      #${MODAL_ID} .k167-import-preview button{align-self:flex-start;border:0;background:transparent;padding:2px 0;color:#e8c766;font-size:10px;font-weight:700;cursor:pointer}
+      #${MODAL_ID} .k167-import-analyze{width:100%;margin-top:12px;border:1px solid rgba(232,199,102,.35);border-radius:12px;background:linear-gradient(180deg,#d4af37,#ad8620);color:#0b1424;font-weight:900;padding:11px 15px;cursor:pointer}
+      #${MODAL_ID} .k167-import-analyze:disabled{opacity:.38;cursor:not-allowed}
+      #${MODAL_ID} .k167-import-progress{margin-top:12px;border-radius:10px;background:rgba(255,255,255,.035);padding:10px 12px}
+      #${MODAL_ID} .k167-import-progress div{height:4px;width:0;border-radius:99px;background:#d4af37;transition:width .2s}
+      #${MODAL_ID} .k167-import-progress span{display:block;margin-top:7px;font-size:10px;color:rgba(241,231,206,.45)}
+      #${MODAL_ID} .k167-import-note{margin-top:12px;border:1px solid rgba(88,166,255,.12);border-radius:12px;background:rgba(88,166,255,.035);padding:10px 12px;font-size:10px;line-height:1.55;color:rgba(199,225,255,.55)}
+      #${MODAL_ID} .k167-import-note.manual{margin-top:0;margin-bottom:14px}
+      #${MODAL_ID} .k167-import-section-title{display:flex;align-items:end;justify-content:space-between;gap:8px;margin:20px 0 10px;padding-top:18px;border-top:1px solid rgba(212,175,55,.10)}
+      #${MODAL_ID} .k167-import-section-title span{font-family:Cinzel,serif;font-size:13px;font-weight:800;color:#ead393}
+      #${MODAL_ID} .k167-import-section-title em{font-style:normal;font-size:9px;text-transform:uppercase;letter-spacing:.12em;color:rgba(241,231,206,.30)}
+      #${MODAL_ID} .k167-import-capacity{display:block;margin-bottom:12px}
+      #${MODAL_ID} .k167-import-capacity>span,#${MODAL_ID} .k167-import-stat-grid label>span{display:block;margin-bottom:5px;font-size:9px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:rgba(241,231,206,.42)}
+      #${MODAL_ID} .k167-import-capacity small{font-size:8px;color:rgba(241,231,206,.25)}
       #${MODAL_ID} input[type=number]{box-sizing:border-box;width:100%;border:1px solid rgba(212,175,55,.16);border-radius:10px;background:rgba(0,0,0,.23);padding:9px 10px;color:#f1e7ce;font-weight:700;outline:none}
       #${MODAL_ID} input[type=number]:focus{border-color:rgba(232,199,102,.5);box-shadow:0 0 0 2px rgba(212,175,55,.08)}
-      #${MODAL_ID} .k846-import-fields{display:grid;gap:10px}
-      #${MODAL_ID} .k846-import-troop{border:1px solid rgba(212,175,55,.10);border-radius:14px;background:rgba(255,255,255,.02);padding:12px}
-      #${MODAL_ID} .k846-import-troop-head{display:flex;gap:8px;align-items:center;margin-bottom:9px;font-family:Cinzel,serif;font-size:12px;font-weight:800}
-      #${MODAL_ID} .k846-import-troop-head span{border:1px solid rgba(212,175,55,.18);border-radius:7px;background:rgba(212,175,55,.06);padding:3px 6px;color:#d9b84c;font-family:JetBrains Mono,monospace;font-size:9px}
-      #${MODAL_ID} .k846-import-stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-      #${MODAL_ID} .k846-import-input-wrap{position:relative}
-      #${MODAL_ID} .k846-import-input-wrap input{padding-right:24px}
-      #${MODAL_ID} .k846-import-input-wrap b{position:absolute;right:9px;top:50%;transform:translateY(-50%);font-size:10px;color:rgba(232,199,102,.45)}
-      #${MODAL_ID} .k846-import-raw{margin-top:12px;border:1px solid rgba(212,175,55,.10);border-radius:12px;padding:9px 11px;background:rgba(0,0,0,.16)}
-      #${MODAL_ID} .k846-import-raw summary{cursor:pointer;font-size:10px;color:rgba(241,231,206,.48)}
-      #${MODAL_ID} .k846-import-raw pre{max-height:140px;overflow:auto;white-space:pre-wrap;font:9px/1.45 JetBrains Mono,monospace;color:rgba(241,231,206,.40)}
-      #${MODAL_ID} .k846-import-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 26px 18px;border-top:1px solid rgba(212,175,55,.10);background:rgba(0,0,0,.12)}
-      #${MODAL_ID} .k846-import-footer-actions{display:flex;gap:8px}
-      #${MODAL_ID} .k846-import-footer button{border-radius:10px;padding:9px 13px;font-size:10px;font-weight:800;cursor:pointer}
-      #${MODAL_ID} .k846-import-json{border:0;background:transparent!important;color:rgba(241,231,206,.38)}
-      #${MODAL_ID} .k846-import-cancel{border:1px solid rgba(212,175,55,.16);background:rgba(255,255,255,.035);color:rgba(241,231,206,.65)}
-      #${MODAL_ID} .k846-import-apply{border:1px solid rgba(232,199,102,.38);background:linear-gradient(180deg,#d4af37,#a98220);color:#071224}
-      #${MODAL_ID} .k846-import-apply:disabled{opacity:.38;cursor:not-allowed}
+      #${MODAL_ID} .k167-import-fields{display:grid;gap:10px}
+      #${MODAL_ID} .k167-import-troop{border:1px solid rgba(212,175,55,.10);border-radius:14px;background:rgba(255,255,255,.02);padding:12px}
+      #${MODAL_ID} .k167-import-troop-head{display:flex;gap:8px;align-items:center;margin-bottom:9px;font-family:Cinzel,serif;font-size:12px;font-weight:800}
+      #${MODAL_ID} .k167-import-troop-head span{border:1px solid rgba(212,175,55,.18);border-radius:7px;background:rgba(212,175,55,.06);padding:3px 6px;color:#d9b84c;font-family:JetBrains Mono,monospace;font-size:9px}
+      #${MODAL_ID} .k167-import-stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+      #${MODAL_ID} .k167-import-input-wrap{position:relative}
+      #${MODAL_ID} .k167-import-input-wrap input{padding-right:24px}
+      #${MODAL_ID} .k167-import-input-wrap b{position:absolute;right:9px;top:50%;transform:translateY(-50%);font-size:10px;color:rgba(232,199,102,.45)}
+      #${MODAL_ID} .k167-import-raw{margin-top:12px;border:1px solid rgba(212,175,55,.10);border-radius:12px;padding:9px 11px;background:rgba(0,0,0,.16)}
+      #${MODAL_ID} .k167-import-raw summary{cursor:pointer;font-size:10px;color:rgba(241,231,206,.48)}
+      #${MODAL_ID} .k167-import-raw pre{max-height:140px;overflow:auto;white-space:pre-wrap;font:9px/1.45 JetBrains Mono,monospace;color:rgba(241,231,206,.40)}
+      #${MODAL_ID} .k167-import-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 26px 18px;border-top:1px solid rgba(212,175,55,.10);background:rgba(0,0,0,.12)}
+      #${MODAL_ID} .k167-import-footer-actions{display:flex;gap:8px}
+      #${MODAL_ID} .k167-import-footer button{border-radius:10px;padding:9px 13px;font-size:10px;font-weight:800;cursor:pointer}
+      #${MODAL_ID} .k167-import-json{border:0;background:transparent!important;color:rgba(241,231,206,.38)}
+      #${MODAL_ID} .k167-import-cancel{border:1px solid rgba(212,175,55,.16);background:rgba(255,255,255,.035);color:rgba(241,231,206,.65)}
+      #${MODAL_ID} .k167-import-apply{border:1px solid rgba(232,199,102,.38);background:linear-gradient(180deg,#d4af37,#a98220);color:#071224}
+      #${MODAL_ID} .k167-import-apply:disabled{opacity:.38;cursor:not-allowed}
       @media(max-width:640px){
         #${MODAL_ID}{padding:8px;align-items:end}
-        #${MODAL_ID} .k846-import-dialog{max-height:94vh;border-radius:22px 22px 12px 12px}
-        #${MODAL_ID} .k846-import-head{padding:18px 18px 14px}
+        #${MODAL_ID} .k167-import-dialog{max-height:94vh;border-radius:22px 22px 12px 12px}
+        #${MODAL_ID} .k167-import-head{padding:18px 18px 14px}
         #${MODAL_ID} h2{font-size:20px}
-        #${MODAL_ID} .k846-import-tabs{padding:0 14px}
-        #${MODAL_ID} .k846-import-tabs button{font-size:10px}
-        #${MODAL_ID} .k846-import-body{padding:16px 16px;max-height:calc(94vh - 230px)}
-        #${MODAL_ID} .k846-import-stat-grid{grid-template-columns:repeat(2,1fr)}
-        #${MODAL_ID} .k846-import-footer{padding:12px 16px;align-items:stretch;flex-direction:column-reverse}
-        #${MODAL_ID} .k846-import-footer-actions{display:grid;grid-template-columns:1fr 1.35fr}
-        #${MODAL_ID} .k846-import-json{text-align:left;padding-left:0}
+        #${MODAL_ID} .k167-import-tabs{padding:0 14px}
+        #${MODAL_ID} .k167-import-tabs button{font-size:10px}
+        #${MODAL_ID} .k167-import-body{padding:16px 16px;max-height:calc(94vh - 230px)}
+        #${MODAL_ID} .k167-import-stat-grid{grid-template-columns:repeat(2,1fr)}
+        #${MODAL_ID} .k167-import-footer{padding:12px 16px;align-items:stretch;flex-direction:column-reverse}
+        #${MODAL_ID} .k167-import-footer-actions{display:grid;grid-template-columns:1fr 1.35fr}
+        #${MODAL_ID} .k167-import-json{text-align:left;padding-left:0}
       }
     `
     document.head.appendChild(style)
@@ -181,8 +181,8 @@
 
   function loadTesseract() {
     if (window.Tesseract) return Promise.resolve(window.Tesseract)
-    if (window.__k846TesseractPromise) return window.__k846TesseractPromise
-    window.__k846TesseractPromise = new Promise((resolve, reject) => {
+    if (window.__k167TesseractPromise) return window.__k167TesseractPromise
+    window.__k167TesseractPromise = new Promise((resolve, reject) => {
       const script = document.createElement('script')
       script.src = TESSERACT_SRC
       script.async = true
@@ -190,7 +190,7 @@
       script.onerror = () => reject(new Error('Unable to load screenshot reader. Check your connection and try again.'))
       document.head.appendChild(script)
     })
-    return window.__k846TesseractPromise
+    return window.__k167TesseractPromise
   }
 
   function cleanNumber(value) {
@@ -270,10 +270,10 @@
   function fillDetected(modal, parsed) {
     setField(modal, 'capacity', parsed.result.capacity)
     TYPES.forEach((troop) => STATS.forEach((stat) => setField(modal, `${troop.key}.${stat.key}`, parsed.result[troop.key]?.[stat.key])))
-    const raw = modal.querySelector('.k846-import-raw')
+    const raw = modal.querySelector('.k167-import-raw')
     raw.hidden = !parsed.raw
     if (parsed.raw) raw.querySelector('pre').textContent = parsed.raw
-    modal.querySelector('.k846-import-detected').hidden = false
+    modal.querySelector('.k167-import-detected').hidden = false
     modal.querySelector('[data-action="apply"]').disabled = false
   }
 
@@ -347,11 +347,11 @@
     document.body.appendChild(modal)
     document.body.style.overflow = 'hidden'
 
-    const fileInput = modal.querySelector('#k846-import-file')
-    const drop = modal.querySelector('.k846-import-drop')
-    const preview = modal.querySelector('.k846-import-preview')
+    const fileInput = modal.querySelector('#k167-import-file')
+    const drop = modal.querySelector('.k167-import-drop')
+    const preview = modal.querySelector('.k167-import-preview')
     const analyzeButton = modal.querySelector('[data-action="analyze"]')
-    const progress = modal.querySelector('.k846-import-progress')
+    const progress = modal.querySelector('.k167-import-progress')
     let selectedFile = null
     let objectUrl = ''
 
@@ -364,7 +364,7 @@
     const selectTab = (tab) => {
       modal.querySelectorAll('[data-tab]').forEach((button) => button.classList.toggle('active', button.dataset.tab === tab))
       modal.querySelectorAll('[data-panel]').forEach((panel) => { panel.hidden = panel.dataset.panel !== tab })
-      const detected = modal.querySelector('.k846-import-detected')
+      const detected = modal.querySelector('.k167-import-detected')
       if (tab === 'manual') {
         detected.hidden = false
         modal.querySelector('[data-action="apply"]').disabled = false
@@ -379,12 +379,12 @@
       if (objectUrl) URL.revokeObjectURL(objectUrl)
       objectUrl = URL.createObjectURL(file)
       preview.querySelector('img').src = objectUrl
-      preview.querySelector('.k846-import-file-name').textContent = file.name
-      preview.querySelector('.k846-import-file-meta').textContent = `${(file.size / 1024 / 1024).toFixed(2)} MB`
+      preview.querySelector('.k167-import-file-name').textContent = file.name
+      preview.querySelector('.k167-import-file-meta').textContent = `${(file.size / 1024 / 1024).toFixed(2)} MB`
       drop.hidden = true
       preview.hidden = false
       analyzeButton.disabled = false
-      modal.querySelector('.k846-import-detected').hidden = true
+      modal.querySelector('.k167-import-detected').hidden = true
       modal.querySelector('[data-action="apply"]').disabled = true
     }
 
@@ -466,5 +466,5 @@
     openModal()
   }, true)
 
-  window.__k846BattleLabImport = { open: openModal, parseReportText }
+  window.__k167BattleLabImport = { open: openModal, parseReportText }
 })()

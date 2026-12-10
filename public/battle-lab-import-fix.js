@@ -1,8 +1,8 @@
 (() => {
   const STORAGE_KEY = 'kingdom846.battleLab.profiles.v1'
   const ACTIVE_KEY = 'kingdom846.battleLab.activeProfile.v1'
-  const MODAL_ID = 'k846-battle-import-modal'
-  const SIDE_ID = 'k846-import-side-choice'
+  const MODAL_ID = 'k167-battle-import-modal'
+  const SIDE_ID = 'k167-import-side-choice'
   const TYPES = [
     { key: 'infantry', label: 'Infantry', aliases: ['infantry', 'inf'] },
     { key: 'cavalry', label: 'Cavalry', aliases: ['cavalry', 'cav'] },
@@ -32,7 +32,7 @@
   }
 
   function rawText(modal) {
-    return modal?.querySelector('.k846-import-raw pre')?.textContent || ''
+    return modal?.querySelector('.k167-import-raw pre')?.textContent || ''
   }
 
   function statLineValues(raw, troop, stat) {
@@ -59,8 +59,8 @@
     if (!modal || modal.querySelector(`#${SIDE_ID}`)) return
     const raw = rawText(modal)
     if (!detectTwoSided(raw)) return
-    const detected = modal.querySelector('.k846-import-detected')
-    const title = detected?.querySelector('.k846-import-section-title')
+    const detected = modal.querySelector('.k167-import-detected')
+    const title = detected?.querySelector('.k167-import-section-title')
     if (!detected || !title) return
 
     const choice = document.createElement('div')

@@ -30,7 +30,7 @@ const EXCLUDE = '.kv-live, .k846-v2, .k846-cmd, .royal-welcome-shell'
 
 export function installReveal() {
   if (typeof window === 'undefined') return () => {}
-  if (window.__k846Reveal) return window.__k846Reveal
+  if (window.__k167Reveal) return window.__k167Reveal
 
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -180,8 +180,8 @@ export function installReveal() {
     if (sweepPending) cancelAnimationFrame(sweepPending)
     if (sweepQueued) cancelIdle(sweepQueued)
     if (mo._t) cancelAnimationFrame(mo._t)
-    delete window.__k846Reveal
+    delete window.__k167Reveal
   }
-  window.__k846Reveal = teardown
+  window.__k167Reveal = teardown
   return teardown
 }
