@@ -37,6 +37,7 @@ const Alliances = lazy(() => import('./pages/Alliances'))
 const Events = lazy(() => import('./pages/Events'))
 const Timeline = lazy(() => import('./pages/Timeline'))
 const News = lazy(() => import('./pages/News'))
+const SideEvents = lazy(() => import('./pages/side-events'))
 const Guides = lazy(() => import('./pages/Guides'))
 const Rankings = lazy(() => import('./pages/Rankings'))
 const Transfer = lazy(() => import('./pages/Transfer'))
@@ -381,6 +382,7 @@ function Shell() {
         case 'news': return <News />
         case 'guides': return <Guides />
         case 'rankings': return <Rankings />
+        case 'side-events': return <SideEvents />
         case 'transfer': return <Transfer />
         case 'battle-lab': return <BattleLab />
         case 'apply': return <Apply onNavigate={navigate} />

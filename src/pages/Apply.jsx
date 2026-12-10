@@ -2,22 +2,6 @@ import { Panel } from '../components/ui'
 import Icon from '../components/Icon'
 import PageHeader from '../components/PageHeader'
 
-const SHEET_LINK = 'https://docs.google.com/spreadsheets/d/1S7YMhrjHGftb2vovfAahrxpbZsplo6M0I2f89NZiWHA/edit?usp=sharing'
-
-const FORMS = {
-  chief_minister: {
-    title: 'Chief Minister Reservation',
-    embed: 'https://docs.google.com/forms/d/e/1FAIpQLScM2_mDXcHPC6-rnvckvyDYBIjafHY5mP3STTRNbSBJGu295w/viewform?embedded=true',
-    link: 'https://docs.google.com/forms/d/e/1FAIpQLScM2_mDXcHPC6-rnvckvyDYBIjafHY5mP3STTRNbSBJGu295w/viewform',
-    art: './assets/apply-chief-minister.webp',
-  },
-  noble_advisor: {
-    title: 'Noble Advisor Reservation',
-    embed: 'https://docs.google.com/forms/d/e/1FAIpQLSeiyP94snSb7NJ-Ke7weQAHOovdBFtaQBYJ26IsmJwtjMeYBg/viewform?embedded=true',
-    link: 'https://docs.google.com/forms/d/e/1FAIpQLSeiyP94snSb7NJ-Ke7weQAHOovdBFtaQBYJ26IsmJwtjMeYBg/viewform',
-    art: './assets/apply-noble-advisor.webp',
-  },
-}
 
 export default function Apply({ type, onNavigate }) {
   const form = type ? FORMS[type] : null
