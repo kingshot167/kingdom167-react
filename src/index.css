@@ -2743,11 +2743,13 @@ html[data-app-mode] .page-enter { animation: app-page-in .28s cubic-bezier(0.22,
   grid-auto-columns: 1fr;
   align-items: stretch;
   padding-bottom: env(safe-area-inset-bottom, 0px);
-  background: linear-gradient(180deg, rgba(14, 18, 32, .92), rgba(8, 11, 21, .99));
-  border-top: 1px solid rgba(212, 175, 55, .18);
+  /* Was: blue-black rgba(14,18,32) -> rgba(8,11,21) — that was the odd one out */
+  /* Now: deep aubergine, same family as header / sidebar / page bg */
+  background: linear-gradient(180deg, rgba(50, 20, 68, .97) 0%, rgba(24, 11, 32, .99) 38%, rgba(14, 6, 22, .99) 100%);
+  border-top: 1px solid rgba(212, 175, 55, .45);
   /* The same gilt hairline the header and the rail carry, so the bar reads as
      part of the same bound volume rather than a control strip bolted on. */
-  box-shadow: 0 -12px 30px -18px rgba(0, 0, 0, .95), inset 0 1px 0 rgba(232, 199, 102, .10);
+  box-shadow: 0 -12px 30px -18px rgba(0, 0, 0, .95), inset 0 1px 0 rgba(232, 199, 102, .18);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
