@@ -1,4 +1,4 @@
-import { Fragment } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import Icon from './Icon'
 import { nav } from '../data/kingdom'
 import { avatarFor } from '../lib/avatars'
@@ -8,6 +8,49 @@ export default function Sidebar({ active, onNavigate, onLogin, onSignOut, user, 
   // the same way; the prop carries that one answer here rather than a third
   // copy of the rule.
   const showWarRoom = canWarRoom ?? (user?.role === 'admin' || user?.username?.toLowerCase() === 'shoni')
+
+  // Keep the active page's group open, including when a visitor follows a
+  // direct link or uses browser history. Other groups remain user controlled.
+  const groups = [
+    { id: 'kingdom', label: 'Kingdom', icon: 'crown', items: ['about', 'alliances', 'directory', 'rules', 'contact'] },
+    { id: 'events', label: 'Events', icon: 'calendar', items: ['events', 'side-events', 'sanctuaries', 'alliance-brawl', 'flame-dragon-tyrant', 'apply'] },
+    { id: 'information', label: 'Information', icon: 'newspaper', items: ['timeline', 'news', 'announcements'] },
+    { id: 'resources', label: 'Resources', icon: 'book', items: ['guides', 'battle-lab', 'gift-code', 'rankings'] },
+    { id: 'joining', label: 'Join', icon: 'users', items: ['transfer'] },
+  ]
+  const [openGroups, setOpenGroups] = useState(() => {
+    const activeGroup = groups.find((group) => group.items.includes(active))?.id
+    return new Set(activeGroup ? [activeGroup] : [])
+  })
+
+  useEffect(() => {
+    const activeGroup = groups.find((group) => group.items.includes(active))?.id
+    if (activeGroup) setOpenGroups((current) => new Set(current).add(activeGroup))
+  }, [active])
+
+  function toggleGroup(id) {
+    setOpenGroups((current) => {
+      const next = new Set(current)
+      if (next.has(id)) next.delete(id)
+      else next.add(id)
+      return next
+    })
+  }
+
+  function navButton(n, nested = false) {
+    const selected = active === n.id
+    return (
+      <button
+        key={n.id}
+        onClick={() => n.id === 'battle-lab' ? openBattleLab() : onNavigate(n.id)}
+        aria-current={selected ? 'page' : undefined}
+        className={`nav-item w-full text-left ${nested ? 'pl-10 text-[13px]' : ''} ${selected ? 'active nav-glow' : ''}`}
+      >
+        <Icon name={n.icon} size={17} />
+        <span>{n.label}</span>
+      </button>
+    )
+  }
 
   function openBattleLab() {
     try {
@@ -61,27 +104,37 @@ export default function Sidebar({ active, onNavigate, onLogin, onSignOut, user, 
       {/* Nav */}
       <nav className="flex-1 overflow-y-auto px-2 py-3 relative z-10">
         <div className="eyebrow px-3 pb-2">Command</div>
-        {nav.map((n) => (
-          <Fragment key={n.id}>
-            <button
-              onClick={() => onNavigate(n.id)}
-              className={`nav-item w-full text-left ${active === n.id ? 'active nav-glow' : ''}`}
-            >
-              <Icon name={n.icon} size={17} />
-              <span>{n.label}</span>
-            </button>
+        {navButton(nav.find((n) => n.id === 'dashboard'))}
 
-            {n.id === 'guides' && (
-              <button onClick={openBattleLab} className={`nav-item w-full text-left ${active === 'battle-lab' ? 'active nav-glow' : ''}`}>
-                <Icon name="crosshair" size={17} /><span>Battle Lab</span>
+        {groups.map((group) => {
+          const expanded = openGroups.has(group.id)
+          return (
+            <Fragment key={group.id}>
+              <button
+                type="button"
+                onClick={() => toggleGroup(group.id)}
+                aria-expanded={expanded}
+                aria-controls={`sidebar-group-${group.id}`}
+                className="nav-item w-full text-left"
+              >
+                <Icon name={group.icon} size={17} />
+                <span className="flex-1">{group.label}</span>
+                <Icon name="chevron" size={15} className={`transition-transform ${expanded ? 'rotate-90' : ''}`} />
               </button>
-            )}
-          </Fragment>
-        ))}
+              {expanded && (
+                <div id={`sidebar-group-${group.id}`} className="space-y-0.5">
+                  {group.items.map((id) => {
+                    if (id === 'battle-lab') return navButton({ id, label: 'Battle Lab', icon: 'crosshair' }, true)
+                    const item = nav.find((n) => n.id === id)
+                    return item ? navButton(item, true) : null
+                  })}
+                </div>
+              )}
+            </Fragment>
+          )
+        })}
 
-        <button onClick={() => onNavigate('settings')} className={`nav-item w-full text-left ${active === 'settings' ? 'active nav-glow' : ''}`}>
-          <Icon name="settings" size={17} /><span>Settings</span>
-        </button>
+        {navButton({ id: 'settings', label: 'Settings', icon: 'settings' })}
 
         {isAdmin && (
           <>

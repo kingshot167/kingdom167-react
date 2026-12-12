@@ -654,5 +654,12 @@ export const nav = [
   { id: 'side-events', label: 'Side Events', icon: 'calendar' },
   { id: 'sanctuaries', label: 'Sanctuaries', icon: 'temple' },
   { id: 'transfer', label: 'Transfer', icon: 'transfer' },
-  { id: 'apply', label: 'Apply', icon: 'scroll' }
+  { id: 'apply', label: 'Apply', icon: 'scroll' },
+  { id: 'directory', label: 'Directory', icon: 'users' },
+  { id: 'contact', label: 'Contact Us', icon: 'user' },
+  { id: 'announcements', label: 'Announcements', icon: 'bell' },
+  { id: 'flame-dragon-tyrant', label: 'Flame Dragon Tyrant', icon: 'fire' },
+  { id: 'gift-code', label: 'Gift Codes', icon: 'star' },
+  { id: 'alliance-brawl', label: 'Alliance Brawl', icon: 'swords' },
+  { id: 'rules', label: 'Rules & FAQ', icon: 'scroll' }
 ]

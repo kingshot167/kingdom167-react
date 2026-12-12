@@ -50,10 +50,18 @@ const WarRoom = lazy(() => import('./pages/WarRoom'))
 const BattleLab = lazy(() => import('./pages/BattleLabHub'))
 const Settings = lazy(() => import('./pages/Settings'))
 const Privacy = lazy(() => import('./pages/Privacy'))
+const Directory = lazy(() => import('./pages/Directory'))
+const ContactUs = lazy(() => import('./pages/ContactUs'))
+const Announcements = lazy(() => import('./pages/Announcements'))
+const FlamedragonTyrant = lazy(() => import('./pages/FlamedragonTyrant'))
+const GiftCode = lazy(() => import('./pages/GiftCode'))
+const AllianceBrawl = lazy(() => import('./pages/AllianceBrawl'))
+const Rules = lazy(() => import('./pages/Rules'))
 
 const titles = {
   dashboard: 'Home', about: 'About Kingdom', sanctuaries: 'Sanctuaries', kingdom: 'Kingdom', alliances: 'Alliances', events: 'Events', timeline: 'Timeline', news: 'News', guides: 'Guides', rankings: 'Rankings', transfer: 'Transfer', 'side-events': 'Side Events', 'battle-lab': 'Battle Lab',
-  'apply-chief': 'Apply · Chief Minister', 'apply-noble': 'Apply · Noble Advisor', apply: 'Apply', admin: 'Admin Editor', console: 'Master Console', settings: 'Settings', 'leader-portal': 'Event Schedule', 'war-room': 'War Room'
+  'apply-chief': 'Apply · Chief Minister', 'apply-noble': 'Apply · Noble Advisor', apply: 'Apply', admin: 'Admin Editor', console: 'Master Console', settings: 'Settings', 'leader-portal': 'Event Schedule', 'war-room': 'War Room',
+  directory: 'Kingdom Directory', contact: 'Contact Us', announcements: 'Announcements', 'flame-dragon-tyrant': 'Flame Dragon Tyrant', 'gift-code': 'Gift Codes', 'alliance-brawl': 'Alliance Brawl', rules: 'Rules & FAQ'
 }
 
 /* Wraps the routed view so a page change is a sequence rather than a swap.
@@ -114,6 +122,7 @@ const KNOWN_PAGES = new Set([
   'dashboard', 'about', 'privacy', 'alliances', 'events', 'timeline', 'news',
   'guides', 'rankings', 'transfer', 'battle-lab', 'apply', 'apply-chief',
   'apply-noble', 'admin', 'console', 'leader-portal', 'war-room', 'settings',
+  'directory', 'contact', 'announcements', 'flame-dragon-tyrant', 'gift-code', 'alliance-brawl', 'rules',
 ])
 
 /**
@@ -395,6 +404,13 @@ function Shell() {
         case 'leader-portal': return user?.role === 'leader' ? <LeaderPortal /> : <Placeholder title="Leader Access" icon="clock" note="Only alliance leaders can manage event schedules. Log in with your leader account." />
         case 'war-room': return canUseWarRoom ? <WarRoom /> : <Placeholder title="Private War Room" icon="shieldCheck" note="This command room is reserved for Sparta admin and the war room crew." />
         case 'settings': return <Settings />
+        case 'directory': return <Directory />
+        case 'contact': return <ContactUs />
+        case 'announcements': return <Announcements />
+        case 'flame-dragon-tyrant': return <FlamedragonTyrant />
+        case 'gift-code': return <GiftCode />
+        case 'alliance-brawl': return <AllianceBrawl />
+        case 'rules': return <Rules />
         default: return <Dashboard onNavigate={navigate} />
       }
     })()
