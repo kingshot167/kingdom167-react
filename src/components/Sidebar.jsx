@@ -61,42 +61,19 @@ export default function Sidebar({ active, onNavigate, onLogin, onSignOut, user, 
 
   return (
     <aside className="royal-rail flex h-full w-64 flex-col relative overflow-hidden">
-      <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-gold/8 to-transparent pointer-events-none" />
-      <div className="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-gold/5 to-transparent pointer-events-none" />
-      {/* The rail sat next to the content with a plain hairline. A gilt edge
-          with a bright waist reads as the spine of a bound volume, which is
-          what the rest of the chrome is now dressed as. */}
       <div className="royal-rail-edge pointer-events-none" />
-      {/* The crest, very faint and very large, so the empty stretch below the
-          nav is a watermark rather than a void. */}
-      <div className="royal-rail-mark pointer-events-none" aria-hidden="true" />
+      {/* CSS-built castle silhouettes add atmosphere without making the rail
+          depend on a large background illustration. */}
+      <div className="royal-rail-art pointer-events-none" aria-hidden="true" />
 
-      <div className="relative z-10 flex items-center gap-3 px-3.5 py-4">
-        <div className="relative grid h-[70px] w-[70px] shrink-0 place-items-center">
-          <div
-            className="pointer-events-none absolute inset-1 rounded-full"
-            style={{
-              background: 'radial-gradient(circle, rgba(232,199,102,.18) 0%, rgba(212,175,55,.08) 42%, transparent 72%)',
-              filter: 'blur(6px)',
-            }}
-          />
-          <img
-            src="./assets/crest-167-sm.webp"
-            alt="Kingdom 167 crest"
-            className="sidebar-crest relative h-[66px] w-[66px] object-contain float-anim"
-            style={{
-              background: 'transparent',
-              border: 0,
-              borderRadius: 0,
-              /* The filter that used to sit here is in .sidebar-crest now --
-                 sidebar-glow animates `filter`, so an inline one never applied. */
-            }}
-          />
-        </div>
-        <div className="min-w-0 leading-tight">
-          <div className="gradient-gold whitespace-nowrap font-display text-[15px] font-bold tracking-[0.035em]">KINGDOM 167</div>
-          <div className="mt-1 whitespace-nowrap text-[9px] uppercase tracking-[0.22em] text-gold/55">Aubergine Court</div>
-        </div>
+      <div className="sidebar-brand relative z-10 flex shrink-0 justify-center px-3 py-2.5">
+        <img
+          src="./assets/kingdom167-sidebar-crest.webp"
+          alt="Kingdom 167 — Aubergine Court"
+          className="sidebar-brand-art h-auto w-[176px] max-w-full object-contain"
+          width="165"
+          height="118"
+        />
       </div>
 
       <div className="gold-divider mx-4" />
