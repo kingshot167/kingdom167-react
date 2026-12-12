@@ -3707,6 +3707,263 @@ html, body, #root {
 }
 
 
+/* ==========================================================================
+   KINGDOM 167 — WHIMSICAL ROYAL APP HEADER
+   Replaces the former flat/gothic top strip with the rounded purple-and-gold
+   banner. Component structure and existing click handlers remain unchanged.
+   ========================================================================== */
+
+.royal-header.app-header-shell {
+  position: relative;
+  isolation: isolate;
+  min-height: 58px;
+  gap: 0.55rem;
+  border: 1px solid rgba(237, 190, 79, .72);
+  border-bottom-color: rgba(255, 220, 126, .9);
+  border-radius: 15px;
+  background:
+    radial-gradient(ellipse at 18% 0%, rgba(206, 74, 255, .30), transparent 42%),
+    radial-gradient(ellipse at 88% 100%, rgba(129, 38, 190, .28), transparent 48%),
+    linear-gradient(180deg, #542078 0%, #35104f 48%, #260b3c 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 239, 183, .35),
+    inset 0 -2px 0 rgba(35, 8, 53, .55),
+    0 4px 14px rgba(12, 3, 20, .34),
+    0 0 18px rgba(150, 49, 205, .12);
+}
+
+.royal-header.app-header-shell::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  z-index: -1;
+  border: 1px solid rgba(255, 220, 126, .16);
+  border-radius: 11px;
+  pointer-events: none;
+}
+
+.royal-header.app-header-shell::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  height: 2px;
+  border-radius: 0 0 12px 12px;
+  background: linear-gradient(90deg,
+    transparent,
+    rgba(255, 221, 132, .45) 12%,
+    #f4d17b 50%,
+    rgba(255, 221, 132, .45) 88%,
+    transparent);
+  pointer-events: none;
+}
+
+.app-header-icon-btn {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  border: 1px solid rgba(244, 205, 112, .72);
+  border-radius: 13px;
+  color: #fff0c5;
+  background: linear-gradient(180deg, rgba(48, 18, 69, .96), rgba(31, 10, 49, .96));
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.12),
+    0 2px 6px rgba(10, 2, 17, .28);
+  transition: background .18s ease, border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+
+.app-header-icon-btn:hover {
+  color: #fff8df;
+  border-color: #ffe39a;
+  background: linear-gradient(180deg, #70299a, #43135f);
+  box-shadow: 0 0 12px rgba(220, 153, 255, .24), inset 0 1px 0 rgba(255,255,255,.16);
+}
+
+.app-header-icon-btn:active { transform: translateY(1px); }
+
+.app-header-title-wrap {
+  position: relative;
+  z-index: 1;
+  padding-left: .1rem;
+}
+
+.app-header-eyebrow {
+  margin-bottom: 1px;
+  color: rgba(255, 224, 153, .72);
+  font-family: 'Cinzel', serif;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .20em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.app-header-title {
+  color: #fff1c9;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: clamp(13px, 1.5vw, 17px);
+  font-weight: 800;
+  letter-spacing: .055em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  text-shadow: 0 1px 2px rgba(24, 5, 34, .72);
+}
+
+.app-header-clock {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-width: 112px;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px 7px;
+  border: 1px solid rgba(236, 183, 83, .66);
+  border-radius: 13px;
+  background: linear-gradient(180deg, rgba(34, 10, 53, .96), rgba(24, 7, 39, .96));
+  box-shadow:
+    inset 0 1px 4px rgba(0,0,0,.35),
+    0 1px 0 rgba(255,255,255,.08);
+}
+
+.app-header-clock-label {
+  color: rgba(255, 220, 142, .58);
+  font-family: 'Cinzel', serif;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.app-header-clock-text {
+  color: #ffe08a;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .045em;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-shadow: 0 0 8px rgba(255, 204, 91, .22);
+}
+
+.app-header-search {
+  border-radius: 13px;
+}
+
+.app-header-admin,
+.app-header-account {
+  position: relative;
+  z-index: 1;
+  min-height: 36px;
+  padding: 0 10px;
+  border: 1px solid rgba(241, 199, 111, .36);
+  border-radius: 11px;
+  color: #f9df9d;
+  background: rgba(38, 12, 57, .58);
+  font-size: 11px;
+  font-weight: 700;
+  transition: background .18s ease, border-color .18s ease;
+}
+
+.app-header-admin:hover,
+.app-header-account:hover {
+  border-color: rgba(255, 224, 146, .78);
+  background: rgba(126, 48, 164, .48);
+}
+
+.app-header-login.btn-primary {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 17px !important;
+  border: 1px solid #9c6d19;
+  border-radius: 12px;
+  color: #43250a;
+  background: linear-gradient(180deg, #fff0a9 0%, #f4cf62 35%, #e5ad2d 72%, #c88716 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.72),
+    inset 0 -2px 0 rgba(126,75,9,.24),
+    0 3px 7px rgba(14, 4, 21, .28);
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 11px !important;
+  font-weight: 900;
+  letter-spacing: .08em;
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 rgba(255,255,255,.25);
+}
+
+.app-header-login.btn-primary:hover {
+  filter: brightness(1.06);
+  border-color: #ffe5a0;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.8),
+    0 4px 12px rgba(235, 179, 55, .25);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 639px) {
+  .royal-header.app-header-shell {
+    min-height: 54px;
+    gap: .4rem;
+    border-radius: 12px;
+  }
+
+  .app-header-icon-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 11px;
+  }
+
+  .app-header-clock {
+    min-width: 98px;
+    padding: 6px 7px;
+    border-radius: 10px;
+  }
+
+  .app-header-clock-text { font-size: 10px; }
+
+  .app-header-title {
+    font-size: 12px;
+    letter-spacing: .025em;
+  }
+
+  .app-header-login.btn-primary {
+    min-height: 35px;
+    gap: 5px;
+    padding: 0 10px !important;
+    border-radius: 10px;
+    font-size: 9px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .royal-header.app-header-shell { gap: .3rem; }
+  .app-header-clock { min-width: 88px; padding-inline: 5px; }
+  .app-header-clock-text { font-size: 9px; }
+  .app-header-icon-btn { width: 32px; height: 32px; }
+  .app-header-login.btn-primary { padding-inline: 8px !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-header-icon-btn,
+  .app-header-admin,
+  .app-header-account,
+  .app-header-login.btn-primary { transition: none; }
+}
+
+
 /* Kingdom 167 header language control — visual placeholder until
    language switching is implemented. */
 .app-header-language {
