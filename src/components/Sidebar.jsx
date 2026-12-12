@@ -68,7 +68,7 @@ export default function Sidebar({ active, onNavigate, onLogin, onSignOut, user, 
 
       <div className="sidebar-brand relative z-10 flex w-full shrink-0 justify-center">
         <img
-          src="/assets/kingdom167-sidebar-branding.webp"
+          src="/assets/kingdom167-sidebar-crest.webp"
           alt="Kingdom 167 — Aubergine Court"
           className="sidebar-brand-art h-auto w-full max-w-full object-contain"
           width="725"
