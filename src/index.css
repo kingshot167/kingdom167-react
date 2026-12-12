@@ -1682,6 +1682,16 @@ select.royal-select option {
   background:
     linear-gradient(180deg, rgba(24,29,52,.96) 0%, rgba(17,21,40,.97) 42%, rgba(21,26,47,.96) 100%);
 }
+.royal-rail .sidebar-brand {
+  padding: 10px 0 !important;
+}
+.royal-rail .sidebar-brand-art {
+  width: 90% !important;
+  max-width: 90% !important;
+  height: auto;
+  margin-inline: auto;
+  object-fit: contain;
+}
 .royal-rail-edge {
   position: absolute; top: 0; right: 0; bottom: 0; width: 2px;
   background: linear-gradient(180deg,
