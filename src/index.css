@@ -3745,127 +3745,16 @@ html, body, #root {
 }
 
 
-/* ============================================================================
-   KINGDOM 167 HEADER — REFINED AUBERGINE COURT FINISH
-   Applied after the existing rail-matching header surface.
-   ============================================================================ */
-
-.royal-header {
-  min-height: 56px;
-  gap: 12px;
-  background:
-    radial-gradient(ellipse 75% 160% at 12% 0%, rgba(153, 38, 194, .24), transparent 72%),
-    radial-gradient(ellipse 55% 140% at 85% 0%, rgba(105, 25, 145, .13), transparent 75%),
-    linear-gradient(180deg, #321044 0%, #261035 42%, #1c0b2a 100%) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 214, 119, .08),
-    0 5px 18px rgba(10, 3, 18, .30);
+/* Sidebar brand image: keep the existing brand area, but give the artwork
+   a little breathing room instead of letting it run edge-to-edge. */
+.royal-rail .sidebar-brand {
+  padding: 10px 0 !important;
 }
 
-.royal-header-brand {
-  position: relative;
-  min-width: 0;
-  padding-right: 16px;
-}
-
-.royal-header-brand::after {
-  content: "";
-  position: absolute;
-  top: 12%;
-  right: 0;
-  bottom: 12%;
-  width: 1px;
-  background: linear-gradient(
-    180deg,
-    transparent,
-    rgba(255, 214, 119, .42),
-    rgba(190, 91, 224, .35),
-    transparent
-  );
-  pointer-events: none;
-}
-
-.royal-header-brand img {
-  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, .4));
-}
-
-.royal-header-eyebrow {
-  color: rgba(232, 199, 102, .68);
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: .20em;
-  line-height: 1.3;
-}
-
-.royal-header-title {
-  color: #fff0c5;
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: 16px;
-  font-weight: 700;
-  letter-spacing: .045em;
-  line-height: 1.3;
-  text-shadow: 0 1px 5px rgba(0, 0, 0, .35);
-}
-
-.royal-header-clock {
-  padding-right: 12px;
-}
-
-.royal-header-clock > span:first-child {
-  color: rgba(232, 199, 102, .62);
-}
-
-.royal-header-clock .font-mono {
-  color: #f5d77e;
-  text-shadow: 0 0 8px rgba(232, 199, 102, .18);
-}
-
-.royal-header-search:not(.tap-target) {
-  min-height: 32px;
-  border: 1px solid rgba(218, 153, 245, .20);
-  border-radius: 8px;
-  background: rgba(17, 7, 26, .48);
-  color: rgba(255, 240, 255, .68);
-  transition: background .2s ease, border-color .2s ease, color .2s ease;
-}
-
-.royal-header-search:not(.tap-target):hover {
-  background: rgba(105, 35, 139, .25);
-  border-color: rgba(232, 199, 102, .38);
-  color: #fff0c5;
-}
-
-.royal-header-login {
-  min-height: 32px;
-  border-radius: 8px !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, .45),
-    0 3px 9px rgba(0, 0, 0, .28),
-    0 0 12px rgba(237, 185, 77, .12);
-}
-
-@media (max-width: 639px) {
-  .royal-header {
-    min-height: 52px;
-    gap: 8px;
-  }
-
-  .royal-header-brand {
-    gap: 8px;
-    padding-right: 9px;
-  }
-
-  .royal-header-title {
-    font-size: 14px;
-  }
-
-  .royal-header-clock {
-    padding-right: 5px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .royal-header-search {
-    transition: none !important;
-  }
+.royal-rail .sidebar-brand-art {
+  width: 90% !important;
+  max-width: 90% !important;
+  height: auto;
+  margin-inline: auto;
+  object-fit: contain;
 }
