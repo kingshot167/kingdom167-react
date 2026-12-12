@@ -652,6 +652,7 @@ export const nav = [
   { id: 'guides', label: 'Guides', icon: 'book' },
   { id: 'rankings', label: 'Rankings', icon: 'trophy' },
   { id: 'side-events', label: 'Side Events', icon: 'calendar' },
+  { id: 'sanctuaries', label: 'Sanctuaries', icon: 'temple' },
   { id: 'transfer', label: 'Transfer', icon: 'transfer' },
   { id: 'apply', label: 'Apply', icon: 'scroll' }
 ]
