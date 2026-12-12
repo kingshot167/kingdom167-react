@@ -66,12 +66,14 @@ export default function Sidebar({ active, onNavigate, onLogin, onSignOut, user, 
           depend on a large background illustration. */}
       <div className="royal-rail-art pointer-events-none" aria-hidden="true" />
 
-      <div className="sidebar-brand relative z-10 flex shrink-0 justify-center px-3 py-2.5">
-<img
-  src="/assets/kingdom167-sidebar-crest.webp"
-  alt="Kingdom 167 – Aubergine Court"
-  className="sidebar-crest h-[90px] w-full object-contain"
-/>
+      <div className="sidebar-brand relative z-10 flex w-full shrink-0 justify-center">
+        <img
+          src="/assets/kingdom167-sidebar-branding.webp"
+          alt="Kingdom 167 — Aubergine Court"
+          className="sidebar-brand-art h-auto w-full max-w-full object-contain"
+          width="725"
+          height="355"
+        />
       </div>
 
       <div className="gold-divider mx-4" />

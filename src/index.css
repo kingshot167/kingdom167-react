@@ -3592,20 +3592,18 @@ html, body, #root {
 }
 
 .sidebar-brand {
-  min-height: 132px;
-  align-items: center;
-  background:
-    radial-gradient(ellipse at 50% 35%, rgba(190, 67, 238, .16), transparent 68%),
-    linear-gradient(180deg, rgba(67, 22, 87, .36), rgba(34, 12, 48, .08));
+  min-height: 0;
+  align-items: stretch;
+  padding: 0;
+  background: transparent;
+  line-height: 0;
 }
 .sidebar-brand-art {
   display: block;
-  filter: drop-shadow(0 4px 9px rgba(8, 2, 15, .48));
-  transition: filter .25s ease, transform .25s ease;
-}
-.sidebar-brand-art:hover {
-  filter: drop-shadow(0 4px 10px rgba(8, 2, 15, .5)) drop-shadow(0 0 9px rgba(221, 112, 255, .24));
-  transform: translateY(-1px);
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 8px rgba(8, 2, 15, .30));
 }
 
 /* The bottom skyline is an inline SVG silhouette: crisp at every sidebar
@@ -3701,8 +3699,6 @@ html, body, #root {
 }
 
 @media (max-height: 700px) {
-  .sidebar-brand { min-height: 112px; }
-  .sidebar-brand-art { width: 150px; }
   .royal-rail-art { height: 190px; min-height: 150px; }
 }
 @media (prefers-reduced-motion: reduce) {
