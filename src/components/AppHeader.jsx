@@ -67,21 +67,23 @@ export default function AppHeader({
           pixels and the full file is 600x900 and 227 kB -- a quarter of a
           megabyte, on every page, for something the size of a favicon. The
           192px variant is 27 kB and is still oversampled on a 3x phone. */}
-      {appMode && <img src="./assets/crest-167-sm.webp" alt="" width="28" height="28" className="h-7 w-7 shrink-0 sm:hidden" />}
-      <img src="./assets/crest-167-sm.webp" alt="" width="32" height="32" className="crest-pulse h-8 w-8 hidden sm:block shrink-0" />
-      <div className="min-w-0 flex-1">
-        <div className="eyebrow hidden truncate sm:block">Kingdom 167 · {title}</div>
-        <div className="truncate font-display text-base font-bold text-gold-bright">{title}</div>
+      <div className="royal-header-brand flex min-w-0 flex-1 items-center gap-2.5">
+        {appMode && <img src="./assets/crest-167-sm.webp" alt="" width="28" height="28" className="h-7 w-7 shrink-0 sm:hidden" />}
+        <img src="./assets/crest-167-sm.webp" alt="" width="34" height="34" className="crest-pulse h-[34px] w-[34px] hidden sm:block shrink-0 object-contain" />
+        <div className="min-w-0 flex-1 leading-tight">
+          <div className="royal-header-eyebrow hidden truncate sm:block">KINGDOM 167 · {title}</div>
+          <div className="royal-header-title truncate">{title}</div>
+        </div>
       </div>
-      <div className="mr-1 flex shrink-0 flex-col items-end sm:mr-2">
+      <div className="royal-header-clock mr-1 flex shrink-0 flex-col items-end sm:mr-2">
         <span className="hidden text-[9px] uppercase tracking-wider text-gold/50 sm:block">Kingdom Time</span>
         <KingdomClock />
       </div>
       {isAdmin && page !== 'admin' && <button onClick={() => onNavigate('admin')} className="hidden shrink-0 items-center gap-1.5 rounded-lg border border-gold/30 bg-gold/10 px-3 py-1.5 text-xs font-semibold text-gold sm:flex"><Icon name="sparkles" size={13} /> Edit Site</button>}
       {isAdmin && page !== 'console' && <button onClick={() => onNavigate('console')} className="hidden shrink-0 items-center gap-1.5 rounded-lg border border-gold/30 bg-gold/10 px-3 py-1.5 text-xs font-semibold text-gold sm:flex" data-testid="button-master-console"><Icon name="crown" size={13} /> Master</button>}
       <button onClick={onOpenSearch} aria-label="Search the realm" className={appMode
-        ? 'tap-target shrink-0 text-gold/70 hover:text-gold-bright'
-        : 'tap-xy flex shrink-0 items-center gap-2 rounded-lg border border-gold/20 bg-ink/60 px-2.5 py-1.5 text-xs text-parchment/50 hover:text-parchment sm:px-3'}>
+        ? 'royal-header-search tap-target shrink-0 text-gold/70 hover:text-gold-bright'
+        : 'royal-header-search tap-xy flex shrink-0 items-center gap-2 rounded-lg border border-gold/20 bg-ink/60 px-2.5 py-1.5 text-xs text-parchment/50 hover:text-parchment sm:px-3'}>
         <Icon name="search" size={appMode ? 19 : 14} />{!appMode && <span className="hidden sm:inline">Search the realm…</span>}
       </button>
       {user ? (
@@ -90,7 +92,7 @@ export default function AppHeader({
           <span className="hidden max-w-[8rem] truncate sm:inline">{sidebarUser?.name}</span>
         </button>
       ) : (
-        <button onClick={onLogin} className="btn-primary shrink-0 !py-1.5 !text-xs" data-testid="button-leader-login"><Icon name="shield" size={13} /> Login</button>
+        <button onClick={onLogin} className="royal-header-login btn-primary shrink-0 !py-1.5 !text-xs" data-testid="button-leader-login"><Icon name="shield" size={13} /> Login</button>
       )}
     </header>
   )
