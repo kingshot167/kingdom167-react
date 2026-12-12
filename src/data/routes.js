@@ -76,6 +76,13 @@ export const ROUTES = [
     title: 'Privacy — Kingdom 167',
     description: 'What the Kingdom 167 portal stores, why, and how to have it removed.',
   },
+  { id: 'directory', path: '/directory', index: true, changefreq: 'weekly', priority: '0.7', title: 'Kingdom 167 Directory — Alliances & Public Profiles', description: 'Browse Kingdom 167 alliance profiles and find the right place to start.' },
+  { id: 'contact', path: '/contact', index: true, changefreq: 'monthly', priority: '0.5', title: 'Contact Kingdom 167 — Alliance & Transfer Enquiries', description: 'Find the right contact path for Kingdom 167 alliance, transfer, and community questions.' },
+  { id: 'announcements', path: '/announcements', index: true, changefreq: 'daily', priority: '0.7', title: 'Kingdom 167 Announcements — Leadership Notices', description: 'Kingdom-wide notices, event updates, and reminders for Kingdom 167.' },
+  { id: 'flame-dragon-tyrant', path: '/flame-dragon-tyrant', index: true, changefreq: 'weekly', priority: '0.8', title: 'Flame Dragon Tyrant — Kingdom 167 Event Guide', description: 'Review the Flame Dragon Tyrant event timeline, Palace strategy, Aeries, and roster guidance for Kingdom 167.' },
+  { id: 'gift-code', path: '/gift-code', index: true, changefreq: 'weekly', priority: '0.6', title: 'Kingshot Gift Codes — Kingdom 167', description: 'Find community-reported Kingshot gift codes and learn how to redeem them safely.' },
+  { id: 'alliance-brawl', path: '/alliance-brawl', index: true, changefreq: 'weekly', priority: '0.7', title: 'Alliance Brawl — Kingdom 167 Event Guide', description: 'Kingdom 167 Alliance Brawl format, eligibility, rewards, and registration guidance.' },
+  { id: 'rules', path: '/rules', index: true, changefreq: 'monthly', priority: '0.6', title: 'Kingdom 167 Rules & FAQ', description: 'Shared Kingdom 167 guidance for NAP5, Castle, KvK, events, chat, rewards, and newcomers.' },
 
   // Signed-in surfaces. Routable, never indexed.
   { id: 'apply-chief',   path: '/apply-chief',   index: false, title: 'Apply: Chief Minister — Kingdom 167' },
