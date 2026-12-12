@@ -84,6 +84,21 @@ export default function AppHeader({
         : 'tap-xy flex shrink-0 items-center gap-2 rounded-lg border border-gold/20 bg-ink/60 px-2.5 py-1.5 text-xs text-parchment/50 hover:text-parchment sm:px-3'}>
         <Icon name="search" size={appMode ? 19 : 14} />{!appMode && <span className="hidden sm:inline">Search the realm…</span>}
       </button>
+      {/* Language selector placeholder. The control is intentionally visual-only
+          for now; language switching will be connected in a later update. */}
+      <button
+        type="button"
+        aria-label="Language selector — coming soon"
+        title="Language selector coming soon"
+        aria-disabled="true"
+        className="app-header-language shrink-0"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="8.6" />
+          <path d="M3.8 12h16.4M12 3.4c2.2 2.3 3.3 5.2 3.3 8.6s-1.1 6.3-3.3 8.6c-2.2-2.3-3.3-5.2-3.3-8.6S9.8 5.7 12 3.4Z" />
+          <path d="M5.4 7.1h13.2M5.4 16.9h13.2" />
+        </svg>
+      </button>
       {user ? (
         <button onClick={onSignOut} className="flex shrink-0 items-center gap-1.5 rounded-lg border border-gold/20 px-2.5 py-1.5 text-xs text-parchment/70 hover:bg-white/5 hover:text-parchment sm:px-3">
           <Icon name="logout" size={13} />
