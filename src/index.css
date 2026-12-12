@@ -3705,3 +3705,41 @@ html, body, #root {
   .sidebar-brand-art, .royal-rail .nav-item { transition: none !important; }
   .sidebar-brand-art:hover, .royal-rail .nav-item:hover { transform: none !important; }
 }
+
+
+/* ============================================================================
+   KINGDOM 167 HEADER — MATCH THE AUBERGINE COURT RAIL
+   Shares the rail's purple atmosphere, gold edge and soft depth. The header
+   keeps its existing layout and controls; this only unifies the surface.
+   ============================================================================ */
+.royal-header {
+  isolation: isolate;
+  position: relative;
+  background:
+    radial-gradient(ellipse 38% 180% at 0% 50%, rgba(153, 38, 194, .24), transparent 76%),
+    radial-gradient(ellipse 42% 180% at 100% 50%, rgba(105, 25, 145, .22), transparent 76%),
+    linear-gradient(180deg, #321044 0%, #261035 48%, #1c0b2a 100%) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 214, 119, .12),
+    0 4px 20px rgba(10, 3, 18, .30);
+  border-bottom: 0;
+}
+
+.royal-header::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg,
+    rgba(255, 214, 119, .58) 0%,
+    rgba(178, 76, 220, .42) 18%,
+    rgba(213, 139, 255, .42) 36%,
+    rgba(255, 214, 119, .78) 50%,
+    rgba(213, 139, 255, .42) 64%,
+    rgba(178, 76, 220, .42) 82%,
+    rgba(255, 214, 119, .58) 100%);
+  box-shadow: 0 0 9px rgba(211, 126, 255, .18);
+}
