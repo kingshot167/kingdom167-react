@@ -1037,65 +1037,98 @@ return () => { try { tl?.revert?.() } catch {} }
 * JavaScript never arrives still shows which page you are on.
 */
 export function installNavMark(selector = 'nav', {
-item = '.nav-item', activeClass = 'active', markClass = 'nav-mark', axis = 'y', span = 0.62,
+  item = '.nav-item', activeClass = 'active', markClass = 'nav-mark', axis = 'y', span = 0.62,
 } = {}) {
-if (typeof window === 'undefined' || prefersReducedMotion()) return () => {}
-const nav = document.querySelector(selector)
-if (!nav) return () => {}
+  if (typeof window === 'undefined' || prefersReducedMotion()) return () => {}
+  const nav = document.querySelector(selector)
+  if (!nav) return () => {}
 
-const mark = document.createElement('span')
-mark.className = markClass
-mark.setAttribute('aria-hidden', 'true')
-nav.appendChild(mark)
-document.documentElement.classList.add('k846-js-nav')
+  const mark = document.createElement('span')
+  mark.className = markClass
+  mark.setAttribute('aria-hidden', 'true')
+  nav.appendChild(mark)
+  document.documentElement.classList.add('k846-js-nav')
 
-const vertical = axis === 'y'
-let landed = false
-const place = () => {
-const active = nav.querySelector(`${item}.${activeClass}`)
-if (!active) { mark.style.opacity = '0'; return }
+  const vertical = axis === 'y'
+  let landed = false
+  let lastStart = null
+  let lastSize = null
 
-// offsets are measured against nav itself, which is already positioned.
-const size = Math.round((vertical ? active.offsetHeight : active.offsetWidth) * span)
-const start = Math.round(
-(vertical ? active.offsetTop : active.offsetLeft) +
-((vertical ? active.offsetHeight : active.offsetWidth) - size) / 2
-)
-mark.style[vertical ? 'height' : 'width'] = `${size}px`
+  const place = () => {
+    const active = nav.querySelector(`${item}.${activeClass}`)
+    if (!active) {
+      mark.style.opacity = '0'
+      return
+    }
 
-if (!landed) {
-landed = true
-mark.style.transform = vertical ? `translateY(${start}px)` : `translateX(${start}px)`
-animate(mark, {
-opacity: { from: 0, to: 1 },
-[vertical ? 'scaleY' : 'scaleX']: { from: 0, to: 1 },
-ease: motion.spring.accent(),
-})
-return
-}
-animate(mark, {
-[vertical ? 'translateY' : 'translateX']: start,
-opacity: 1,
-ease: motion.spring.section(),
-})
-}
+    /*
+     * offsetTop/offsetLeft are relative to an element's offsetParent. Nested
+     * sidebar links live inside their own group wrapper, so those values are
+     * local to that wrapper and make the marker jump back toward the top.
+     *
+     * Measure both elements in viewport coordinates, then convert the active
+     * item's position into the nav's scroll-content coordinates. This works
+     * for top-level and arbitrarily nested nav items.
+     */
+    const navRect = nav.getBoundingClientRect()
+    const activeRect = active.getBoundingClientRect()
+    const itemSize = vertical ? activeRect.height : activeRect.width
+    const size = Math.round(itemSize * span)
+    const scroll = vertical ? nav.scrollTop : nav.scrollLeft
+    const border = vertical ? nav.clientTop : nav.clientLeft
+    const itemStart = vertical
+      ? activeRect.top - navRect.top
+      : activeRect.left - navRect.left
+    const start = Math.round(itemStart + scroll - border + (itemSize - size) / 2)
 
-place()
+    mark.style[vertical ? 'height' : 'width'] = `${size}px`
 
-// React re-renders the buttons with a new className; that is the signal.
-const mo = new MutationObserver(place)
-mo.observe(nav, { attributes: true, attributeFilter: ['class'], subtree: true, childList: true })
+    // MutationObserver can fire several times during one React commit. Do not
+    // restart the spring when the active item has not actually moved.
+    if (landed && start === lastStart && size === lastSize) {
+      mark.style.opacity = '1'
+      return
+    }
 
-// The rail scrolls and the window resizes; the mark is positioned in pixels.
-const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(place) : null
-ro?.observe(nav)
+    lastStart = start
+    lastSize = size
 
-return () => {
-mo.disconnect()
-ro?.disconnect()
-mark.remove()
-document.documentElement.classList.remove('k846-js-nav')
-}
+    if (!landed) {
+      landed = true
+      mark.style.transform = vertical ? `translateY(${start}px)` : `translateX(${start}px)`
+      animate(mark, {
+        opacity: { from: 0, to: 1 },
+        [vertical ? 'scaleY' : 'scaleX']: { from: 0, to: 1 },
+        ease: motion.spring.accent(),
+      })
+      return
+    }
+
+    animate(mark, {
+      [vertical ? 'translateY' : 'translateX']: start,
+      opacity: 1,
+      ease: motion.spring.section(),
+    })
+  }
+
+  place()
+
+  // React re-renders the buttons with a new className; that is the signal.
+  const mo = new MutationObserver(place)
+  mo.observe(nav, { attributes: true, attributeFilter: ['class'], subtree: true, childList: true })
+
+  // The rail scrolls and the window resizes; the mark is positioned in pixels.
+  const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(place) : null
+  ro?.observe(nav)
+  window.addEventListener('resize', place)
+
+  return () => {
+    mo.disconnect()
+    ro?.disconnect()
+    window.removeEventListener('resize', place)
+    mark.remove()
+    document.documentElement.classList.remove('k846-js-nav')
+  }
 }
 
 /**
