@@ -34,6 +34,11 @@ import { routeById, SITE_ORIGIN } from './data/routes'
 const Dashboard = lazy(() => import('./pages/Dashboard'))
 const About = lazy(() => import('./pages/About'))
 const Alliances = lazy(() => import('./pages/Alliances'))
+const ONE = lazy(() => import('./pages/Alliances/ONE'))
+const JUS = lazy(() => import('./pages/Alliances/JUS'))
+const ITA = lazy(() => import('./pages/Alliances/ITA'))
+const RYL = lazy(() => import('./pages/Alliances/RYL'))
+const TNW = lazy(() => import('./pages/Alliances/TNW'))
 const Events = lazy(() => import('./pages/Events'))
 const Timeline = lazy(() => import('./pages/Timeline'))
 const News = lazy(() => import('./pages/News'))
@@ -59,7 +64,7 @@ const AllianceBrawl = lazy(() => import('./pages/AllianceBrawl'))
 const Rules = lazy(() => import('./pages/Rules'))
 
 const titles = {
-  dashboard: 'Home', about: 'About Kingdom', sanctuaries: 'Sanctuaries', kingdom: 'Kingdom', alliances: 'Alliances', events: 'Events', timeline: 'Timeline', news: 'News', guides: 'Guides', rankings: 'Rankings', transfer: 'Transfer', 'side-events': 'Side Events', 'battle-lab': 'Battle Lab',
+  dashboard: 'Home', TNW: 'TNW', JUS: 'JUS', ITA: 'ITA', RYL: 'RYL', ONE: 'ONE',about: 'About Kingdom', sanctuaries: 'Sanctuaries', kingdom: 'Kingdom', alliances: 'Alliances', events: 'Events', timeline: 'Timeline', news: 'News', guides: 'Guides', rankings: 'Rankings', transfer: 'Transfer', 'side-events': 'Side Events', 'battle-lab': 'Battle Lab',
   'apply-chief': 'Apply · Chief Minister', 'apply-noble': 'Apply · Noble Advisor', apply: 'Apply', admin: 'Admin Editor', console: 'Master Console', settings: 'Settings', 'leader-portal': 'Event Schedule', 'war-room': 'War Room',
   directory: 'Kingdom Directory', contact: 'Contact Us', announcements: 'Announcements', 'flame-dragon-tyrant': 'Flame Dragon Tyrant', 'gift-code': 'Gift Codes', 'alliance-brawl': 'Alliance Brawl', rules: 'Rules & FAQ'
 }
@@ -388,6 +393,11 @@ function Shell() {
         case 'privacy': return <Privacy />
         case 'sanctuaries': return <Sanctuaries />
         case 'alliances': return <Alliances />
+        case 'TNW': return <TNW />
+        case 'JUS': return <JUS />
+        case 'ITA': return <ITA />
+        case 'RYL': return <RYL />
+        case 'ONE': return <ONE />
         case 'events': return <Events />
         case 'timeline': return <Timeline />
         case 'news': return <News />
