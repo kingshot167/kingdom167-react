@@ -34,15 +34,33 @@
 @layer components {
   .font-decorative { font-family: 'Cinzel Decorative', serif; }
 
-  .panel {
-    @apply rounded-xl border border-gold/20 bg-ink-2/90;
-    box-shadow: inset 0 1px 0 rgba(232,199,102,.06), 0 10px 30px -18px rgba(0,0,0,.8);
-    transition: transform .3s cubic-bezier(0.16,1,0.3,1), box-shadow .3s cubic-bezier(0.16,1,0.3,1), border-color .3s;
-    background-image: linear-gradient(135deg, rgba(212,175,55,.03) 0%, transparent 50%);
-  }
-  .panel-glow { box-shadow: 0 0 0 1px rgba(212,175,55,.30), 0 0 30px -10px rgba(212,175,55,.30); }
-  .lift { transition: transform .3s cubic-bezier(0.16,1,0.3,1), box-shadow .3s cubic-bezier(0.16,1,0.3,1), border-color .3s; }
-  .lift:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px rgba(212,175,55,.35), 0 18px 40px -20px rgba(0,0,0,.9), 0 0 30px -12px rgba(212,175,55,.35); border-color: rgba(212,175,55,.4); }
+.panel {
+  @apply rounded-xl border border-gold/20 bg-ink-2/90;
+  box-shadow: inset 0 1px 0 rgba(232,199,102,.06), 0 10px 30px -18px rgba(0,0,0,.8);
+  transition: transform .3s cubic-bezier(0.16,1,0.3,1), box-shadow .3s cubic-bezier(0.16,1,0.3,1), border-color .3s;
+  background-image: linear-gradient(
+    158deg,
+    rgba(43, 28, 68, .97) 0%,
+    rgba(30, 19, 50, .98) 55%,
+    rgba(24, 15, 41, .97) 100%
+  );
+  background-color: #241A3A;
+  border-color: rgba(168, 77, 219, .28);
+}
+
+.panel-glow {
+  box-shadow: 0 0 0 1px rgba(212,175,55,.30), 0 0 30px -10px rgba(212,175,55,.30);
+}
+
+.lift {
+  transition: transform .3s cubic-bezier(0.16,1,0.3,1), box-shadow .3s cubic-bezier(0.16,1,0.3,1), border-color .3s;
+}
+
+.lift:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 1px rgba(212,175,55,.35), 0 18px 40px -20px rgba(0,0,0,.9), 0 0 30px -12px rgba(212,175,55,.35);
+  border-color: rgba(212,175,55,.4);
+}
 
   .gold-divider {
     height: 1px;
@@ -3543,25 +3561,7 @@ html.k846-js-nav .app-tab .app-tab-mark { display: none; }
       var(--suite-soft) 74%,
       color-mix(in srgb, var(--suite) 55%, white) 100%);
 }
-/* ---- FORCE: purple page + panels - must stay last in file ---- */
-html, body, #root {
-  background-color: #120A1E !important;
-  background-image:
-    radial-gradient(900px 500px at 12% -8%, rgba(168, 77, 219, .14), transparent 60%),
-    radial-gradient(900px 600px at 100% 0%, rgba(88, 28, 135, .18), transparent 55%),
-    linear-gradient(180deg, #150E24 0%, #0A0714 100%) !important;
-}
 
-.panel, .panel-glow {
-  background-image:
-    linear-gradient(158deg,
-      rgba(43, 28, 68, .97) 0%,
-      rgba(30, 19, 50, .98) 55%,
-      rgba(24, 15, 41, .97) 100%
-    ) !important;
-  background-color: #241A3A !important;
-  border-color: rgba(168, 77, 219, .28) !important;
-}
 
 /* ============================================================================
    KINGDOM 167 SIDEBAR — AUBERGINE COURT
