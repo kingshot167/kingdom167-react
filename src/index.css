@@ -548,10 +548,10 @@ html:not(.k846-js-stagger) .stagger-in:nth-child(n+9) { animation-delay: .60s; }
 .nav-item:hover::before { width: 100%; }
 
 /* Royal button with animated border */
-.btn-royal {
+.btn-primary.btn-royal {
   position: relative;
   overflow: hidden;
-  border: 1px solid rgba(212,175,55,.5) !important;
+  border: 1px solid rgba(212,175,55,.5);
 }
 .btn-royal::before {
   content: '';
@@ -3869,24 +3869,4 @@ html.k846-js-nav .app-tab .app-tab-mark { display: none; }
   .royal-header-search {
     transition: none !important;
   }
-}
-
-
-/* ROYAL RAIL BRAND ART — REDUCED SIZE WITH CLEAR SPACE AROUND IT
-   The previous 90% width still let the logo dominate the narrow rail.
-   Set the artwork to 70% of the rail width and centre it in its brand area. */
-.royal-rail .sidebar-brand {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 16px 0 !important;
-}
-
-.royal-rail .sidebar-brand-art {
-  display: block;
-  width: 70% !important;
-  max-width: 70% !important;
-  height: auto !important;
-  margin: 0 auto;
-  object-fit: contain;
 }
