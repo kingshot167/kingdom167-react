@@ -28,7 +28,32 @@ export const ROUTES = [
   },
   {
     id: 'alliances', path: '/alliances', index: true, changefreq: 'weekly', priority: '0.9',
-    title: 'Kingdom 167 Alliances — Spiders, KamiKaze, Saints & IceHunters | Kingshot',
+    title: 'Kingdom 167 Alliances | Kingshot',
+    description: 'The five alliances of Kingdom 167: leadership, power, bear hunt and rally schedules, and how to join each one.',
+  },
+  {
+    id: 'tnw', path: '/alliances/TNW', index: true, changefreq: 'weekly', priority: '0.9',
+    title: 'Kingdom 167 TNW Alliance | Kingshot',
+    description: 'The five alliances of Kingdom 167: leadership, power, bear hunt and rally schedules, and how to join each one.',
+  },
+  {
+    id: 'jus', path: '/alliances/JUS', index: true, changefreq: 'weekly', priority: '0.9',
+    title: 'Kingdom 167 JUS Alliance | Kingshot',
+    description: 'The five alliances of Kingdom 167: leadership, power, bear hunt and rally schedules, and how to join each one.',
+  },
+  {
+    id: 'ita', path: '/alliances/ITA', index: true, changefreq: 'weekly', priority: '0.9',
+    title: 'Kingdom 167 ITA Alliance | Kingshot',
+    description: 'The five alliances of Kingdom 167: leadership, power, bear hunt and rally schedules, and how to join each one.',
+  },
+  {
+    id: 'ryl', path: '/alliances/RYL', index: true, changefreq: 'weekly', priority: '0.9',
+    title: 'Kingdom 167 RYL Alliance | Kingshot',
+    description: 'The five alliances of Kingdom 167: leadership, power, bear hunt and rally schedules, and how to join each one.',
+  },
+  {
+    id: 'one', path: '/alliances/ONE', index: true, changefreq: 'weekly', priority: '0.9',
+    title: 'Kingdom 167 ONE Alliance | Kingshot',
     description: 'The five alliances of Kingdom 167: leadership, power, bear hunt and rally schedules, and how to join each one.',
   },
   {
@@ -84,7 +109,7 @@ export const ROUTES = [
   { id: 'alliance-brawl', path: '/alliance-brawl', index: true, changefreq: 'weekly', priority: '0.7', title: 'Alliance Brawl — Kingdom 167 Event Guide', description: 'Kingdom 167 Alliance Brawl format, eligibility, rewards, and registration guidance.' },
   { id: 'rules', path: '/rules', index: true, changefreq: 'monthly', priority: '0.6', title: 'Kingdom 167 Rules & FAQ', description: 'Shared Kingdom 167 guidance for NAP5, Castle, KvK, events, chat, rewards, and newcomers.' },
 
-  // Signed-in surfaces. Routable, never indexed.
+  // Signed-in surfaces. Routable, never indexed. Private: a signed-out visitor sees a login prompt.
   { id: 'apply-chief',   path: '/apply-chief',   index: false, title: 'Apply: Chief Minister — Kingdom 167' },
   { id: 'apply-noble',   path: '/apply-noble',   index: false, title: 'Apply: Noble Advisor — Kingdom 167' },
   { id: 'admin',         path: '/admin',         index: false, title: 'Admin — Kingdom 167' },
