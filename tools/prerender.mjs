@@ -56,6 +56,7 @@ for (const r of ROUTES) {
   // "/" is index.html itself; everything else becomes <route>.html, which the
   // server prefers over the SPA fallback when it exists.
   const out = r.path === '/' ? 'index.html' : `${r.path.replace(/^\//, '')}.html`
+  fs.mkdirSync(path.dirname(path.join(DIST, out)), { recursive: true })
   fs.writeFileSync(path.join(DIST, out), html)
   written++
 }
